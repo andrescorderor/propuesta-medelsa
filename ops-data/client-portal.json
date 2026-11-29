@@ -1,221 +1,220 @@
-{
-  "meta": {
-    "clientName": "Medelsa.",
-    "projectName": "Plataforma Digital & Portafolios",
-    "scopeLabel": "Opción A · Plataforma Web Base + CMS Exclusivo de Blogs y Categorías",
-    "location": "León, Guanajuato · Operación en todo México",
-    "healthStatus": "En Definición de Estructura",
-    "healthTone": "amber",
-    "lastUpdated": "29 de noviembre de 2026",
-    "progressPercent": 10,
-    "currentPhase": "Fase 01 · Definición de Estructura (Avance)",
-    "targetGoLive": "6 semanas tras cerrar estructura completa e insumos",
-    "hostingCost": "$0 USD / mes"
-  },
-  "phases": [
-    {
-      "id": "f1",
-      "code": "Fase 01",
-      "weeks": "Semana 1",
-      "title": "Dirección Visual Horizontal, Cuaderno y 3 Paletas",
-      "status": "En Construcción",
-      "summary": "Diseño UI/UX horizontal secuencial (libros de portafolio hojeables, detalle estilo cuaderno de dibujo y comparativa de 3 paletas: Naranja/Gris/Blanco, Bauhaus y Luis Barragán)."
-    },
-    {
-      "id": "f2",
-      "code": "Fase 02",
-      "weeks": "Semanas 2 – 3",
-      "title": "Implementación Horizontal, Libros, Equipo y Trilingüe",
-      "status": "Pendiente",
-      "summary": "Desarrollo del esquema horizontal con animaciones secuenciales, 3 portafolios (~6 obras variables c/u), Nosotros (3 personas) y motor ES / EN / JA."
-    },
-    {
-      "id": "f3",
-      "code": "Fase 03",
-      "weeks": "Semanas 4 – 5",
-      "title": "CMS de Blogs con Categorías y Motor de Contacto",
-      "status": "Pendiente",
-      "summary": "Panel privado /admin (acceso discreto por ícono) para crear categorías y publicar artículos con fotos internas + cuerpo vertical de lectura."
-    },
-    {
-      "id": "f4",
-      "code": "Fase 04",
-      "weeks": "Semana 6",
-      "title": "Carga de Obras, Dominio Medelsa y Lanzamiento",
-      "status": "Pendiente",
-      "summary": "Optimización y carga de proyectos por portafolio, enlace DNS al dominio existente de Medelsa y liberación en vivo."
-    }
-  ],
-  "modules": [
-    {
-      "id": "m1",
-      "name": "Esquema Horizontal Secuencial & 3 Variaciones de Paleta",
-      "status": "En Construcción",
-      "detail": "Recorrido horizontal guiado por scroll con animaciones en todo el sitio y comparativa en vivo: Naranja/Gris/Blanco, Bauhaus y Luis Barragán."
-    },
-    {
-      "id": "m2",
-      "name": "Portafolios en Libros con Efecto Hojear (~6 Obras c/u)",
-      "status": "En Construcción",
-      "detail": "3 libros por pantalla con swipe, apertura animada y animación de vuelta de página al recorrer los proyectos."
-    },
-    {
-      "id": "m3",
-      "name": "Detalle de Proyecto Estilo Cuaderno de Dibujo (Sketchbook)",
-      "status": "En Construcción",
-      "detail": "Estética impresa sobre fondo sketch, estructura variable por obra (plano, renders, fachadas, cortes, año, status, cliente, m²) y fotos incrustadas no expandibles."
-    },
-    {
-      "id": "m4",
-      "name": "Nosotros (Foto Principal + 3 Integrantes)",
-      "status": "Pendiente",
-      "detail": "Recorrido horizontal con fotografía del estudio y semblanza individual (foto, nombre, rol y bio) de las 3 personas clave."
-    },
-    {
-      "id": "m5",
-      "name": "Blog Categorizado (Selección Horizontal + Lectura Vertical) y /admin",
-      "status": "En Construcción",
-      "detail": "Listado de blogs con dinámica de libros y categorías editables desde /admin; cuerpo del artículo en lectura vertical."
-    },
-    {
-      "id": "m6",
-      "name": "Motor Trilingüe (ES / EN / JA) e Infraestructura $0 USD",
-      "status": "Pendiente",
-      "detail": "Navegación instantánea en 3 idiomas sobre nube de Google con certificado SSL y cero rentas mensuales."
-    }
-  ],
-  "clientInputs": [
-    {
-      "id": "in1",
-      "title": "Definición Completa de Estructura y Selección de Paleta",
-      "detail": "Primer avance acordado (esquema horizontal, libros, cuaderno de dibujo y blog categorizado); falta cerrar secciones restantes y elegir paleta final.",
-      "owner": "Dirección Medelsa",
-      "status": "En Revisión",
-      "items": [
-        "Confirmar qué bloques se quedan, se ajustan o faltan en Inicio, Menciones y Contacto.",
-        "Seleccionar la paleta cromática definitiva sobre el prototipo: 1) Naranja, Gris y Blanco, 2) Paleta Bauhaus o 3) Paleta Luis Barragán."
-      ]
-    },
-    {
-      "id": "in2",
-      "title": "Identidad y Marca del Estudio",
-      "detail": "Insumos base de marca para diseñar y redactar los textos institucionales del sitio.",
-      "owner": "Dirección / Marca Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "Nombre final exacto de la marca como debe mostrarse en todo el sitio.",
-        "Logotipo oficial en vectores (.SVG, .AI, .PDF) o PNG en alta resolución con fondo transparente.",
-        "Historia breve, enfoque arquitectónico y 3 valores o palabras clave que definan al Estudio (nosotros desarrollamos la redacción final a partir de esta base)."
-      ]
-    },
-    {
-      "id": "in3",
-      "title": "Nosotros: Foto Principal y Equipo (3 Personas)",
-      "detail": "Material fotográfico y semblanzas para la sección horizontal de Nosotros.",
-      "owner": "Dirección Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "1 fotografía principal horizontal del Estudio en alta resolución (como la vista actual).",
-        "Persona 01: Fotografía individual, Nombre completo, Rol / cargo y Bio breve.",
-        "Persona 02: Fotografía individual, Nombre completo, Rol / cargo y Bio breve.",
-        "Persona 03: Fotografía individual, Nombre completo, Rol / cargo y Bio breve."
-      ]
-    },
-    {
-      "id": "in4",
-      "title": "Los 3 Portafolios y ~6 Proyectos por Portafolio",
-      "detail": "Carpetas organizadas por portafolio y por obra. Cada proyecto puede variar en estructura e incluir distintos elementos.",
-      "owner": "Equipo de Proyectos Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "Nombre definitivo y breve descripción de cada uno de los 3 libros / portafolios.",
-        "Por cada proyecto (~6 proyectos por portafolio), compartir una subcarpeta con los elementos que tenga esa obra:",
-        "• Planos arquitectónicos (archivos de imagen limpios en buena resolución).",
-        "• Renders del proyecto.",
-        "• Fotografías de fachadas / obra exterior e interior.",
-        "• Cortes / secciones arquitectónicas.",
-        "• Ficha de datos (según aplique a cada obra): Nombre del proyecto, Año, Status (ej. Construido / En obra / En diseño), Cliente (o 'Privado'), Metros cuadrados (m²) y Descripción o puntos clave."
-      ]
-    },
-    {
-      "id": "in5",
-      "title": "Blog Categorizado y Menciones",
-      "detail": "Categorías iniciales para clasificar artículos del blog y listado de reconocimientos del Estudio.",
-      "owner": "Dirección Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "Listado de categorías iniciales para el Blog (ej. Procesos, Obra, Materialidad, Ensayos — después podrán crear más desde /admin).",
-        "Opcional para lanzamiento: 1 a 3 artículos iniciales (título, categoría, fecha, foto de portada, texto y fotos internas).",
-        "Si se conserva la sección Menciones: listado de premios, publicaciones o concursos (título, medio/institución, año y foto opcional)."
-      ]
-    },
-    {
-      "id": "in6",
-      "title": "Contacto Oficial y Dominio Existente de Medelsa",
-      "detail": "Datos de recepción de prospectos y contacto técnico para apuntar el dominio actual sin afectar sus correos.",
-      "owner": "Administración / Comercial Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "Número de WhatsApp receptor de prospectos, correo electrónico oficial de contacto y teléfono público.",
-        "Ubicación visible en el sitio (ej. León, Guanajuato · Todo México) y Razón Social para el Aviso de Privacidad.",
-        "Contacto o acceso del administrador actual del dominio de Medelsa (usado en sus correos) para configurar los registros DNS al momento del lanzamiento."
-      ]
-    }
-  ],
-  "links": {
-    "demoUrl": "https://architechts.vercel.app/",
-    "demoLabel": "Ver Prototipo Conceptual Inicial",
-    "proposalUrl": "https://andrescorderor.github.io/propuesta-medelsa/",
-    "proposalLabel": "Ver Propuesta Comercial"
-  },
-  "nextSession": {
-    "title": "Cierre de Estructura Completa y Revisión de Avance Visual",
-    "date": "Por confirmar con el equipo de Medelsa",
-    "format": "Sesión de trabajo · 45 min",
-    "agenda": [
-      "Terminar de definir la estructura completa de todas las páginas del sitio.",
-      "Revisar el primer avance visual horizontal, libros hojeables y las 3 paletas de marca.",
-      "Alinear entrega de información de marca, los 3 integrantes y primeros proyectos."
-    ]
-  },
-  "agreements": [
-    {
-      "date": "Validado",
-      "title": "Experiencia Horizontal Secuencial (Blog Vertical)",
-      "detail": "Todas las páginas se recorren horizontalmente mediante scroll y animaciones; únicamente el cuerpo de lectura del Blog será vertical."
-    },
-    {
-      "date": "Validado",
-      "title": "3 Libros de Portafolio con Animación al Hojear",
-      "detail": "Visualización de 1 libro por pantalla con swipe, apertura interactiva y efecto de hojear entre los ~6 proyectos de cada categoría."
-    },
-    {
-      "date": "Validado",
-      "title": "Detalle de Obra Estilo Cuaderno de Dibujo (Fotos Fijas)",
-      "detail": "Estética impresa sobre fondo sketch con estructura adaptable por proyecto (planos, renders, fachadas, cortes, datos) y sin expansión de fotografías."
-    },
-    {
-      "date": "Validado",
-      "title": "Nosotros con Equipo de 3 Personas",
-      "detail": "Se mantiene la fotografía principal del estudio y se integra la ficha de 3 personas (foto, nombre, rol y semblanza)."
-    },
-    {
-      "date": "Validado",
-      "title": "Comparativa de 3 Paletas de Marca",
-      "detail": "Se presentarán en vivo 3 variaciones cromáticas: Naranja/Gris/Blanco, paleta Bauhaus y paleta Luis Barragán."
-    },
-    {
-      "date": "Validado",
-      "title": "Blog Categorizado y Panel /admin Discreto",
-      "detail": "Selección de artículos estilo portafolio con categorías editables desde /admin (acceso por ícono) y alcance Opción A ($22,000 MXN)."
-    }
-  ],
-  "support": {
-    "company": "Uanify",
-    "tagline": "Ingeniería de Software e IA Estratégica",
-    "website": "https://uanify.com/",
-    "email": "info@uanify.com",
-    "phone": "+52 477 520 2961",
-    "location": "León, Guanajuato · México"
-  }
+﻿{
+    "meta":  {
+                 "clientName":  "Medelsa.",
+                 "projectName":  "Plataforma Digital \u0026 Portafolios",
+                 "scopeLabel":  "OpciÃ³n A Â· Plataforma Web Base + CMS Exclusivo de Blogs",
+                 "location":  "LeÃ³n, Guanajuato Â· OperaciÃ³n en todo MÃ©xico",
+                 "healthStatus":  "En DefiniciÃ³n Inicial",
+                 "healthTone":  "amber",
+                 "lastUpdated":  "27 de noviembre de 2026",
+                 "progressPercent":  5,
+                 "currentPhase":  "Inicio Â· DefiniciÃ³n de Estructura",
+                 "targetGoLive":  "6 semanas tras aprobar estructura e insumos",
+                 "hostingCost":  "$0 USD / mes"
+             },
+    "phases":  [
+                   {
+                       "id":  "f1",
+                       "code":  "Fase 01",
+                       "weeks":  "Semana 1",
+                       "title":  "DefiniciÃ³n de Estructura y DirecciÃ³n Visual",
+                       "status":  "Por Iniciar",
+                       "summary":  "SesiÃ³n de trabajo para definir la estructura detallada de cada pÃ¡gina, las 3 categorÃ­as y el diseÃ±o visual final."
+                   },
+                   {
+                       "id":  "f2",
+                       "code":  "Fase 02",
+                       "weeks":  "Semanas 2 â€“ 3",
+                       "title":  "DiseÃ±o Responsivo, Portafolios y Motor TrilingÃ¼e",
+                       "status":  "Pendiente",
+                       "summary":  "ConstrucciÃ³n del sitio con la nueva lÃ­nea visual, 3 categorÃ­as de portafolio, ficha por obra y motor ES / EN / JA."
+                   },
+                   {
+                       "id":  "f3",
+                       "code":  "Fase 03",
+                       "weeks":  "Semanas 4 â€“ 5",
+                       "title":  "CMS Exclusivo de Blogs y Motor de Contacto",
+                       "status":  "Pendiente",
+                       "summary":  "Panel privado /admin con acceso discreto para publicar artÃ­culos con fotografÃ­as internas y panel de contacto translÃºcido."
+                   },
+                   {
+                       "id":  "f4",
+                       "code":  "Fase 04",
+                       "weeks":  "Semana 6",
+                       "title":  "Carga de Obras, Dominio Medelsa y Lanzamiento",
+                       "status":  "Pendiente",
+                       "summary":  "OptimizaciÃ³n y carga de hasta 15 proyectos base (5 por categorÃ­a), enlace DNS al dominio existente y liberaciÃ³n en vivo."
+                   }
+               ],
+    "modules":  [
+                    {
+                        "id":  "m1",
+                        "name":  "Estructura a Detalle y Nueva DirecciÃ³n Visual",
+                        "status":  "Por Definir en ReuniÃ³n",
+                        "detail":  "DefiniciÃ³n de secciones, contenido por pÃ¡gina y nueva lÃ­nea estÃ©tica mÃ¡s llamativa y poco convencional."
+                    },
+                    {
+                        "id":  "m2",
+                        "name":  "Portafolios por CategorÃ­a (3) y Ficha por Obra",
+                        "status":  "Pendiente",
+                        "detail":  "CatÃ¡logo interactivo con ficha tÃ©cnica adaptable (memoria descriptiva, mÂ², aÃ±o, ubicaciÃ³n, materiales y galerÃ­a)."
+                    },
+                    {
+                        "id":  "m3",
+                        "name":  "Secciones Institucionales (Nosotros y Menciones)",
+                        "status":  "Pendiente",
+                        "detail":  "PresentaciÃ³n de trayectoria, premios y publicaciones redactada a partir de la informaciÃ³n de marca de Medelsa."
+                    },
+                    {
+                        "id":  "m4",
+                        "name":  "Motor de Contacto Circular TranslÃºcido y Formulario",
+                        "status":  "Pendiente",
+                        "detail":  "Botones circulares translÃºcidos en esquina inferior derecha (web y mÃ³vil) + formulario al cierre de cada pÃ¡gina."
+                    },
+                    {
+                        "id":  "m5",
+                        "name":  "CMS Exclusivo de Blogs (/admin)",
+                        "status":  "Pendiente",
+                        "detail":  "Acceso discreto por Ã­cono en el pie de pÃ¡gina para redactar ensayos, cargar portada e insertar fotos dentro del artÃ­culo."
+                    },
+                    {
+                        "id":  "m6",
+                        "name":  "Motor TrilingÃ¼e (ES / EN / JA) e Infraestructura $0 USD",
+                        "status":  "Pendiente",
+                        "detail":  "NavegaciÃ³n instantÃ¡nea en 3 idiomas sobre nube de Google con certificado SSL y cero rentas mensuales."
+                    }
+                ],
+    "clientInputs":  [
+                         {
+                             "id":  "in1",
+                             "title":  "DefiniciÃ³n Completa de Estructura y SelecciÃ³n de Paleta",
+                             "detail":  "Primer avance acordado (esquema horizontal, libros, cuaderno de dibujo y blog categorizado); falta cerrar secciones restantes y elegir paleta final.",
+                             "owner":  "DirecciÃ³n Medelsa",
+                             "status":  "En RevisiÃ³n",
+                             "items":  [
+                                           "Confirmar quÃ© bloques se quedan, se ajustan o faltan en Inicio, Menciones y Contacto.",
+                                           "Seleccionar la paleta cromÃ¡tica definitiva sobre el prototipo: 1) Naranja, Gris y Blanco, 2) Paleta Bauhaus o 3) Paleta Luis BarragÃ¡n."
+                                       ]
+                         },
+                         {
+                             "id":  "in2",
+                             "title":  "Enfoque de Marca Web (Branding Aislado para Medelsa.)",
+                             "detail":  "Medelsa usarÃ¡ su nombre con una identidad visual y logotipo animado nuevos exclusivos para el sitio web (no se reutilizarÃ¡ el branding anterior).",
+                             "owner":  "DirecciÃ³n / Marca Medelsa",
+                             "status":  "En RevisiÃ³n",
+                             "items":  [
+                                           "Aprobar propuesta de logotipo / isotipo animado exclusivo para el sitio web de Medelsa.",
+                                           "Compartir historia breve, enfoque arquitectÃ³nico y 3 valores o palabras clave del Estudio (nosotros redactamos los textos finales a partir de esta base)."
+                                       ]
+                         },
+                         {
+                             "id":  "in3",
+                             "title":  "Nosotros: Foto Principal y Equipo (3 Personas)",
+                             "detail":  "Material fotogrÃ¡fico y semblanzas para la secciÃ³n horizontal de Nosotros.",
+                             "owner":  "DirecciÃ³n Medelsa",
+                             "status":  "Pendiente",
+                             "items":  [
+                                           "1 fotografÃ­a principal horizontal del Estudio en alta resoluciÃ³n (como la vista actual).",
+                                           "Persona 01: FotografÃ­a individual, Nombre completo, Rol / cargo y Bio breve.",
+                                           "Persona 02: FotografÃ­a individual, Nombre completo, Rol / cargo y Bio breve.",
+                                           "Persona 03: FotografÃ­a individual, Nombre completo, Rol / cargo y Bio breve."
+                                       ]
+                         },
+                         {
+                             "id":  "in4",
+                             "title":  "Los 3 Portafolios y ~6 Proyectos por Portafolio",
+                             "detail":  "Carpetas organizadas por portafolio y por obra. Cada proyecto puede variar en estructura e incluir distintos elementos.",
+                             "owner":  "Equipo de Proyectos Medelsa",
+                             "status":  "Pendiente",
+                             "items":  [
+                                           "Nombre definitivo y breve descripciÃ³n de cada uno de los 3 libros / portafolios.",
+                                           "Por cada proyecto (~6 proyectos por portafolio), compartir una subcarpeta con los elementos que tenga esa obra:",
+                                           "â€¢ Planos arquitectÃ³nicos (archivos de imagen limpios en buena resoluciÃ³n).",
+                                           "â€¢ Renders del proyecto.",
+                                           "â€¢ FotografÃ­as de fachadas / obra exterior e interior.",
+                                           "â€¢ Cortes / secciones arquitectÃ³nicas.",
+                                           "â€¢ Ficha de datos (segÃºn aplique a cada obra): Nombre del proyecto, AÃ±o, Status (ej. Construido / En obra / En diseÃ±o), Cliente (o \u0027Privado\u0027), Metros cuadrados (mÂ²) y DescripciÃ³n o puntos clave."
+                                       ]
+                         },
+                         {
+                             "id":  "in5",
+                             "title":  "Blog Categorizado y Menciones",
+                             "detail":  "CategorÃ­as iniciales para clasificar artÃ­culos del blog y listado de reconocimientos del Estudio.",
+                             "owner":  "DirecciÃ³n Medelsa",
+                             "status":  "Pendiente",
+                             "items":  [
+                                           "Listado de categorÃ­as iniciales para el Blog (ej. Procesos, Obra, Materialidad, Ensayos â€” despuÃ©s podrÃ¡n crear mÃ¡s desde /admin).",
+                                           "Opcional para lanzamiento: 1 a 3 artÃ­culos iniciales (tÃ­tulo, categorÃ­a, fecha, foto de portada, texto y fotos internas).",
+                                           "Si se conserva la secciÃ³n Menciones: listado de premios, publicaciones o concursos (tÃ­tulo, medio/instituciÃ³n, aÃ±o y foto opcional)."
+                                       ]
+                         },
+                         {
+                             "id":  "in6",
+                             "title":  "Contacto Oficial y Dominio Existente de Medelsa",
+                             "detail":  "Datos de recepciÃ³n de prospectos y contacto tÃ©cnico para apuntar el dominio actual sin afectar sus correos.",
+                             "owner":  "AdministraciÃ³n / Comercial Medelsa",
+                             "status":  "Pendiente",
+                             "items":  [
+                                           "NÃºmero de WhatsApp receptor de prospectos, correo electrÃ³nico oficial de contacto y telÃ©fono pÃºblico.",
+                                           "UbicaciÃ³n visible en el sitio (ej. LeÃ³n, Guanajuato Â· Todo MÃ©xico) y RazÃ³n Social para el Aviso de Privacidad.",
+                                           "Contacto o acceso del administrador actual del dominio de Medelsa (usado en sus correos) para configurar los registros DNS al momento del lanzamiento."
+                                       ]
+                         }
+                     ],
+    "links":  {
+                  "demoUrl":  "https://architechts.vercel.app/",
+                  "demoLabel":  "Ver Prototipo Conceptual Inicial",
+                  "proposalUrl":  "https://andrescorderor.github.io/propuesta-medelsa/",
+                  "proposalLabel":  "Ver Propuesta Comercial"
+              },
+    "nextSession":  {
+                        "title":  "SesiÃ³n de DefiniciÃ³n de Estructura y DiseÃ±o Final",
+                        "date":  "Por confirmar con el equipo de Medelsa",
+                        "format":  "SesiÃ³n de trabajo Â· 45 min (Videollamada o presencial)",
+                        "agenda":  [
+                                       "Definir a detalle la estructura de pÃ¡ginas y las 3 categorÃ­as de portafolio.",
+                                       "Explorar referencias y definir la nueva direcciÃ³n visual mÃ¡s llamativa y poco convencional.",
+                                       "Acordar entrega de informaciÃ³n de marca y ubicar al responsable del dominio Medelsa."
+                                   ]
+                    },
+    "agreements":  [
+                       {
+                           "date":  "Validado",
+                           "title":  "Alcance Aprobado Â· OpciÃ³n A ($22,000 MXN)",
+                           "detail":  "Plataforma Web Base + CMS exclusivo para publicaciÃ³n de Blogs (sin mÃ³dulos de ediciÃ³n de obras, categorÃ­as ni telÃ©fonos)."
+                       },
+                       {
+                           "date":  "Validado",
+                           "title":  "Acceso Discreto al Panel /admin",
+                           "detail":  "Reemplazo de la palabra \u0027Admin\u0027 por un Ã­cono minimalista integrado al pie de pÃ¡gina."
+                       },
+                       {
+                           "date":  "Validado",
+                           "title":  "Panel Flotante de Contacto Circular TranslÃºcido",
+                           "detail":  "Botones circulares translÃºcidos en la esquina inferior derecha para navegaciÃ³n limpia en escritorio y mÃ³vil."
+                       },
+                       {
+                           "date":  "Validado",
+                           "title":  "EvoluciÃ³n EstÃ©tica de Alto Impacto",
+                           "detail":  "Se definirÃ¡ una propuesta visual mÃ¡s ostentosa, llamativa y fuera de lo convencional antes de maquetar las vistas finales."
+                       },
+                       {
+                           "date":  "Validado",
+                           "title":  "Contenido Co-creado a partir de la Marca",
+                           "detail":  "Medelsa proporcionarÃ¡ la informaciÃ³n base de marca y el material disponible por proyecto para completar el resto de la narrativa."
+                       },
+                       {
+                           "date":  "Validado",
+                           "title":  "Uso del Dominio Corporativo Existente",
+                           "detail":  "Se aprovecharÃ¡ el dominio actual de Medelsa una vez confirmados los accesos de configuraciÃ³n DNS."
+                       }
+                   ],
+    "support":  {
+                    "company":  "Uanify",
+                    "tagline":  "IngenierÃ­a de Software e IA EstratÃ©gica",
+                    "website":  "https://uanify.com/",
+                    "email":  "info@uanify.com",
+                    "phone":  "+52 477 520 2961",
+                    "location":  "LeÃ³n, Guanajuato Â· MÃ©xico"
+                }
 }

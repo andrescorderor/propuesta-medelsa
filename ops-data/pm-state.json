@@ -142,14 +142,13 @@
     },
     {
       "id": "in2",
-      "title": "Identidad y Marca del Estudio",
-      "detail": "Insumos base de marca para diseñar y redactar los textos institucionales del sitio.",
+      "title": "Enfoque de Marca Web (Branding Aislado para Medelsa.)",
+      "detail": "Medelsa usará su nombre con una identidad visual y logotipo animado nuevos exclusivos para el sitio web (no se reutilizará el branding anterior).",
       "owner": "Dirección / Marca Medelsa",
-      "status": "Pendiente",
+      "status": "En Revisión",
       "items": [
-        "Nombre final exacto de la marca como debe mostrarse en todo el sitio.",
-        "Logotipo oficial en vectores (.SVG, .AI, .PDF) o PNG en alta resolución con fondo transparente.",
-        "Historia breve, enfoque arquitectónico y 3 valores o palabras clave que definan al Estudio (nosotros desarrollamos la redacción final a partir de esta base)."
+        "Aprobar propuesta de logotipo / isotipo animado exclusivo para el sitio web de Medelsa.",
+        "Compartir historia breve, enfoque arquitectónico y 3 valores o palabras clave del Estudio (nosotros redactamos los textos finales a partir de esta base)."
       ]
     },
     {
@@ -250,8 +249,8 @@
     }
   ],
   "aiSync": {
-    "lastRunAt": "2026-11-29T19:32:55.382Z",
-    "lastCommitSha": "7f95607",
-    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
+    "lastRunAt": "Pendiente de sincronización automática",
+    "lastCommitSha": "",
+    "lastSummary": "Reunión de definición visual y estructura registrada (29/11/2026); sincronizando al Portal del Cliente."
   }
 }
