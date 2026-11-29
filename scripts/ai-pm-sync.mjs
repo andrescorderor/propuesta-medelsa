@@ -148,6 +148,13 @@ ${JSON.stringify(commits)}`;
   parsed.portal.support = basePortal.support;
   parsed.portal.links = basePortal.links;
   parsed.portal.meta.lastUpdated = formatDateEs();
+  if (Array.isArray(parsed.portal.clientInputs)) {
+    parsed.portal.clientInputs = basePortal.clientInputs.map((orig, idx) => ({
+      ...orig,
+      ...(parsed.portal.clientInputs[idx] || {}),
+      items: orig.items || [],
+    }));
+  }
 
   return {
     portal: parsed.portal,

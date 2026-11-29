@@ -131,45 +131,79 @@
   "clientInputs": [
     {
       "id": "in1",
-      "title": "Definición Completa de Estructura y Referencias Visuales",
-      "detail": "Primer avance acordado (esquema horizontal, libros, cuaderno de dibujo, 3 paletas y blog categorizado); pendiente cerrar la estructura completa de todo el proyecto.",
+      "title": "Definición Completa de Estructura y Selección de Paleta",
+      "detail": "Primer avance acordado (esquema horizontal, libros, cuaderno de dibujo y blog categorizado); falta cerrar secciones restantes y elegir paleta final.",
       "owner": "Dirección Medelsa",
-      "status": "En Revisión"
+      "status": "En Revisión",
+      "items": [
+        "Confirmar qué bloques se quedan, se ajustan o faltan en Inicio, Menciones y Contacto.",
+        "Seleccionar la paleta cromática definitiva sobre el prototipo: 1) Naranja, Gris y Blanco, 2) Paleta Bauhaus o 3) Paleta Luis Barragán."
+      ]
     },
     {
       "id": "in2",
-      "title": "Información de Identidad, Marca y 3 Integrantes (Nosotros)",
-      "detail": "Logotipo oficial, valores del estudio y foto, nombre, rol y bio de las 3 personas del equipo.",
+      "title": "Identidad y Marca del Estudio",
+      "detail": "Insumos base de marca para diseñar y redactar los textos institucionales del sitio.",
       "owner": "Dirección / Marca Medelsa",
-      "status": "Pendiente"
+      "status": "Pendiente",
+      "items": [
+        "Nombre final exacto de la marca como debe mostrarse en todo el sitio.",
+        "Logotipo oficial en vectores (.SVG, .AI, .PDF) o PNG en alta resolución con fondo transparente.",
+        "Historia breve, enfoque arquitectónico y 3 valores o palabras clave que definan al Estudio (nosotros desarrollamos la redacción final a partir de esta base)."
+      ]
     },
     {
       "id": "in3",
-      "title": "Material por Proyecto (~6 Proyectos por Portafolio)",
-      "detail": "Confirmar las 3 categorías y entregar el material disponible por obra (planos, renders, fachadas, cortes, año, status, cliente, descripción y m²).",
-      "owner": "Equipo de Proyectos Medelsa",
-      "status": "Pendiente"
+      "title": "Nosotros: Foto Principal y Equipo (3 Personas)",
+      "detail": "Material fotográfico y semblanzas para la sección horizontal de Nosotros.",
+      "owner": "Dirección Medelsa",
+      "status": "Pendiente",
+      "items": [
+        "1 fotografía principal horizontal del Estudio en alta resolución (como la vista actual).",
+        "Persona 01: Fotografía individual, Nombre completo, Rol / cargo y Bio breve.",
+        "Persona 02: Fotografía individual, Nombre completo, Rol / cargo y Bio breve.",
+        "Persona 03: Fotografía individual, Nombre completo, Rol / cargo y Bio breve."
+      ]
     },
     {
       "id": "in4",
-      "title": "Contacto / Acceso del Dominio Existente de Medelsa",
-      "detail": "Identificar quién administra el dominio actual utilizado en los correos corporativos para apuntar los registros DNS.",
-      "owner": "Administración / TI Medelsa",
-      "status": "Pendiente"
+      "title": "Los 3 Portafolios y ~6 Proyectos por Portafolio",
+      "detail": "Carpetas organizadas por portafolio y por obra. Cada proyecto puede variar en estructura e incluir distintos elementos.",
+      "owner": "Equipo de Proyectos Medelsa",
+      "status": "Pendiente",
+      "items": [
+        "Nombre definitivo y breve descripción de cada uno de los 3 libros / portafolios.",
+        "Por cada proyecto (~6 proyectos por portafolio), compartir una subcarpeta con los elementos que tenga esa obra:",
+        "• Planos arquitectónicos (archivos de imagen limpios en buena resolución).",
+        "• Renders del proyecto.",
+        "• Fotografías de fachadas / obra exterior e interior.",
+        "• Cortes / secciones arquitectónicas.",
+        "• Ficha de datos (según aplique a cada obra): Nombre del proyecto, Año, Status (ej. Construido / En obra / En diseño), Cliente (o 'Privado'), Metros cuadrados (m²) y Descripción o puntos clave."
+      ]
     },
     {
       "id": "in5",
-      "title": "Canales Oficiales de Contacto y Aviso de Privacidad",
-      "detail": "Confirmar número de WhatsApp y/o correo receptor de prospectos, así como razón social para el aviso legal.",
-      "owner": "Área Comercial Medelsa",
-      "status": "Pendiente"
+      "title": "Blog Categorizado y Menciones",
+      "detail": "Categorías iniciales para clasificar artículos del blog y listado de reconocimientos del Estudio.",
+      "owner": "Dirección Medelsa",
+      "status": "Pendiente",
+      "items": [
+        "Listado de categorías iniciales para el Blog (ej. Procesos, Obra, Materialidad, Ensayos — después podrán crear más desde /admin).",
+        "Opcional para lanzamiento: 1 a 3 artículos iniciales (título, categoría, fecha, foto de portada, texto y fotos internas).",
+        "Si se conserva la sección Menciones: listado de premios, publicaciones o concursos (título, medio/institución, año y foto opcional)."
+      ]
     },
     {
       "id": "in6",
-      "title": "Categorías y Artículos Iniciales de Blog (Opcional)",
-      "detail": "Confirmar nombres iniciales de categorías de blog y artículos de arranque si desean publicar desde el día 1.",
-      "owner": "Dirección Medelsa",
-      "status": "Pendiente"
+      "title": "Contacto Oficial y Dominio Existente de Medelsa",
+      "detail": "Datos de recepción de prospectos y contacto técnico para apuntar el dominio actual sin afectar sus correos.",
+      "owner": "Administración / Comercial Medelsa",
+      "status": "Pendiente",
+      "items": [
+        "Número de WhatsApp receptor de prospectos, correo electrónico oficial de contacto y teléfono público.",
+        "Ubicación visible en el sitio (ej. León, Guanajuato · Todo México) y Razón Social para el Aviso de Privacidad.",
+        "Contacto o acceso del administrador actual del dominio de Medelsa (usado en sus correos) para configurar los registros DNS al momento del lanzamiento."
+      ]
     }
   ],
   "meetingNotes": "29/11/2026: Reunión completada con Medelsa. Referencias aprobadas: OH Architecture y Septiembre Arquitectura. Acuerdos: 1) Experiencia horizontal secuencial controlada por scroll en TODAS las páginas excepto el cuerpo del artículo de Blog (único vertical). 2) Portafolios: 3 libros (1 por pantalla con swipe) que se abren y muestran ~6 proyectos hojeables con animación. 3) Detalle de proyecto: estética de cuaderno de dibujo/sketch impreso en el fondo, estructura variable por proyecto (plano, renders, fachadas, cortes, año, status, cliente, descripción, m²) y NINGUNA foto expandible. 4) Nosotros: foto principal + 3 personas (foto, nombre, rol, bio). 5) Branding: presentar 3 paletas en vivo (Naranja/Gris/Blanco, Bauhaus, Luis Barragán). 6) Blogs: selección igual a portafolios, con categorías creables en /admin y lectura vertical. 7) Animaciones satisfactorias y llamativas en todo el sitio. Siguiente paso: trabajar UI/UX en v0 y luego implementarlo en arch-studio.",
@@ -216,8 +250,8 @@
     }
   ],
   "aiSync": {
-    "lastRunAt": "2026-11-29T19:28:25.385Z",
-    "lastCommitSha": "7f95607",
-    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
+    "lastRunAt": "Pendiente de sincronización automática",
+    "lastCommitSha": "",
+    "lastSummary": "Reunión de definición visual y estructura registrada (29/11/2026); sincronizando al Portal del Cliente."
   }
 }

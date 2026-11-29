@@ -478,11 +478,54 @@
         background: var(--surface);
         border: 1px solid var(--border);
         border-radius: 16px;
-        padding: 18px 22px;
+        padding: 20px 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .input-row-head {
         display: grid;
         grid-template-columns: 36px 1fr auto;
-        align-items: center;
+        align-items: start;
         gap: 16px;
+      }
+      .input-checklist {
+        margin-left: 52px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+      .input-checklist-title {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--primary);
+        margin-bottom: 2px;
+      }
+      .input-checklist ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .input-checklist li {
+        font-size: 0.83rem;
+        line-height: 1.5;
+        color: var(--body);
+        padding-left: 16px;
+        position: relative;
+      }
+      .input-checklist li::before {
+        content: "◻";
+        position: absolute;
+        left: 0;
+        color: var(--primary);
+        font-size: 0.78rem;
       }
       .input-idx {
         width: 34px;
@@ -765,8 +808,9 @@
       @media (max-width: 600px) {
         .hero-card { padding: 22px 18px; }
         .kpi-grid, .phases-grid { grid-template-columns: 1fr; }
-        .input-row { grid-template-columns: 1fr; gap: 10px; }
+        .input-row-head { grid-template-columns: 1fr; gap: 10px; }
         .input-idx { display: none; }
+        .input-checklist { margin-left: 0; }
         .input-right { align-items: flex-start; flex-direction: row; justify-content: space-between; width: 100%; }
       }
     </style>
@@ -870,9 +914,12 @@
       <section class="tab-panel" id="panel-insumos" role="tabpanel">
         <div class="section-heading">
           <div>
-            <h2>Qué Necesitamos de Medelsa</h2>
-            <p>Insumos clave para definir la nueva estética, completar la narrativa de marca y mantener el ritmo de 6 semanas.</p>
+            <h2>Guía Detallada de Información y Material Solicitado</h2>
+            <p>Desglose completo de lo que Medelsa puede ir reuniendo en carpetas para armar el sitio y pasarlo al equipo.</p>
           </div>
+          <button type="button" class="btn-outline" id="copyChecklistBtn">
+            Copiar checklist completo
+          </button>
         </div>
         <div class="inputs-list" id="inputsContainer"></div>
       </section>
@@ -913,14 +960,16 @@
             </div>
           </article>
 
-          <article class="access-card" style="opacity: 0.78">
+          <article class="access-card">
             <div>
-              <span class="status-badge st-slate">Pendiente</span>
-              <h3 style="margin-top: 10px">Guía de Arranque y Entrega de Material</h3>
-              <p>Se generará a la medida en cuanto definamos en conjunto la estructura detallada de cada página y sus portafolios.</p>
+              <span class="status-badge st-amber">Guía de Material</span>
+              <h3 style="margin-top: 10px">Cómo Organizar las Carpetas de Entrega</h3>
+              <p>Estructura sugerida de carpetas (Marca, Nosotros 3 personas, 3 Portafolios con ~6 obras c/u, Blog y Dominio) para reunir la información fácilmente.</p>
             </div>
             <div>
-              <span class="status-badge st-slate">Disponible tras definir estructura</span>
+              <button type="button" class="btn-outline" onclick="openModal('modal-onboarding')">
+                Ver estructura de carpetas →
+              </button>
             </div>
           </article>
 
@@ -1016,22 +1065,26 @@
           <button type="button" class="modal-close" onclick="closeModal('modal-onboarding')" aria-label="Cerrar">✕</button>
         </div>
         <div class="modal-body">
-          <p>Para agilizar el diseño y evitar retrasos, sugerimos compartir una sola carpeta (Google Drive o Dropbox) organizada en 4 bloques:</p>
+          <p>Para reunir y compartir todo de forma ordenada (en Google Drive, Dropbox o WeTransfer), recomendamos crear una carpeta principal con estas 5 subcarpetas:</p>
           <div class="modal-step">
-            <strong>1. Identidad y Marca</strong>
-            Logotipo oficial en alta resolución (SVG o PNG sin fondo), colores de preferencia, valores y breve historia. Con esto redactamos el resto de los textos institucionales.
+            <strong>📁 01_Marca_e_Identidad</strong>
+            Nombre exacto de la marca, logotipo vectorizado (.SVG / .AI / .PDF o PNG transparente), 3 valores/pilares del Estudio, historia breve y elección de paleta (Naranja/Gris/Blanco, Bauhaus o Luis Barragán).
           </div>
           <div class="modal-step">
-            <strong>2. Carpeta por Categoría y Obra (hasta 15 proyectos base)</strong>
-            Indicar las 3 categorías finales y crear una subcarpeta por obra con sus fotografías de mejor calidad y los datos disponibles (nombre, ubicación, año, m² o reseña).
+            <strong>📁 02_Nosotros_y_Equipo (3 Personas)</strong>
+            1 fotografía principal del Estudio + foto individual, nombre, rol y semblanza breve (bio) de cada una de las 3 personas.
           </div>
           <div class="modal-step">
-            <strong>3. Dominio Corporativo Existente</strong>
-            No es necesario comprar un dominio nuevo: solo necesitamos confirmar el contacto de quien administra el dominio actual de Medelsa para enlazar la web sin afectar sus correos.
+            <strong>📁 03_Portafolios (3 Carpetas · ~6 Proyectos por Portafolio)</strong>
+            Una carpeta por cada portafolio con su nombre final, y dentro una subcarpeta por proyecto con lo que aplique a cada obra (puede variar por proyecto): <strong>Planos, Renders, Fotos de fachadas, Cortes</strong> y un documento/nota con <strong>Año, Status, Cliente, Descripción y m²</strong>.
           </div>
           <div class="modal-step">
-            <strong>4. Canales de Recepción</strong>
-            Confirmar el número de WhatsApp y/o correo donde desean recibir las solicitudes de nuevos clientes.
+            <strong>📁 04_Blog_y_Menciones</strong>
+            Nombres de las categorías iniciales del Blog, artículos iniciales (opcionales) y listado de premios/publicaciones/concursos si se conserva Menciones.
+          </div>
+          <div class="modal-step">
+            <strong>📁 05_Contacto_y_Dominio</strong>
+            WhatsApp, correo receptor, teléfono público, razón social (Aviso de Privacidad) y datos de quien administra el dominio actual de Medelsa para enlazar los DNS.
           </div>
         </div>
       </div>
@@ -1214,24 +1267,54 @@
           )
           .join("");
 
-        // Client Inputs
+        // Client Inputs (with detailed sub-items checklist)
         document.getElementById("inputsContainer").innerHTML = data.clientInputs
           .map(
             (item, idx) => `
               <article class="input-row">
-                <div class="input-idx">0${idx + 1}</div>
-                <div>
-                  <h3>${item.title}</h3>
-                  <p>${item.detail}</p>
+                <div class="input-row-head">
+                  <div class="input-idx">0${idx + 1}</div>
+                  <div>
+                    <h3>${item.title}</h3>
+                    <p>${item.detail}</p>
+                  </div>
+                  <div class="input-right">
+                    <span class="status-badge ${badgeClass(item.status)}">${item.status}</span>
+                    <span class="owner-tag">${item.owner}</span>
+                  </div>
                 </div>
-                <div class="input-right">
-                  <span class="status-badge ${badgeClass(item.status)}">${item.status}</span>
-                  <span class="owner-tag">${item.owner}</span>
-                </div>
+                ${
+                  Array.isArray(item.items) && item.items.length
+                    ? `<div class="input-checklist">
+                        <div class="input-checklist-title">Qué preparar y entregar:</div>
+                        <ul>${item.items.map((sub) => `<li>${sub}</li>`).join("")}</ul>
+                      </div>`
+                    : ""
+                }
               </article>
             `
           )
           .join("");
+
+        const copyBtn = document.getElementById("copyChecklistBtn");
+        if (copyBtn) {
+          copyBtn.onclick = () => {
+            const plain = data.clientInputs
+              .map(
+                (it, i) =>
+                  `${i + 1}. ${it.title} [${it.status}]\n` +
+                  (Array.isArray(it.items) && it.items.length
+                    ? it.items.map((s) => `   - ${s}`).join("\n")
+                    : `   - ${it.detail}`)
+              )
+              .join("\n\n");
+            navigator.clipboard?.writeText(plain);
+            const toast = document.getElementById("toast");
+            toast.textContent = "Checklist detallado copiado al portapapeles";
+            toast.classList.add("show");
+            setTimeout(() => toast.classList.remove("show"), 2500);
+          };
+        }
 
         // Next Session
         const ns = data.nextSession;
