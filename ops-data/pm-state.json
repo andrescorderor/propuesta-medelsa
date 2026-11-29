@@ -2,17 +2,17 @@
   "project": {
     "clientName": "Medelsa.",
     "projectName": "Plataforma Digital & Portafolios",
-    "scopeLabel": "Opción A · Plataforma Web Base + CMS Exclusivo de Blogs",
+    "scopeLabel": "Opción A · Plataforma Web Base + CMS Exclusivo de Blogs y Categorías",
     "location": "León, Guanajuato · Operación en todo México",
     "codeRepo": "andrescorderor/arch-studio",
     "portalRepo": "andrescorderor/propuesta-medelsa",
     "portalPath": "ops-data/client-portal.json",
-    "healthStatus": "En Definición Inicial",
-    "healthTone": "amber",
-    "progressPercent": 5,
-    "currentPhase": "Inicio · Definición de Estructura",
-    "targetGoLive": "6 semanas tras aprobar estructura e insumos",
-    "lastUpdated": "27 de noviembre de 2026"
+    "healthStatus": "En Tiempo",
+    "healthTone": "green",
+    "progressPercent": 18,
+    "currentPhase": "Fase 01 · Diseño UI/UX Horizontal & 3 Paletas",
+    "targetGoLive": "6 semanas tras aprobar diseño visual e insumos",
+    "lastUpdated": "29 de noviembre de 2026"
   },
   "finances": {
     "totalMxn": 22000,
@@ -22,32 +22,32 @@
     "entregaPercent": 70,
     "entregaMxn": 15400,
     "entregaPaid": false,
-    "notes": "Opción A aprobada por cliente (sin módulos opcionales de configuración). Dominio existente de Medelsa."
+    "notes": "Opción A aprobada ($22,000 MXN). Incluye categorías de Blog en /admin. Dominio existente de Medelsa."
   },
   "phases": [
     {
       "id": "f1",
       "code": "Fase 01",
       "weeks": "Semana 1",
-      "title": "Definición de Estructura y Dirección Visual",
-      "status": "Por Iniciar",
-      "summary": "Sesión de trabajo para definir la estructura detallada de cada página, las 3 categorías y el diseño visual final."
+      "title": "Dirección Visual Horizontal, Cuaderno y 3 Paletas",
+      "status": "En Construcción",
+      "summary": "Diseño UI/UX horizontal secuencial (libros de portafolio hojeables, detalle estilo cuaderno de dibujo y comparativa de 3 paletas: Naranja/Gris/Blanco, Bauhaus y Luis Barragán)."
     },
     {
       "id": "f2",
       "code": "Fase 02",
       "weeks": "Semanas 2 – 3",
-      "title": "Diseño Responsivo, Portafolios y Motor Trilingüe",
+      "title": "Implementación Horizontal, Libros, Equipo y Trilingüe",
       "status": "Pendiente",
-      "summary": "Construcción del sitio con la nueva línea visual, 3 categorías de portafolio, ficha por obra y motor ES / EN / JA."
+      "summary": "Desarrollo del esquema horizontal con animaciones secuenciales, 3 portafolios (~6 obras variables c/u), Nosotros (3 personas) y motor ES / EN / JA."
     },
     {
       "id": "f3",
       "code": "Fase 03",
       "weeks": "Semanas 4 – 5",
-      "title": "CMS Exclusivo de Blogs y Motor de Contacto",
+      "title": "CMS de Blogs con Categorías y Motor de Contacto",
       "status": "Pendiente",
-      "summary": "Panel privado /admin con acceso discreto para publicar artículos con fotografías internas y panel de contacto translúcido."
+      "summary": "Panel privado /admin (acceso discreto por ícono) para crear categorías y publicar artículos con fotos internas + cuerpo vertical de lectura."
     },
     {
       "id": "f4",
@@ -55,39 +55,39 @@
       "weeks": "Semana 6",
       "title": "Carga de Obras, Dominio Medelsa y Lanzamiento",
       "status": "Pendiente",
-      "summary": "Optimización y carga de hasta 15 proyectos base (5 por categoría), enlace DNS al dominio existente y liberación en vivo."
+      "summary": "Optimización y carga de proyectos por portafolio, enlace DNS al dominio existente de Medelsa y liberación en vivo."
     }
   ],
   "modules": [
     {
       "id": "m1",
-      "name": "Estructura a Detalle y Nueva Dirección Visual",
-      "status": "Por Definir en Reunión",
-      "detail": "Definición de secciones, contenido por página y nueva línea estética más llamativa y poco convencional."
+      "name": "Esquema Horizontal Secuencial & 3 Variaciones de Paleta",
+      "status": "En Construcción",
+      "detail": "Recorrido horizontal guiado por scroll con animaciones en todo el sitio y comparativa en vivo: Naranja/Gris/Blanco, Bauhaus y Luis Barragán."
     },
     {
       "id": "m2",
-      "name": "Portafolios por Categoría (3) y Ficha por Obra",
-      "status": "Pendiente",
-      "detail": "Catálogo interactivo con ficha técnica adaptable (memoria descriptiva, m², año, ubicación, materiales y galería)."
+      "name": "Portafolios en Libros con Efecto Hojear (~6 Obras c/u)",
+      "status": "En Construcción",
+      "detail": "3 libros por pantalla con swipe, apertura animada y animación de vuelta de página al recorrer los proyectos."
     },
     {
       "id": "m3",
-      "name": "Secciones Institucionales (Nosotros y Menciones)",
-      "status": "Pendiente",
-      "detail": "Presentación de trayectoria, premios y publicaciones redactada a partir de la información de marca de Medelsa."
+      "name": "Detalle de Proyecto Estilo Cuaderno de Dibujo (Sketchbook)",
+      "status": "En Construcción",
+      "detail": "Estética impresa sobre fondo sketch, estructura variable por obra (plano, renders, fachadas, cortes, año, status, cliente, m²) y fotos incrustadas no expandibles."
     },
     {
       "id": "m4",
-      "name": "Motor de Contacto Circular Translúcido y Formulario",
+      "name": "Nosotros (Foto Principal + 3 Integrantes)",
       "status": "Pendiente",
-      "detail": "Botones circulares translúcidos en esquina inferior derecha (web y móvil) + formulario al cierre de cada página."
+      "detail": "Recorrido horizontal con fotografía del estudio y semblanza individual (foto, nombre, rol y bio) de las 3 personas clave."
     },
     {
       "id": "m5",
-      "name": "CMS Exclusivo de Blogs (/admin)",
-      "status": "Pendiente",
-      "detail": "Acceso discreto por ícono en el pie de página para redactar ensayos, cargar portada e insertar fotos dentro del artículo."
+      "name": "Blog Categorizado (Selección Horizontal + Lectura Vertical) y /admin",
+      "status": "En Construcción",
+      "detail": "Listado de blogs con dinámica de libros y categorías editables desde /admin; cuerpo del artículo en lectura vertical."
     },
     {
       "id": "m6",
@@ -99,24 +99,30 @@
   "internalTasks": [
     {
       "id": "t1",
-      "title": "Reunión con Medelsa usando docs/06_guia_definicion_estructura_y_diseno.md",
+      "title": "Reunión de definición de estructura y referencias con Medelsa (OH Architecture + Septiembre Arquitectura)",
       "priority": "Alta",
-      "done": false
+      "done": true
     },
     {
       "id": "t2",
-      "title": "Definir propuesta visual audaz/poco convencional (aprobar Hero antes de maquetar todo)",
+      "title": "Generar prototipo UI/UX horizontal + 3 paletas en v0 con docs/07_prompt_v0_arquitectura_horizontal.md",
       "priority": "Alta",
       "done": false
     },
     {
       "id": "t3",
+      "title": "Preparar modelo de datos flexible (proyectos variables, 3 personas, 3 paletas, categorías de blog en /admin)",
+      "priority": "Alta",
+      "done": true
+    },
+    {
+      "id": "t4",
       "title": "Confirmar acceso DNS al dominio existente de Medelsa",
       "priority": "Media",
       "done": false
     },
     {
-      "id": "t4",
+      "id": "t5",
       "title": "Confirmar recepción de anticipo 30% ($6,600 MXN)",
       "priority": "Alta",
       "done": false
@@ -125,22 +131,22 @@
   "clientInputs": [
     {
       "id": "in1",
-      "title": "Reunión de Estructura y Dirección Visual",
-      "detail": "Definir en conjunto el mapa de páginas, las 3 categorías y el estilo visual que servirá de base para el diseño final.",
+      "title": "Reunión de Estructura y Referencias Visuales",
+      "detail": "Definición completada: esquema horizontal, libros hojeables, cuaderno de dibujo, 3 paletas a comparar y blog categorizado.",
       "owner": "Dirección Medelsa",
-      "status": "Pendiente"
+      "status": "Recibido ✓"
     },
     {
       "id": "in2",
-      "title": "Información de Identidad y Marca",
-      "detail": "Logotipo oficial en alta resolución/vector, lineamientos de marca, filosofía y valores para desarrollar el contenido editorial.",
+      "title": "Información de Identidad, Marca y 3 Integrantes (Nosotros)",
+      "detail": "Logotipo oficial, valores del estudio y foto, nombre, rol y bio de las 3 personas del equipo.",
       "owner": "Dirección / Marca Medelsa",
       "status": "Pendiente"
     },
     {
       "id": "in3",
-      "title": "Definición de Categorías y Material por Proyecto",
-      "detail": "Confirmar las 3 categorías de portafolio y definir fotografías/datos disponibles por obra (hasta 5 proyectos por categoría).",
+      "title": "Material por Proyecto (~6 Proyectos por Portafolio)",
+      "detail": "Confirmar las 3 categorías y entregar el material disponible por obra (planos, renders, fachadas, cortes, año, status, cliente, descripción y m²).",
       "owner": "Equipo de Proyectos Medelsa",
       "status": "Pendiente"
     },
@@ -160,58 +166,58 @@
     },
     {
       "id": "in6",
-      "title": "Menciones, Premios y Artículos Iniciales de Blog (Opcional)",
-      "detail": "Listado de reconocimientos o publicaciones y 1 a 3 artículos iniciales si desean estrenar el blog el día del lanzamiento.",
+      "title": "Categorías y Artículos Iniciales de Blog (Opcional)",
+      "detail": "Confirmar nombres iniciales de categorías de blog y artículos de arranque si desean publicar desde el día 1.",
       "owner": "Dirección Medelsa",
       "status": "Pendiente"
     }
   ],
-  "meetingNotes": "26/11/2026: Cliente aprobó Opción A ($22,000 MXN, solo CMS de Blogs). Pendiente agendar sesión para definir estructura de páginas y nueva dirección visual más llamativa y poco convencional. Usar siempre término 'Estudio' (nunca 'despacho').",
+  "meetingNotes": "29/11/2026: Reunión completada con Medelsa. Referencias aprobadas: OH Architecture y Septiembre Arquitectura. Acuerdos: 1) Experiencia horizontal secuencial controlada por scroll en TODAS las páginas excepto el cuerpo del artículo de Blog (único vertical). 2) Portafolios: 3 libros (1 por pantalla con swipe) que se abren y muestran ~6 proyectos hojeables con animación. 3) Detalle de proyecto: estética de cuaderno de dibujo/sketch impreso en el fondo, estructura variable por proyecto (plano, renders, fachadas, cortes, año, status, cliente, descripción, m²) y NINGUNA foto expandible. 4) Nosotros: foto principal + 3 personas (foto, nombre, rol, bio). 5) Branding: presentar 3 paletas en vivo (Naranja/Gris/Blanco, Bauhaus, Luis Barragán). 6) Blogs: selección igual a portafolios, con categorías creables en /admin y lectura vertical. 7) Animaciones satisfactorias y llamativas en todo el sitio. Siguiente paso: trabajar UI/UX en v0 y luego implementarlo en arch-studio.",
   "nextSession": {
-    "title": "Sesión de Definición de Estructura y Diseño Final",
-    "date": "Por confirmar con el equipo de Medelsa",
-    "format": "Sesión de trabajo · 45 min (Videollamada o presencial)",
+    "title": "Revisión de Prototipo UI/UX Horizontal y Selección de Paleta",
+    "date": "Por confirmar al terminar prototipo visual",
+    "format": "Sesión de revisión en vivo · 45 min",
     "agenda": [
-      "Definir a detalle la estructura de páginas y las 3 categorías de portafolio.",
-      "Explorar referencias y definir la nueva dirección visual más llamativa y poco convencional.",
-      "Acordar entrega de información de marca y ubicar al responsable del dominio Medelsa."
+      "Recorrer el nuevo prototipo horizontal secuencial, libros de portafolios hojeables y cuaderno de dibujo.",
+      "Comparar en vivo las 3 paletas de marca (Naranja/Gris/Blanco, Bauhaus y Luis Barragán) y elegir la definitiva.",
+      "Revisar entrega de material de los 3 integrantes y primeros proyectos."
     ]
   },
   "agreements": [
     {
       "date": "Validado",
-      "title": "Alcance Aprobado · Opción A ($22,000 MXN)",
-      "detail": "Plataforma Web Base + CMS exclusivo para publicación de Blogs (sin módulos de edición de obras, categorías ni teléfonos)."
+      "title": "Experiencia Horizontal Secuencial (Blog Vertical)",
+      "detail": "Todas las páginas se recorren horizontalmente mediante scroll y animaciones; únicamente el cuerpo de lectura del Blog será vertical."
     },
     {
       "date": "Validado",
-      "title": "Acceso Discreto al Panel /admin",
-      "detail": "Reemplazo de la palabra 'Admin' por un ícono minimalista integrado al pie de página."
+      "title": "3 Libros de Portafolio con Animación al Hojear",
+      "detail": "Visualización de 1 libro por pantalla con swipe, apertura interactiva y efecto de hojear entre los ~6 proyectos de cada categoría."
     },
     {
       "date": "Validado",
-      "title": "Panel Flotante de Contacto Circular Translúcido",
-      "detail": "Botones circulares translúcidos en la esquina inferior derecha para navegación limpia en escritorio y móvil."
+      "title": "Detalle de Obra Estilo Cuaderno de Dibujo (Fotos Fijas)",
+      "detail": "Estética impresa sobre fondo sketch con estructura adaptable por proyecto (planos, renders, fachadas, cortes, datos) y sin expansión de fotografías."
     },
     {
       "date": "Validado",
-      "title": "Evolución Estética de Alto Impacto",
-      "detail": "Se definirá una propuesta visual más ostentosa, llamativa y fuera de lo convencional antes de maquetar las vistas finales."
+      "title": "Nosotros con Equipo de 3 Personas",
+      "detail": "Se mantiene la fotografía principal del estudio y se integra la ficha de 3 personas (foto, nombre, rol y semblanza)."
     },
     {
       "date": "Validado",
-      "title": "Contenido Co-creado a partir de la Marca",
-      "detail": "Medelsa proporcionará la información base de marca y el material disponible por proyecto para completar el resto de la narrativa."
+      "title": "Comparativa de 3 Paletas de Marca",
+      "detail": "Se presentarán en vivo 3 variaciones cromáticas: Naranja/Gris/Blanco, paleta Bauhaus y paleta Luis Barragán."
     },
     {
       "date": "Validado",
-      "title": "Uso del Dominio Corporativo Existente",
-      "detail": "Se aprovechará el dominio actual de Medelsa una vez confirmados los accesos de configuración DNS."
+      "title": "Blog Categorizado y Panel /admin Discreto",
+      "detail": "Selección de artículos estilo portafolio con categorías editables desde /admin (acceso por ícono) y alcance Opción A ($22,000 MXN)."
     }
   ],
   "aiSync": {
-    "lastRunAt": "2026-11-27T06:52:12.592Z",
-    "lastCommitSha": "081c385",
-    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
+    "lastRunAt": "Pendiente de sincronización automática",
+    "lastCommitSha": "",
+    "lastSummary": "Reunión de definición visual y estructura registrada (29/11/2026); sincronizando al Portal del Cliente."
   }
 }
