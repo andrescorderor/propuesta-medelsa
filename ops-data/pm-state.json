@@ -7,11 +7,11 @@
     "codeRepo": "andrescorderor/arch-studio",
     "portalRepo": "andrescorderor/propuesta-medelsa",
     "portalPath": "ops-data/client-portal.json",
-    "healthStatus": "En Tiempo",
-    "healthTone": "green",
-    "progressPercent": 18,
-    "currentPhase": "Fase 01 · Diseño UI/UX Horizontal & 3 Paletas",
-    "targetGoLive": "6 semanas tras aprobar diseño visual e insumos",
+    "healthStatus": "En Definición de Estructura",
+    "healthTone": "amber",
+    "progressPercent": 10,
+    "currentPhase": "Fase 01 · Definición de Estructura (Avance)",
+    "targetGoLive": "6 semanas tras cerrar estructura completa e insumos",
     "lastUpdated": "29 de noviembre de 2026"
   },
   "finances": {
@@ -99,9 +99,9 @@
   "internalTasks": [
     {
       "id": "t1",
-      "title": "Reunión de definición de estructura y referencias con Medelsa (OH Architecture + Septiembre Arquitectura)",
+      "title": "Completar definición de estructura de todo el proyecto con Medelsa (primer avance documentado 29/11)",
       "priority": "Alta",
-      "done": true
+      "done": false
     },
     {
       "id": "t2",
@@ -131,10 +131,10 @@
   "clientInputs": [
     {
       "id": "in1",
-      "title": "Reunión de Estructura y Referencias Visuales",
-      "detail": "Definición completada: esquema horizontal, libros hojeables, cuaderno de dibujo, 3 paletas a comparar y blog categorizado.",
+      "title": "Definición Completa de Estructura y Referencias Visuales",
+      "detail": "Primer avance acordado (esquema horizontal, libros, cuaderno de dibujo, 3 paletas y blog categorizado); pendiente cerrar la estructura completa de todo el proyecto.",
       "owner": "Dirección Medelsa",
-      "status": "Recibido ✓"
+      "status": "En Revisión"
     },
     {
       "id": "in2",
@@ -174,13 +174,13 @@
   ],
   "meetingNotes": "29/11/2026: Reunión completada con Medelsa. Referencias aprobadas: OH Architecture y Septiembre Arquitectura. Acuerdos: 1) Experiencia horizontal secuencial controlada por scroll en TODAS las páginas excepto el cuerpo del artículo de Blog (único vertical). 2) Portafolios: 3 libros (1 por pantalla con swipe) que se abren y muestran ~6 proyectos hojeables con animación. 3) Detalle de proyecto: estética de cuaderno de dibujo/sketch impreso en el fondo, estructura variable por proyecto (plano, renders, fachadas, cortes, año, status, cliente, descripción, m²) y NINGUNA foto expandible. 4) Nosotros: foto principal + 3 personas (foto, nombre, rol, bio). 5) Branding: presentar 3 paletas en vivo (Naranja/Gris/Blanco, Bauhaus, Luis Barragán). 6) Blogs: selección igual a portafolios, con categorías creables en /admin y lectura vertical. 7) Animaciones satisfactorias y llamativas en todo el sitio. Siguiente paso: trabajar UI/UX en v0 y luego implementarlo en arch-studio.",
   "nextSession": {
-    "title": "Revisión de Prototipo UI/UX Horizontal y Selección de Paleta",
-    "date": "Por confirmar al terminar prototipo visual",
-    "format": "Sesión de revisión en vivo · 45 min",
+    "title": "Cierre de Estructura Completa y Revisión de Avance Visual",
+    "date": "Por confirmar con el equipo de Medelsa",
+    "format": "Sesión de trabajo · 45 min",
     "agenda": [
-      "Recorrer el nuevo prototipo horizontal secuencial, libros de portafolios hojeables y cuaderno de dibujo.",
-      "Comparar en vivo las 3 paletas de marca (Naranja/Gris/Blanco, Bauhaus y Luis Barragán) y elegir la definitiva.",
-      "Revisar entrega de material de los 3 integrantes y primeros proyectos."
+      "Terminar de definir la estructura completa de todas las páginas del sitio.",
+      "Revisar el primer avance visual horizontal, libros hojeables y las 3 paletas de marca.",
+      "Alinear entrega de información de marca, los 3 integrantes y primeros proyectos."
     ]
   },
   "agreements": [
@@ -216,8 +216,8 @@
     }
   ],
   "aiSync": {
-    "lastRunAt": "2026-11-29T19:24:23.703Z",
-    "lastCommitSha": "7f95607",
-    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
+    "lastRunAt": "Pendiente de sincronización automática",
+    "lastCommitSha": "",
+    "lastSummary": "Reunión de definición visual y estructura registrada (29/11/2026); sincronizando al Portal del Cliente."
   }
 }
