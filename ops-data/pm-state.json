@@ -250,8 +250,8 @@
     }
   ],
   "aiSync": {
-    "lastRunAt": "Pendiente de sincronización automática",
-    "lastCommitSha": "",
-    "lastSummary": "Reunión de definición visual y estructura registrada (29/11/2026); sincronizando al Portal del Cliente."
+    "lastRunAt": "2026-11-29T19:32:55.382Z",
+    "lastCommitSha": "7f95607",
+    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
   }
 }
