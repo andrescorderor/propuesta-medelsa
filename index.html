@@ -251,6 +251,27 @@
         background: var(--primary);
         color: #ffffff;
       }
+      .btn-portal {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 38px;
+        padding: 0 14px;
+        border-radius: 10px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        text-decoration: none;
+        background: var(--primary);
+        color: #ffffff;
+        transition: all 0.25s var(--ease);
+      }
+      .btn-portal:hover {
+        background: var(--fg);
+        color: #faf9f7;
+      }
 
       /* ===================================================================
          MAIN CONTENT AREA (A LA DERECHA DEL ÍNDICE VERTICAL)
@@ -959,6 +980,10 @@
           <button type="button" class="ctrl-btn" onclick="toggleFull()" title="Pantalla completa">⛶</button>
         </div>
 
+        <a href="./portal.html" class="btn-portal">
+          Portal del Cliente ↗
+        </a>
+
         <a href="https://medelsa.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-demo">
           Ver Demo en Vivo ↗
         </a>
@@ -978,8 +1003,8 @@
           <div class="telemetry-strip">
             <span>Propuesta Técnica &amp; Comercial</span>
             <span>Cliente · Medelsa.</span>
-            <span>León, Gto · Todo México</span>
-            <span style="text-align: right">21°07′N · 101°41′W</span>
+            <span>Guanajuato · Todo México</span>
+            <span style="text-align: right"><a href="./portal.html" style="color: #ffffff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.45); padding-bottom: 2px">Abrir Portal del Cliente ↗</a></span>
           </div>
 
           <div style="margin: auto 0; padding: 28px 0">

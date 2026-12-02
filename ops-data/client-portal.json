@@ -3,13 +3,13 @@
     "clientName": "Medelsa.",
     "projectName": "Plataforma Digital & Portafolios",
     "scopeLabel": "Opción A · Plataforma Web Base + CMS Exclusivo de Blogs y Categorías",
-    "location": "León, Guanajuato · Operación en todo México",
-    "healthStatus": "En Definición de Estructura",
-    "healthTone": "amber",
-    "lastUpdated": "29 de noviembre de 2026",
-    "progressPercent": 10,
-    "currentPhase": "Fase 01 · Definición de Estructura (Avance)",
-    "targetGoLive": "6 semanas tras cerrar estructura completa e insumos",
+    "location": "Guanajuato, México · Operación en todo México",
+    "healthStatus": "En Diseño Final de Prototipo",
+    "healthTone": "green",
+    "lastUpdated": "2 de diciembre de 2026",
+    "progressPercent": 20,
+    "currentPhase": "Fase 01 · Prototipo Final (Estilo Luis Barragán)",
+    "targetGoLive": "6 semanas tras aprobar diseño final e insumos",
     "hostingCost": "$0 USD / mes"
   },
   "phases": [
@@ -17,17 +17,17 @@
       "id": "f1",
       "code": "Fase 01",
       "weeks": "Semana 1",
-      "title": "Dirección Visual Horizontal, Cuaderno y 3 Paletas",
+      "title": "Dirección Visual Única (Luis Barragán) y Prototipo Final",
       "status": "En Construcción",
-      "summary": "Diseño UI/UX horizontal secuencial (libros de portafolio hojeables, detalle estilo cuaderno de dibujo y comparativa de 3 paletas: Naranja/Gris/Blanco, Bauhaus y Luis Barragán)."
+      "summary": "Diseño UI/UX definitivo con paleta única Luis Barragán (arquitectura mexicana contemporánea), papel artesanal fibroso con modos de fusión, 3 libros full-screen, tarjetas simétricas, modo presentación público y CMS demo interactivo."
     },
     {
       "id": "f2",
       "code": "Fase 02",
       "weeks": "Semanas 2 – 3",
-      "title": "Implementación Horizontal, Libros, Equipo y Trilingüe",
+      "title": "Desarrollo Horizontal, Estudio Familiar, Libros y Trilingüe",
       "status": "Pendiente",
-      "summary": "Desarrollo del esquema horizontal con animaciones secuenciales, 3 portafolios (~6 obras variables c/u), Nosotros (3 personas) y motor ES / EN / JA."
+      "summary": "Implementación productiva del recorrido horizontal fluido, 3 portafolios (~6 obras variables c/u), Modo Presentación, Nosotros (estudio familiar) y motor ES / EN / JA."
     },
     {
       "id": "f3",
@@ -35,7 +35,7 @@
       "weeks": "Semanas 4 – 5",
       "title": "CMS de Blogs con Categorías y Motor de Contacto",
       "status": "Pendiente",
-      "summary": "Panel privado /admin (acceso discreto por ícono) para crear categorías y publicar artículos con fotos internas + cuerpo vertical de lectura."
+      "summary": "Panel privado /admin (acceso discreto desde la primera vista) para gestionar categorías y publicar artículos en lectura vertical con fotografías internas."
     },
     {
       "id": "f4",
@@ -43,121 +43,120 @@
       "weeks": "Semana 6",
       "title": "Carga de Obras, Dominio Medelsa y Lanzamiento",
       "status": "Pendiente",
-      "summary": "Optimización y carga de proyectos por portafolio, enlace DNS al dominio existente de Medelsa y liberación en vivo."
+      "summary": "Optimización y carga de proyectos por portafolio, enlace DNS al dominio existente de Medelsa y liberación en vivo ($0 USD / mes)."
     }
   ],
   "modules": [
     {
       "id": "m1",
-      "name": "Esquema Horizontal Secuencial & 3 Variaciones de Paleta",
+      "name": "Identidad Única Luis Barragán & Wordmark Animado Medelsa.",
       "status": "En Construcción",
-      "detail": "Recorrido horizontal guiado por scroll con animaciones en todo el sitio y comparativa en vivo: Naranja/Gris/Blanco, Bauhaus y Luis Barragán."
+      "detail": "Paleta única inspirada en arquitectura mexicana contemporánea (rosa mexicano, lavanda, ocre, celosías, estuco y piedra) + logotipo puramente tipográfico animado y recorrido horizontal ágil."
     },
     {
       "id": "m2",
-      "name": "Portafolios en Libros con Efecto Hojear (~6 Obras c/u)",
+      "name": "3 Portafolios Full-Screen & Tarjetas Apiladas Simétricas",
       "status": "En Construcción",
-      "detail": "3 libros por pantalla con swipe, apertura animada y animación de vuelta de página al recorrer los proyectos."
+      "detail": "Cada uno de los 3 cuadernos ocupa toda la pantalla; al abrirlo se recorren ~6 proyectos mediante slides apilados simétricos hacia adelante y atrás."
     },
     {
       "id": "m3",
-      "name": "Detalle de Proyecto Estilo Cuaderno de Dibujo (Sketchbook)",
+      "name": "Cuaderno Sketch (Papel Fibroso) + Modo Presentación Público",
       "status": "En Construcción",
-      "detail": "Estética impresa sobre fondo sketch, estructura variable por obra (plano, renders, fachadas, cortes, año, status, cliente, m²) y fotos incrustadas no expandibles."
+      "detail": "Efecto impreso/embebido sobre papel artesanal fibroso con modo de fusión, proyecto insignia completo (9 bloques), obras variables no expandibles y herramienta de pantalla completa para presentar a clientes."
     },
     {
       "id": "m4",
-      "name": "Nosotros (Foto Principal + 3 Integrantes)",
-      "status": "Pendiente",
-      "detail": "Recorrido horizontal con fotografía del estudio y semblanza individual (foto, nombre, rol y bio) de las 3 personas clave."
+      "name": "Nosotros — Estudio de Arquitectura Familiar",
+      "status": "En Revisión",
+      "detail": "Narrativa enfocada en la familia detrás de Medelsa. con foto principal del Estudio y semblanzas individuales (por confirmar si son 4 o 5 integrantes)."
     },
     {
       "id": "m5",
-      "name": "Blog Categorizado (Selección Horizontal + Lectura Vertical) y /admin",
+      "name": "Blog Categorizado (Lectura Vertical) y CMS Privado /admin",
       "status": "En Construcción",
-      "detail": "Listado de blogs con dinámica de libros y categorías editables desde /admin; cuerpo del artículo en lectura vertical."
+      "detail": "Listado horizontal con categorías editables y artículos en cuerpo vertical; acceso discreto oculto en la primera vista del sitio (alcance Opción A)."
     },
     {
       "id": "m6",
-      "name": "Motor Trilingüe (ES / EN / JA) e Infraestructura $0 USD",
+      "name": "Motor Trilingüe (ES / EN / JA), Móvil e Infraestructura $0 USD",
       "status": "Pendiente",
-      "detail": "Navegación instantánea en 3 idiomas sobre nube de Google con certificado SSL y cero rentas mensuales."
+      "detail": "Adaptación artística elegante para móviles, navegación en 3 idiomas y despliegue sobre dominio propio sin rentas mensuales."
     }
   ],
   "clientInputs": [
     {
       "id": "in1",
-      "title": "Definición Completa de Estructura y Selección de Paleta",
-      "detail": "Primer avance acordado (esquema horizontal, libros, cuaderno de dibujo y blog categorizado); falta cerrar secciones restantes y elegir paleta final.",
+      "title": "Validación del Diseño Final (Estilo Luis Barragán) y Secciones",
+      "detail": "Estilo visual ya definido como paleta única Luis Barragán (arquitectura mexicana contemporánea). Falta aprobación sobre el prototipo final y cierre de bloques en Inicio y Menciones.",
       "owner": "Dirección Medelsa",
       "status": "En Revisión",
       "items": [
-        "Confirmar qué bloques se quedan, se ajustan o faltan en Inicio, Menciones y Contacto.",
-        "Seleccionar la paleta cromática definitiva sobre el prototipo: 1) Naranja, Gris y Blanco, 2) Paleta Bauhaus o 3) Paleta Luis Barragán."
+        "Revisar y aprobar el prototipo final (nueva intro, wordmark tipográfico animado Medelsa., papel artesanal fibroso con efecto impreso, modo presentación público y versión móvil).",
+        "Confirmar bloques definitivos de Inicio y si la sección Menciones se conserva, se renombra o se omite."
       ]
     },
     {
       "id": "in2",
-      "title": "Enfoque de Marca Web (Branding Aislado para Medelsa.)",
-      "detail": "Medelsa usará su nombre con una identidad visual y logotipo animado nuevos exclusivos para el sitio web (no se reutilizará el branding anterior).",
+      "title": "Narrativa del Estudio Familiar (Branding Web Medelsa.)",
+      "detail": "El sitio usa un branding web exclusivo con el wordmark animado Medelsa. y una narrativa centrada en su origen como estudio de arquitectura familiar.",
       "owner": "Dirección / Marca Medelsa",
-      "status": "En Revisión",
+      "status": "Pendiente",
       "items": [
-        "Aprobar propuesta de logotipo / isotipo animado exclusivo para el sitio web de Medelsa.",
-        "Compartir historia breve, enfoque arquitectónico y 3 valores o palabras clave del Estudio (nosotros redactamos los textos finales a partir de esta base)."
+        "Aprobar la propuesta tipográfica animada de Medelsa. (sin ícono adicional).",
+        "Compartir historia breve de la familia, enfoque arquitectónico y 3 valores clave del Estudio (Uanify redacta los textos finales a partir de esta base)."
       ]
     },
     {
       "id": "in3",
-      "title": "Nosotros: Foto Principal y Equipo (3 Personas)",
-      "detail": "Material fotográfico y semblanzas para la sección horizontal de Nosotros.",
+      "title": "Nosotros: Foto Principal y Familia (Confirmar 4 o 5 Integrantes)",
+      "detail": "Material fotográfico y semblanzas para presentar a la familia que conforma el estudio arquitectónico.",
       "owner": "Dirección Medelsa",
       "status": "Pendiente",
       "items": [
-        "1 fotografía principal horizontal del Estudio en alta resolución (como la vista actual).",
-        "Persona 01: Fotografía individual, Nombre completo, Rol / cargo y Bio breve.",
-        "Persona 02: Fotografía individual, Nombre completo, Rol / cargo y Bio breve.",
-        "Persona 03: Fotografía individual, Nombre completo, Rol / cargo y Bio breve."
+        "Confirmar el número exacto de integrantes familiares a mostrar (4 o 5 personas).",
+        "1 fotografía principal horizontal del Estudio / familia en alta resolución.",
+        "Por cada integrante: Fotografía individual, Nombre completo, Rol / especialidad y Bio breve (2 a 3 líneas)."
       ]
     },
     {
       "id": "in4",
-      "title": "Los 3 Portafolios y ~6 Proyectos por Portafolio",
-      "detail": "Carpetas organizadas por portafolio y por obra. Cada proyecto puede variar en estructura e incluir distintos elementos.",
+      "title": "Los 3 Portafolios Full-Screen y ~6 Proyectos por Portafolio",
+      "detail": "Carpetas organizadas por portafolio y por obra. Al menos 1 proyecto insignia debe incluir los 9 elementos completos; los demás pueden variar libremente en estructura.",
       "owner": "Equipo de Proyectos Medelsa",
       "status": "Pendiente",
       "items": [
-        "Nombre definitivo y breve descripción de cada uno de los 3 libros / portafolios.",
-        "Por cada proyecto (~6 proyectos por portafolio), compartir una subcarpeta con los elementos que tenga esa obra:",
-        "• Planos arquitectónicos (archivos de imagen limpios en buena resolución).",
+        "Nombre definitivo, subtítulo y fotografía de portada para cada uno de los 3 libros / portafolios.",
+        "Por cada proyecto (~6 proyectos por portafolio), compartir una subcarpeta con los elementos disponibles de esa obra:",
+        "• Planos arquitectónicos (archivos limpios en alta resolución).",
         "• Renders del proyecto.",
-        "• Fotografías de fachadas / obra exterior e interior.",
+        "• Fotografías de fachadas y vistas exteriores/interiores.",
         "• Cortes / secciones arquitectónicas.",
-        "• Ficha de datos (según aplique a cada obra): Nombre del proyecto, Año, Status (ej. Construido / En obra / En diseño), Cliente (o 'Privado'), Metros cuadrados (m²) y Descripción o puntos clave."
+        "• Ficha técnica (según aplique a cada obra): Nombre, Año, Status (Construido / En obra / En diseño), Cliente (o 'Privado'), Metros cuadrados (m²) y Descripción."
       ]
     },
     {
       "id": "in5",
-      "title": "Blog Categorizado y Menciones",
-      "detail": "Categorías iniciales para clasificar artículos del blog y listado de reconocimientos del Estudio.",
+      "title": "Blog Categorizado, Menciones y Correos para /admin",
+      "detail": "Categorías iniciales para organizar el Blog, reconocimientos opcionales y cuentas autorizadas para el acceso discreto a /admin.",
       "owner": "Dirección Medelsa",
       "status": "Pendiente",
       "items": [
-        "Listado de categorías iniciales para el Blog (ej. Procesos, Obra, Materialidad, Ensayos — después podrán crear más desde /admin).",
-        "Opcional para lanzamiento: 1 a 3 artículos iniciales (título, categoría, fecha, foto de portada, texto y fotos internas).",
-        "Si se conserva la sección Menciones: listado de premios, publicaciones o concursos (título, medio/institución, año y foto opcional)."
+        "Listado de categorías iniciales para el Blog (luego podrán crear, editar y eliminar categorías libremente en /admin).",
+        "Opcional para lanzamiento: 1 a 3 artículos iniciales (título, categoría, fecha, portada, texto y fotos internas) + correo(s) autorizado(s) para /admin.",
+        "Si se conserva Menciones: listado de premios, publicaciones o concursos (título, medio/institución, año y foto opcional)."
       ]
     },
     {
       "id": "in6",
       "title": "Contacto Oficial y Dominio Existente de Medelsa",
-      "detail": "Datos de recepción de prospectos y contacto técnico para apuntar el dominio actual sin afectar sus correos.",
+      "detail": "Canales oficiales de recepción de prospectos y contacto técnico para apuntar su dominio actual sin interrumpir correos.",
       "owner": "Administración / Comercial Medelsa",
       "status": "Pendiente",
       "items": [
-        "Número de WhatsApp receptor de prospectos, correo electrónico oficial de contacto y teléfono público.",
-        "Ubicación visible en el sitio (ej. León, Guanajuato · Todo México) y Razón Social para el Aviso de Privacidad.",
-        "Contacto o acceso del administrador actual del dominio de Medelsa (usado en sus correos) para configurar los registros DNS al momento del lanzamiento."
+        "Número de WhatsApp receptor, correo oficial de contacto, teléfono público (opcional) y redes sociales.",
+        "Razón Social para el Aviso de Privacidad (ubicación mostrada: Guanajuato, México · Todo México).",
+        "Contacto o acceso del administrador actual del dominio de Medelsa para configurar los registros DNS al lanzamiento."
       ]
     }
   ],
@@ -168,45 +167,45 @@
     "proposalLabel": "Ver Propuesta Comercial"
   },
   "nextSession": {
-    "title": "Cierre de Estructura Completa y Revisión de Avance Visual",
+    "title": "Validación de Diseño Final (Luis Barragán) y Entrega de Insumos",
     "date": "Por confirmar con el equipo de Medelsa",
     "format": "Sesión de trabajo · 45 min",
     "agenda": [
-      "Terminar de definir la estructura completa de todas las páginas del sitio.",
-      "Revisar el primer avance visual horizontal, libros hojeables y las 3 paletas de marca.",
-      "Alinear entrega de información de marca, los 3 integrantes y primeros proyectos."
+      "Validar el prototipo final estilo Luis Barragán (nueva intro, papel fibroso impreso, modo presentación público y móvil).",
+      "Confirmar integrantes familiares en Nosotros (4 o 5) y los nombres de los 3 libros de portafolio.",
+      "Alinear entrega de carpetas con proyectos, historia del Estudio y contacto técnico del dominio."
     ]
   },
   "agreements": [
     {
       "date": "Validado",
-      "title": "Experiencia Horizontal Secuencial (Blog Vertical)",
-      "detail": "Todas las páginas se recorren horizontalmente mediante scroll y animaciones; únicamente el cuerpo de lectura del Blog será vertical."
+      "title": "Identidad Única: Paleta Luis Barragán y Arquitectura Mexicana Moderna",
+      "detail": "Una sola línea estética consolidada (rosa mexicano, lavanda, ocre, celosías, estuco, piedra y papel artesanal fibroso) con wordmark tipográfico animado Medelsa."
     },
     {
       "date": "Validado",
-      "title": "3 Libros de Portafolio con Animación al Hojear",
-      "detail": "Visualización de 1 libro por pantalla con swipe, apertura interactiva y efecto de hojear entre los ~6 proyectos de cada categoría."
+      "title": "Recorrido Horizontal Fluido (Blog en Lectura Vertical)",
+      "detail": "Navegación horizontal continua y ágil en todo el sitio con animaciones reactivas; únicamente el cuerpo de lectura de artículos del Blog será vertical."
     },
     {
       "date": "Validado",
-      "title": "Detalle de Obra Estilo Cuaderno de Dibujo (Fotos Fijas)",
-      "detail": "Estética impresa sobre fondo sketch con estructura adaptable por proyecto (planos, renders, fachadas, cortes, datos) y sin expansión de fotografías."
+      "title": "3 Cuadernos Full-Screen y Slides Apilados Simétricos",
+      "detail": "Cada portafolio ocupa la pantalla completa como portada de libro y abre un mazo simétrico de tarjetas/slides para recorrer sus ~6 proyectos."
     },
     {
       "date": "Validado",
-      "title": "Nosotros con Equipo de 3 Personas",
-      "detail": "Se mantiene la fotografía principal del estudio y se integra la ficha de 3 personas (foto, nombre, rol y semblanza)."
+      "title": "Cuaderno Sketch Impreso + Modo Presentación Público",
+      "detail": "Contenido fundido/impreso sobre papel artesanal fibroso sin fotos expandibles, estructura variable por obra y modo presentación a pantalla completa para juntas con clientes."
     },
     {
       "date": "Validado",
-      "title": "Comparativa de 3 Paletas de Marca",
-      "detail": "Se presentarán en vivo 3 variaciones cromáticas: Naranja/Gris/Blanco, paleta Bauhaus y paleta Luis Barragán."
+      "title": "Nosotros: Estudio de Arquitectura Familiar",
+      "detail": "Narrativa enfocada en la familia detrás de Medelsa., combinando fotografía principal del Estudio con las semblanzas individuales de cada integrante."
     },
     {
       "date": "Validado",
-      "title": "Blog Categorizado y Panel /admin Discreto",
-      "detail": "Selección de artículos estilo portafolio con categorías editables desde /admin (acceso por ícono) y alcance Opción A ($22,000 MXN)."
+      "title": "Blog Categorizado y Acceso Discreto a /admin desde Inicio",
+      "detail": "CMS exclusivo para Blogs y Categorías (alcance Opción A) accesible desde un detalle imperceptible en la primera vista del sitio."
     }
   ],
   "support": {

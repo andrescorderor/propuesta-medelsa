@@ -117,12 +117,12 @@
               <span class="pill">$22,000 MXN · Opción A</span>
             </div>
             <div class="task-item">
-              <span><strong>30% Anticipo ($6,600 MXN)</strong></span>
-              <span class="pill" id="vAnticipo">Pendiente</span>
+              <span><strong id="vAnticipoLabel">Anticipo / Abono Recibido ($8,000 MXN)</strong></span>
+              <span class="pill" id="vAnticipo">Recibido ✓</span>
             </div>
             <div class="task-item">
-              <span><strong>70% Contra Entrega ($15,400 MXN)</strong></span>
-              <span class="pill" id="vEntrega">Pendiente</span>
+              <span><strong id="vEntregaLabel">Saldo Contra Entrega ($14,000 MXN)</strong></span>
+              <span class="pill amber" id="vEntrega">Pendiente</span>
             </div>
             <p id="vFinNotes" style="font-size:0.84rem;color:var(--muted);line-height:1.5"></p>
           </div>
@@ -195,13 +195,19 @@
         document.getElementById("vPhase").textContent = state.project.currentPhase;
         document.getElementById("vGoLive").textContent = state.project.targetGoLive;
 
+        const fmtMxn = (n) => "$" + Number(n || 0).toLocaleString("es-MX") + " MXN";
+        const paid = state.finances.paidMxn ?? (state.finances.anticipoPaid ? state.finances.anticipoMxn : 0);
+        const remaining = state.finances.remainingMxn ?? Math.max(0, (state.finances.totalMxn || 22000) - paid);
+        document.getElementById("vAnticipoLabel").textContent = `Abono / Anticipo (${fmtMxn(paid)})`;
+        document.getElementById("vEntregaLabel").textContent = `Saldo Contra Entrega (${fmtMxn(remaining)})`;
+
         const antEl = document.getElementById("vAnticipo");
-        antEl.textContent = state.finances.anticipoPaid ? "Recibido ✓" : "Pendiente";
-        antEl.className = state.finances.anticipoPaid ? "pill" : "pill amber";
+        antEl.textContent = paid > 0 ? `Recibido (${fmtMxn(paid)}) ✓` : "Pendiente";
+        antEl.className = paid > 0 ? "pill" : "pill amber";
 
         const entEl = document.getElementById("vEntrega");
-        entEl.textContent = state.finances.entregaPaid ? "Recibido ✓" : "Pendiente";
-        entEl.className = state.finances.entregaPaid ? "pill" : "pill amber";
+        entEl.textContent = remaining === 0 || state.finances.entregaPaid ? "Liquidado ✓" : `Pendiente (${fmtMxn(remaining)})`;
+        entEl.className = remaining === 0 || state.finances.entregaPaid ? "pill" : "pill amber";
 
         document.getElementById("vFinNotes").textContent = state.finances.notes || "";
         document.getElementById("nsTitle").textContent = state.nextSession.title || "";
