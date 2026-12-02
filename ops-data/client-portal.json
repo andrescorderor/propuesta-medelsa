@@ -73,9 +73,9 @@
     },
     {
       "id": "m5",
-      "name": "Blog Categorizado (Lectura Vertical) y CMS Privado /admin",
+      "name": "Blog Categorizado, Subida de Fotos y Programación (/admin)",
       "status": "En Construcción",
-      "detail": "Listado horizontal con filtros siempre accesibles, categorías editables y artículos en cuerpo vertical; acceso discreto en la vista inicial."
+      "detail": "3 módulos claros en /admin (listado, nueva entrada y categorías) con subida directa de portada/fotos internas y publicación inmediata o programada."
     },
     {
       "id": "m6",
@@ -116,16 +116,6 @@
     "proposalUrl": "https://andrescorderor.github.io/propuesta-medelsa/",
     "proposalLabel": "Ver Propuesta Comercial"
   },
-  "nextSession": {
-    "title": "Validación de Diseño Final y Carpeta Google Drive",
-    "date": "Por confirmar con Medelsa",
-    "format": "Revisión ejecutiva · 30 min",
-    "agenda": [
-      "Aprobar diseño final estilo arquitectura mexicana moderna en prototipo.",
-      "Confirmar carpeta compartida de Google Drive con portafolios e información base."
-    ]
-  },
-  "agreements": [],
   "support": {
     "company": "Uanify",
     "tagline": "Ingeniería de Software e IA Estratégica",
