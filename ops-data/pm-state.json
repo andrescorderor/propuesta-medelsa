@@ -168,8 +168,8 @@
   },
   "agreements": [],
   "aiSync": {
-    "lastRunAt": "2026-12-02T22:06:00.000Z",
-    "lastCommitSha": "cad1d35",
-    "lastSummary": "Portal del cliente simplificado a flujo Google Drive (arquitectura mexicana moderna) y familia de 4 confirmada."
+    "lastRunAt": "2026-12-02T22:08:34.903Z",
+    "lastCommitSha": "99e35df",
+    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
   }
 }
