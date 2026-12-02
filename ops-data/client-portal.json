@@ -35,7 +35,7 @@
       "weeks": "Semanas 4 – 5",
       "title": "CMS de Blogs con Categorías y Motor de Contacto",
       "status": "Pendiente",
-      "summary": "Panel privado /admin (acceso discreto desde la primera vista) para gestionar categorías y publicar artículos en lectura vertical con fotografías internas."
+      "summary": "Panel privado /admin (acceso discreto desde la primera vista) en Firebase para gestionar categorías y publicar artículos en lectura vertical con fotografías internas."
     },
     {
       "id": "f4",

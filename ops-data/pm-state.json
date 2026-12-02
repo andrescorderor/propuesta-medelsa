@@ -250,8 +250,8 @@
     }
   ],
   "aiSync": {
-    "lastRunAt": "2026-12-02T21:08:00.000Z",
-    "lastCommitSha": "7a510ae",
-    "lastSummary": "Actualización manual de estado tras pago de $8,000 MXN y cierre de dirección visual única Luis Barragán."
+    "lastRunAt": "2026-12-02T21:13:59.272Z",
+    "lastCommitSha": "99e35df",
+    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
   }
 }
