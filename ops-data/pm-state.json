@@ -10,7 +10,7 @@
     "healthStatus": "En Diseño Final de Prototipo",
     "healthTone": "green",
     "progressPercent": 20,
-    "currentPhase": "Fase 01 · Prototipo Final (Estilo Luis Barragán)",
+    "currentPhase": "Fase 01 · Prototipo Final (Arquitectura Mexicana Moderna)",
     "targetGoLive": "6 semanas tras aprobar diseño final e insumos",
     "lastUpdated": "2 de diciembre de 2026"
   },
@@ -31,9 +31,9 @@
       "id": "f1",
       "code": "Fase 01",
       "weeks": "Semana 1",
-      "title": "Dirección Visual Única (Luis Barragán) y Prototipo Final",
+      "title": "Dirección Visual (Arquitectura Mexicana Moderna) y Prototipo Final",
       "status": "En Construcción",
-      "summary": "Diseño UI/UX definitivo con paleta única Luis Barragán (arquitectura mexicana contemporánea), papel artesanal fibroso con modos de fusión, 3 libros full-screen, tarjetas simétricas, modo presentación público y CMS demo interactivo."
+      "summary": "Diseño UI/UX definitivo con estilo arquitectura mexicana moderna, papel artesanal fibroso impreso, 3 libros full-screen, modo presentación avanzado y CMS interactivo de blogs."
     },
     {
       "id": "f2",
@@ -41,7 +41,7 @@
       "weeks": "Semanas 2 – 3",
       "title": "Desarrollo Horizontal, Estudio Familiar, Libros y Trilingüe",
       "status": "Pendiente",
-      "summary": "Implementación productiva del recorrido horizontal fluido, 3 portafolios (~6 obras variables c/u), Modo Presentación, Nosotros (estudio familiar) y motor ES / EN / JA."
+      "summary": "Implementación productiva del recorrido horizontal fluido, 3 portafolios (~6 obras variables c/u), Modo Presentación, Nosotros (familia de 4) y motor ES / EN / JA."
     },
     {
       "id": "f3",
@@ -49,7 +49,7 @@
       "weeks": "Semanas 4 – 5",
       "title": "CMS de Blogs con Categorías y Motor de Contacto",
       "status": "Pendiente",
-      "summary": "Panel privado /admin (acceso discreto desde la primera vista) en Firebase para gestionar categorías y publicar artículos en lectura vertical con fotografías internas."
+      "summary": "Panel privado /admin (acceso discreto desde la primera vista) para gestionar categorías y publicar artículos en lectura vertical con fotografías internas."
     },
     {
       "id": "f4",
@@ -63,39 +63,39 @@
   "modules": [
     {
       "id": "m1",
-      "name": "Identidad Única Luis Barragán & Wordmark Animado Medelsa.",
+      "name": "Identidad Arquitectura Mexicana Moderna & Wordmark Medelsa.",
       "status": "En Construcción",
-      "detail": "Paleta única inspirada en arquitectura mexicana contemporánea (rosa mexicano, lavanda, ocre, celosías, estuco y piedra) + logotipo puramente tipográfico animado y recorrido horizontal ágil."
+      "detail": "Lenguaje visual cálido y contemporáneo (estuco, piedra, celosías, acentos cromáticos mexicanos y papel artesanal fibroso) con tipografía animada Medelsa."
     },
     {
       "id": "m2",
       "name": "3 Portafolios Full-Screen & Tarjetas Apiladas Simétricas",
       "status": "En Construcción",
-      "detail": "Cada uno de los 3 cuadernos ocupa toda la pantalla; al abrirlo se recorren ~6 proyectos mediante slides apilados simétricos hacia adelante y atrás."
+      "detail": "Cada uno de los 3 cuadernos ocupa toda la pantalla; al abrirlo se recorren ~6 proyectos mediante slides apilados simétricos."
     },
     {
       "id": "m3",
       "name": "Cuaderno Sketch (Papel Fibroso) + Modo Presentación Público",
       "status": "En Construcción",
-      "detail": "Efecto impreso/embebido sobre papel artesanal fibroso con modo de fusión, proyecto insignia completo (9 bloques), obras variables no expandibles y herramienta de pantalla completa para presentar a clientes."
+      "detail": "Efecto impreso sobre papel fibroso sin fotos expandibles, obras con estructura variable y herramienta de presentación a pantalla completa para juntas con clientes."
     },
     {
       "id": "m4",
-      "name": "Nosotros — Estudio de Arquitectura Familiar",
+      "name": "Nosotros (Familia de 4) y Menciones con Enlaces",
       "status": "En Revisión",
-      "detail": "Narrativa enfocada en la familia detrás de Medelsa. con foto principal del Estudio y semblanzas individuales (por confirmar si son 4 o 5 integrantes)."
+      "detail": "Narrativa del estudio familiar (4 integrantes: 2 padres y 2 hijos jóvenes) y galería horizontal compacta de menciones con enlaces externos configurables."
     },
     {
       "id": "m5",
       "name": "Blog Categorizado (Lectura Vertical) y CMS Privado /admin",
       "status": "En Construcción",
-      "detail": "Listado horizontal con categorías editables y artículos en cuerpo vertical; acceso discreto oculto en la primera vista del sitio (alcance Opción A)."
+      "detail": "Listado horizontal con filtros siempre accesibles, categorías editables y artículos en cuerpo vertical; acceso discreto en la vista inicial."
     },
     {
       "id": "m6",
       "name": "Motor Trilingüe (ES / EN / JA), Móvil e Infraestructura $0 USD",
       "status": "Pendiente",
-      "detail": "Adaptación artística elegante para móviles, navegación en 3 idiomas y despliegue sobre dominio propio sin rentas mensuales."
+      "detail": "Experiencia adaptada a móviles con el mismo carácter artístico, 3 idiomas y despliegue en dominio propio sin rentas mensuales."
     }
   ],
   "internalTasks": [
@@ -107,19 +107,19 @@
     },
     {
       "id": "t2",
-      "title": "Habilitar acceso directo al Portal del Cliente desde el link de la Propuesta",
+      "title": "Habilitar Portal del Cliente accesible desde el enlace de la Propuesta (simplificado a Google Drive)",
       "priority": "Alta",
       "done": true
     },
     {
       "id": "t3",
-      "title": "Aplicar ronda definitiva en v0 (Paleta única Luis Barragán, papel fibroso multiply, modo presentación público, tarjetas simétricas, wordmark animado, CMS demo y familia en Nosotros)",
+      "title": "Aplicar ronda definitiva en v0 (Arquitectura Mexicana Moderna con más color, sin vacíos ni traslapes, familia de 4, modo presentación UX avanzada, proyectos ricos, drag sin arrastre de imagen, filtros persistentes y botón Inicio)",
       "priority": "Alta",
       "done": false
     },
     {
       "id": "t4",
-      "title": "Validar con Medelsa si el estudio familiar mostrará 4 o 5 integrantes y cerrar insumos de proyectos/marca",
+      "title": "Recibir carpeta compartida de Google Drive con portafolios e información base de Medelsa",
       "priority": "Alta",
       "done": false
     },
@@ -133,125 +133,43 @@
   "clientInputs": [
     {
       "id": "in1",
-      "title": "Validación del Diseño Final (Estilo Luis Barragán) y Secciones",
-      "detail": "Estilo visual ya definido como paleta única Luis Barragán (arquitectura mexicana contemporánea). Falta aprobación sobre el prototipo final y cierre de bloques en Inicio y Menciones.",
-      "owner": "Dirección Medelsa",
-      "status": "En Revisión",
+      "title": "Carpeta Google Drive · Portafolios y Proyectos",
+      "detail": "Compartir una carpeta de Google Drive con 3 subcarpetas (una por portafolio) y dentro una carpeta por obra con el material disponible.",
+      "owner": "Equipo Medelsa",
+      "status": "Pendiente",
       "items": [
-        "Revisar y aprobar el prototipo final (nueva intro, wordmark tipográfico animado Medelsa., papel artesanal fibroso con efecto impreso, modo presentación público y versión móvil).",
-        "Confirmar bloques definitivos de Inicio y si la sección Menciones se conserva, se renombra o se omite."
+        "Nombre definitivo y portada deseada para cada uno de los 3 portafolios.",
+        "Por cada proyecto (~6 por portafolio): fotografías de fachadas, renders, planos y cortes que tengan disponibles.",
+        "Nota sencilla por obra con sus datos básicos: año, estatus, cliente (o 'Privado'), m² y descripción breve."
       ]
     },
     {
       "id": "in2",
-      "title": "Narrativa del Estudio Familiar (Branding Web Medelsa.)",
-      "detail": "El sitio usa un branding web exclusivo con el wordmark animado Medelsa. y una narrativa centrada en su origen como estudio de arquitectura familiar.",
-      "owner": "Dirección / Marca Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "Aprobar la propuesta tipográfica animada de Medelsa. (sin ícono adicional).",
-        "Compartir historia breve de la familia, enfoque arquitectónico y 3 valores clave del Estudio (Uanify redacta los textos finales a partir de esta base)."
-      ]
-    },
-    {
-      "id": "in3",
-      "title": "Nosotros: Foto Principal y Familia (Confirmar 4 o 5 Integrantes)",
-      "detail": "Material fotográfico y semblanzas para presentar a la familia que conforma el estudio arquitectónico.",
+      "title": "Carpeta Google Drive · Información Base del Estudio",
+      "detail": "Archivos sencillos con la información esencial de la empresa para adaptar textos, equipo, blog, contacto y dominio.",
       "owner": "Dirección Medelsa",
       "status": "Pendiente",
       "items": [
-        "Confirmar el número exacto de integrantes familiares a mostrar (4 o 5 personas).",
-        "1 fotografía principal horizontal del Estudio / familia en alta resolución.",
-        "Por cada integrante: Fotografía individual, Nombre completo, Rol / especialidad y Bio breve (2 a 3 líneas)."
-      ]
-    },
-    {
-      "id": "in4",
-      "title": "Los 3 Portafolios Full-Screen y ~6 Proyectos por Portafolio",
-      "detail": "Carpetas organizadas por portafolio y por obra. Al menos 1 proyecto insignia debe incluir los 9 elementos completos; los demás pueden variar libremente en estructura.",
-      "owner": "Equipo de Proyectos Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "Nombre definitivo, subtítulo y fotografía de portada para cada uno de los 3 libros / portafolios.",
-        "Por cada proyecto (~6 proyectos por portafolio), compartir una subcarpeta con los elementos disponibles de esa obra:",
-        "• Planos arquitectónicos (archivos limpios en alta resolución).",
-        "• Renders del proyecto.",
-        "• Fotografías de fachadas y vistas exteriores/interiores.",
-        "• Cortes / secciones arquitectónicas.",
-        "• Ficha técnica (según aplique a cada obra): Nombre, Año, Status (Construido / En obra / En diseño), Cliente (o 'Privado'), Metros cuadrados (m²) y Descripción."
-      ]
-    },
-    {
-      "id": "in5",
-      "title": "Blog Categorizado, Menciones y Correos para /admin",
-      "detail": "Categorías iniciales para organizar el Blog, reconocimientos opcionales y cuentas autorizadas para el acceso discreto a /admin.",
-      "owner": "Dirección Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "Listado de categorías iniciales para el Blog (luego podrán crear, editar y eliminar categorías libremente en /admin).",
-        "Opcional para lanzamiento: 1 a 3 artículos iniciales (título, categoría, fecha, portada, texto y fotos internas) + correo(s) autorizado(s) para /admin.",
-        "Si se conserva Menciones: listado de premios, publicaciones o concursos (título, medio/institución, año y foto opcional)."
-      ]
-    },
-    {
-      "id": "in6",
-      "title": "Contacto Oficial y Dominio Existente de Medelsa",
-      "detail": "Canales oficiales de recepción de prospectos y contacto técnico para apuntar su dominio actual sin interrumpir correos.",
-      "owner": "Administración / Comercial Medelsa",
-      "status": "Pendiente",
-      "items": [
-        "Número de WhatsApp receptor, correo oficial de contacto, teléfono público (opcional) y redes sociales.",
-        "Razón Social para el Aviso de Privacidad (ubicación mostrada: Guanajuato, México · Todo México).",
-        "Contacto o acceso del administrador actual del dominio de Medelsa para configurar los registros DNS al lanzamiento."
+        "Historia breve del estudio familiar, foto principal y ficha de los 4 integrantes (2 padres y 2 hijos jóvenes: foto, nombre, rol y bio breve).",
+        "Listado de menciones o publicaciones con sus enlaces externos (si aplica) y categorías iniciales para el Blog.",
+        "Canales oficiales de contacto (WhatsApp, correo, redes, razón social) y contacto del administrador del dominio actual."
       ]
     }
   ],
-  "meetingNotes": "02/12/2026: Definición de diseño final casi definitivo. Pago recibido de $8,000 MXN (saldo pendiente $14,000 MXN sobre Opción A de $22,000 MXN). Cambios cerrados: 1) Estilo visual único: Paleta Luis Barragán (rosa mexicano, lavanda, ocre, celosías, estuco y piedra) inspirada en arquitectura mexicana contemporánea moderna — ya sin selector de 3 paletas. 2) Efecto sketch sobre papel artesanal fibroso real (textura orgánica con fibras) usando modos de fusión (multiply) para que planos, cortes, tipografía y fotos se vean genuinamente impresos en la hoja. 3) 1 proyecto completo con los 9 campos/bloques (plano, renders, fachadas, cortes, año, status, cliente, descripción, m²) + obras hermanas variables. 4) Herramienta pública de Modo Presentación a pantalla completa dentro de cada proyecto para presentar frente a clientes. 5) 3 cuadernos full-screen (cada portada ocupa toda la pantalla). 6) Tarjetas/slides con animación completamente simétrica adelante y atrás; scroll horizontal optimizado sin vacíos lentos. 7) Nosotros enfocado en que son una familia arquitectónica (confirmar 4 vs 5 integrantes). 8) Wordmark puramente tipográfico animado Medelsa. (sin ícono) + nueva propuesta de Intro/Hero. 9) Acceso discreto al /admin ubicado en la primera vista del sitio (Inicio) en un detalle imperceptible. 10) Blog y /admin 100% interactivos en modo demo sin BD en el prototipo.",
+  "meetingNotes": "02/12/2026 (ronda 2): Confirmado que el estudio familiar son 4 personas (2 padres y 2 hijos jóvenes, hombre y mujer). Pago recibido: $8,000 MXN (saldo $14,000 MXN). Portal del cliente simplificado (sin copiar checklist, sin Acuerdos ni Próxima Sesión, enfocado en carpeta compartida de Google Drive y referido como estilo arquitectura mexicana moderna). Ajustes clave al prototipo v0: llenar vacíos blancos con arquitectura de color real, intro con mucho más color, corregir texto encimado sobre foto y header recortado, evitar arrastre de imágenes con el mouse, enriquecer contenido real de los proyectos (renders, planos detallados, fachadas, cortes, ficha técnica), Modo Presentación con herramientas UX especiales, Menciones compactas (múltiples por pantalla) con enlace externo configurable, filtros siempre accesibles/estáticos al navegar, botón claro de Inicio, quitar 'Made with intention', actualizar año a 2026 e integrar crédito discreto de Uanify.",
   "nextSession": {
-    "title": "Validación de Diseño Final (Luis Barragán) y Entrega de Insumos",
-    "date": "Por confirmar con el equipo de Medelsa",
-    "format": "Sesión de trabajo · 45 min",
+    "title": "Validación de Diseño Final y Carpeta Google Drive",
+    "date": "Por confirmar con Medelsa",
+    "format": "Revisión ejecutiva · 30 min",
     "agenda": [
-      "Validar el prototipo final estilo Luis Barragán (nueva intro, papel fibroso impreso, modo presentación público y móvil).",
-      "Confirmar integrantes familiares en Nosotros (4 o 5) y los nombres de los 3 libros de portafolio.",
-      "Alinear entrega de carpetas con proyectos, historia del Estudio y contacto técnico del dominio."
+      "Aprobar diseño final estilo arquitectura mexicana moderna en prototipo.",
+      "Confirmar carpeta compartida de Google Drive con portafolios e información base."
     ]
   },
-  "agreements": [
-    {
-      "date": "Validado",
-      "title": "Identidad Única: Paleta Luis Barragán y Arquitectura Mexicana Moderna",
-      "detail": "Una sola línea estética consolidada (rosa mexicano, lavanda, ocre, celosías, estuco, piedra y papel artesanal fibroso) con wordmark tipográfico animado Medelsa."
-    },
-    {
-      "date": "Validado",
-      "title": "Recorrido Horizontal Fluido (Blog en Lectura Vertical)",
-      "detail": "Navegación horizontal continua y ágil en todo el sitio con animaciones reactivas; únicamente el cuerpo de lectura de artículos del Blog será vertical."
-    },
-    {
-      "date": "Validado",
-      "title": "3 Cuadernos Full-Screen y Slides Apilados Simétricos",
-      "detail": "Cada portafolio ocupa la pantalla completa como portada de libro y abre un mazo simétrico de tarjetas/slides para recorrer sus ~6 proyectos."
-    },
-    {
-      "date": "Validado",
-      "title": "Cuaderno Sketch Impreso + Modo Presentación Público",
-      "detail": "Contenido fundido/impreso sobre papel artesanal fibroso sin fotos expandibles, estructura variable por obra y modo presentación a pantalla completa para juntas con clientes."
-    },
-    {
-      "date": "Validado",
-      "title": "Nosotros: Estudio de Arquitectura Familiar",
-      "detail": "Narrativa enfocada en la familia detrás de Medelsa., combinando fotografía principal del Estudio con las semblanzas individuales de cada integrante."
-    },
-    {
-      "date": "Validado",
-      "title": "Blog Categorizado y Acceso Discreto a /admin desde Inicio",
-      "detail": "CMS exclusivo para Blogs y Categorías (alcance Opción A) accesible desde un detalle imperceptible en la primera vista del sitio."
-    }
-  ],
+  "agreements": [],
   "aiSync": {
-    "lastRunAt": "2026-12-02T21:13:59.272Z",
-    "lastCommitSha": "99e35df",
-    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
+    "lastRunAt": "2026-12-02T22:06:00.000Z",
+    "lastCommitSha": "cad1d35",
+    "lastSummary": "Portal del cliente simplificado a flujo Google Drive (arquitectura mexicana moderna) y familia de 4 confirmada."
   }
 }

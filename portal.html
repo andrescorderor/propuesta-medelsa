@@ -881,13 +881,10 @@
           01 · Fases y Módulos
         </button>
         <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="insumos">
-          02 · Insumos del Cliente <span class="tab-count" id="pendingCountBadge">6</span>
+          02 · Material en Drive <span class="tab-count" id="pendingCountBadge">2</span>
         </button>
         <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="accesos">
           03 · Accesos y Guías
-        </button>
-        <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="acuerdos">
-          04 · Acuerdos y Próxima Sesión
         </button>
       </nav>
 
@@ -914,12 +911,9 @@
       <section class="tab-panel" id="panel-insumos" role="tabpanel">
         <div class="section-heading">
           <div>
-            <h2>Guía Detallada de Información y Material Solicitado</h2>
-            <p>Desglose completo de lo que Medelsa puede ir reuniendo en carpetas para armar el sitio y pasarlo al equipo.</p>
+            <h2>Material Solicitado (Google Drive Compartido)</h2>
+            <p>Comparta una carpeta de Google Drive con sus portafolios y un archivo breve con la información base del Estudio para ajustar el sitio a su empresa.</p>
           </div>
-          <button type="button" class="btn-outline" id="copyChecklistBtn">
-            Copiar checklist completo
-          </button>
         </div>
         <div class="inputs-list" id="inputsContainer"></div>
       </section>
@@ -963,12 +957,12 @@
           <article class="access-card">
             <div>
               <span class="status-badge st-amber">Guía de Material</span>
-              <h3 style="margin-top: 10px">Cómo Organizar las Carpetas de Entrega</h3>
-              <p>Estructura sugerida de carpetas (Marca, Nosotros 3 personas, 3 Portafolios con ~6 obras c/u, Blog y Dominio) para reunir la información fácilmente.</p>
+              <h3 style="margin-top: 10px">Cómo Compartir su Carpeta en Google Drive</h3>
+              <p>Estructura sencilla en 2 carpetas (Portafolios/Proyectos e Información Base del Estudio) para subir fotos, planos y textos fácilmente.</p>
             </div>
             <div>
               <button type="button" class="btn-outline" onclick="openModal('modal-onboarding')">
-                Ver estructura de carpetas →
+                Ver guía rápida →
               </button>
             </div>
           </article>
@@ -977,26 +971,13 @@
             <div>
               <span class="status-badge st-slate">Pendiente</span>
               <h3 style="margin-top: 10px">Guía de Uso del Blog (/admin)</h3>
-              <p>Manual rápido paso a paso para redactar artículos e insertar fotografías internas. Se habilitará una vez construido el módulo.</p>
+              <p>Manual rápido paso a paso para gestionar categorías, redactar artículos e insertar fotografías internas. Se habilitará al liberar el software.</p>
             </div>
             <div>
               <span class="status-badge st-slate">Disponible al liberar el software</span>
             </div>
           </article>
         </div>
-      </section>
-
-      <!-- Sub-pestaña 4: Acuerdos Validados y Próxima Sesión -->
-      <section class="tab-panel" id="panel-acuerdos" role="tabpanel">
-        <div class="session-banner" id="nextSessionContainer"></div>
-
-        <div class="section-heading">
-          <div>
-            <h2>Acuerdos Validados</h2>
-            <p>Decisiones confirmadas con el equipo de Medelsa que rigen la construcción actual.</p>
-          </div>
-        </div>
-        <div class="agreements-grid" id="agreementsContainer"></div>
       </section>
 
       <!-- Pie discreto con branding de Uanify y acceso a ver información de contacto -->
@@ -1065,26 +1046,14 @@
           <button type="button" class="modal-close" onclick="closeModal('modal-onboarding')" aria-label="Cerrar">✕</button>
         </div>
         <div class="modal-body">
-          <p>Para reunir y compartir todo de forma ordenada (en Google Drive, Dropbox o WeTransfer), recomendamos crear una carpeta principal con estas 5 subcarpetas:</p>
+          <p>Para compartir todo de manera práctica, basta con crear una carpeta compartida en <strong>Google Drive</strong> con estas 2 carpetas:</p>
           <div class="modal-step">
-            <strong>📁 01_Marca_Web_e_Historia</strong>
-            Historia breve de la familia, enfoque arquitectónico y 3 valores/pilares del Estudio para redactar los textos bajo la identidad web única estilo Luis Barragán y el nuevo wordmark animado <strong>Medelsa.</strong>
+            <strong>📁 01_Portafolios_y_Proyectos</strong>
+            Una subcarpeta por cada uno de los 3 portafolios y dentro una carpeta por proyecto con lo que tengan disponible: fotos de fachadas, renders, planos, cortes y una nota simple con datos básicos (año, estatus, cliente, m² y descripción breve).
           </div>
           <div class="modal-step">
-            <strong>📁 02_Nosotros_Estudio_Familiar (4 o 5 Integrantes)</strong>
-            1 fotografía principal horizontal del Estudio / familia + foto individual, nombre, rol y semblanza breve (bio) de cada integrante (confirmar si son 4 o 5 personas).
-          </div>
-          <div class="modal-step">
-            <strong>📁 03_Portafolios (3 Carpetas · ~6 Proyectos por Portafolio)</strong>
-            Una carpeta por cada portafolio con su nombre final y portada, y dentro una subcarpeta por proyecto con lo que aplique a cada obra (al menos 1 proyecto completo con todos los elementos): <strong>Planos, Renders, Fotos de fachadas, Cortes</strong> y una nota con <strong>Año, Status, Cliente, Descripción y m²</strong>.
-          </div>
-          <div class="modal-step">
-            <strong>📁 04_Blog_y_Menciones</strong>
-            Nombres de las categorías iniciales del Blog, artículos iniciales (opcionales), correos autorizados para <code>/admin</code> y listado de premios/publicaciones/concursos si se conserva Menciones.
-          </div>
-          <div class="modal-step">
-            <strong>📁 05_Contacto_y_Dominio</strong>
-            WhatsApp, correo receptor, teléfono público (opcional), redes sociales, razón social (Aviso de Privacidad) y datos de quien administra el dominio actual de Medelsa para enlazar los DNS.
+            <strong>📁 02_Informacion_Base_del_Estudio</strong>
+            Archivos breves con la información esencial para adaptar el sitio a su empresa: historia familiar del Estudio, foto principal y ficha de los 4 integrantes (foto, nombre, rol y bio breve), menciones con enlaces (si aplica), categorías iniciales de Blog, datos de contacto oficiales y contacto del dominio existente.
           </div>
         </div>
       </div>
@@ -1137,7 +1106,7 @@
           healthTone: "green",
           lastUpdated: "2 de diciembre de 2026",
           progressPercent: 20,
-          currentPhase: "Fase 01 · Prototipo Final (Estilo Luis Barragán)",
+          currentPhase: "Fase 01 · Prototipo Final (Arquitectura Mexicana Moderna)",
           targetGoLive: "6 semanas tras aprobar diseño final e insumos",
           hostingCost: "$0 USD / mes"
         },
@@ -1267,7 +1236,7 @@
           )
           .join("");
 
-        // Client Inputs (with detailed sub-items checklist)
+        // Client Inputs (concise Google Drive guide)
         document.getElementById("inputsContainer").innerHTML = data.clientInputs
           .map(
             (item, idx) => `
@@ -1286,61 +1255,11 @@
                 ${
                   Array.isArray(item.items) && item.items.length
                     ? `<div class="input-checklist">
-                        <div class="input-checklist-title">Qué preparar y entregar:</div>
+                        <div class="input-checklist-title">Qué incluir en la carpeta:</div>
                         <ul>${item.items.map((sub) => `<li>${sub}</li>`).join("")}</ul>
                       </div>`
                     : ""
                 }
-              </article>
-            `
-          )
-          .join("");
-
-        const copyBtn = document.getElementById("copyChecklistBtn");
-        if (copyBtn) {
-          copyBtn.onclick = () => {
-            const plain = data.clientInputs
-              .map(
-                (it, i) =>
-                  `${i + 1}. ${it.title} [${it.status}]\n` +
-                  (Array.isArray(it.items) && it.items.length
-                    ? it.items.map((s) => `   - ${s}`).join("\n")
-                    : `   - ${it.detail}`)
-              )
-              .join("\n\n");
-            navigator.clipboard?.writeText(plain);
-            const toast = document.getElementById("toast");
-            toast.textContent = "Checklist detallado copiado al portapapeles";
-            toast.classList.add("show");
-            setTimeout(() => toast.classList.remove("show"), 2500);
-          };
-        }
-
-        // Next Session
-        const ns = data.nextSession;
-        document.getElementById("nextSessionContainer").innerHTML = `
-          <div>
-            <span class="status-badge st-green">Próxima Sesión de Trabajo</span>
-            <h3>${ns.title}</h3>
-            <div class="session-meta">
-              <span><strong>Fecha:</strong> ${ns.date}</span>
-              <span><strong>Formato:</strong> ${ns.format}</span>
-            </div>
-          </div>
-          <div class="agenda-box">
-            <small>Agenda Propuesta</small>
-            <ol>${ns.agenda.map((a) => `<li>${a}</li>`).join("")}</ol>
-          </div>
-        `;
-
-        // Agreements
-        document.getElementById("agreementsContainer").innerHTML = data.agreements
-          .map(
-            (ag) => `
-              <article class="agreement-card">
-                <span class="status-badge st-green">${ag.date}</span>
-                <h3>${ag.title}</h3>
-                <p>${ag.detail}</p>
               </article>
             `
           )
