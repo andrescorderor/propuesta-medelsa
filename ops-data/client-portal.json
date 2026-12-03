@@ -116,6 +116,16 @@
     "proposalUrl": "https://andrescorderor.github.io/propuesta-medelsa/",
     "proposalLabel": "Ver Propuesta Comercial"
   },
+  "nextSession": {
+    "title": "Validación de Diseño Final y Carpeta Google Drive",
+    "date": "Por confirmar con Medelsa",
+    "format": "Revisión ejecutiva · 30 min",
+    "agenda": [
+      "Aprobar diseño final estilo arquitectura mexicana moderna en prototipo.",
+      "Confirmar carpeta compartida de Google Drive con portafolios e información base."
+    ]
+  },
+  "agreements": [],
   "support": {
     "company": "Uanify",
     "tagline": "Ingeniería de Software e IA Estratégica",
