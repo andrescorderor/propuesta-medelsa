@@ -87,26 +87,26 @@
   "clientInputs": [
     {
       "id": "in1",
-      "title": "Carpeta Google Drive · Portafolios y Proyectos",
-      "detail": "Compartir una carpeta de Google Drive con 3 subcarpetas (una por portafolio) y dentro una carpeta por obra con el material disponible.",
+      "title": "Carpeta 01 · Portafolios y Proyectos",
+      "detail": "Una carpeta en Google Drive con 3 subcarpetas (una por portafolio) y dentro una carpeta por proyecto con el material disponible (todo en español; nosotros realizamos la adaptación a inglés y japonés).",
       "owner": "Equipo Medelsa",
       "status": "Pendiente",
       "items": [
-        "Nombre definitivo y portada deseada para cada uno de los 3 portafolios.",
-        "Por cada proyecto (~6 por portafolio): fotografías de fachadas, renders, planos y cortes que tengan disponibles.",
-        "Nota sencilla por obra con sus datos básicos: año, estatus, cliente (o 'Privado'), m² y descripción breve."
+        "Nombre definitivo, subtítulo corto y fotografía de portada para cada uno de los 3 portafolios, indicando cuáles 3 o 4 proyectos desean destacar en Inicio.",
+        "Por cada proyecto (~6 por portafolio): fotografías (vista principal, fachadas e interiores/detalles), renders y planos/cortes disponibles (en PDF, SVG o imagen nítida).",
+        "Ficha breve por obra: nombre, ciudad/ubicación, año, estatus (Construido / En obra / En diseño), cliente (o 'Privado'), m², materiales principales y descripción breve."
       ]
     },
     {
       "id": "in2",
-      "title": "Carpeta Google Drive · Información Base del Estudio",
-      "detail": "Archivos sencillos con la información esencial de la empresa para adaptar textos, equipo, blog, contacto y dominio.",
+      "title": "Carpeta 02 · Información Base del Estudio",
+      "detail": "Documentos breves y fotografías esenciales para personalizar las secciones de Nosotros, Menciones, Blog, Contacto, acceso privado y dominio.",
       "owner": "Dirección Medelsa",
       "status": "Pendiente",
       "items": [
-        "Historia breve del estudio familiar, foto principal y ficha de los 4 integrantes (2 padres y 2 hijos jóvenes: foto, nombre, rol y bio breve).",
-        "Listado de menciones o publicaciones con sus enlaces externos (si aplica) y categorías iniciales para el Blog.",
-        "Canales oficiales de contacto (WhatsApp, correo, redes, razón social) y contacto del administrador del dominio actual."
+        "Nosotros (Estudio familiar): historia/valores breves, cifras reales del estudio (años, obras, estados), 1 foto principal del Estudio y ficha de los 4 integrantes (2 padres y 2 hijos jóvenes: foto individual, nombre, rol y semblanza breve).",
+        "Menciones y Blog: listado de menciones (título, medio/organización, categoría Premio/Publicación/Concurso, año, imagen y enlace externo si aplica), categorías iniciales del Blog, 1–3 artículos opcionales de arranque y correo/usuario para su acceso privado a /admin.",
+        "Contacto, Legal y Dominio: WhatsApp receptor, correo oficial, enlaces de redes sociales (ej. Instagram), razón social para Aviso de Privacidad y dominio actual con el contacto o acceso DNS para conectarlo."
       ]
     }
   ],
@@ -116,16 +116,6 @@
     "proposalUrl": "https://andrescorderor.github.io/propuesta-medelsa/",
     "proposalLabel": "Ver Propuesta Comercial"
   },
-  "nextSession": {
-    "title": "Validación de Diseño Final y Carpeta Google Drive",
-    "date": "Por confirmar con Medelsa",
-    "format": "Revisión ejecutiva · 30 min",
-    "agenda": [
-      "Aprobar diseño final estilo arquitectura mexicana moderna en prototipo.",
-      "Confirmar carpeta compartida de Google Drive con portafolios e información base."
-    ]
-  },
-  "agreements": [],
   "support": {
     "company": "Uanify",
     "tagline": "Ingeniería de Software e IA Estratégica",
