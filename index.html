@@ -897,6 +897,7 @@
         .header-sub { text-align: left; }
         .formal-sheet { padding: 28px 20px; }
       }
+
     </style>
   </head>
   <body>
@@ -984,8 +985,8 @@
           Portal del Cliente ↗
         </a>
 
-        <a href="https://medelsa.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-demo">
-          Ver Demo en Vivo ↗
+        <a href="https://medelsa-alpha.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-demo">
+          Ver Versión Alpha en Vivo ↗
         </a>
       </div>
     </aside>
@@ -1434,6 +1435,59 @@
           </div>
         </div>
       </section>
+
+      <!-- Avance Actual & Información Requerida de Medelsa -->
+      <section class="section" id="avance-e-insumos" style="padding-top: 24px">
+        <div class="section-head">
+          <p class="eyebrow">Estado actual · Versión Alpha en vivo (78%)</p>
+          <h2>Avance construido &amp; <em>información requerida de Medelsa.</em></h2>
+          <p class="lead">
+            La plataforma base ya opera en vivo en
+            <a href="https://medelsa-alpha.vercel.app" target="_blank" rel="noopener noreferrer">medelsa-alpha.vercel.app</a>
+            con estética artesanal mexicana, intro animada, transiciones de scroll, Casa Umbral embebida en acuarela y CMS de blog. Para sustituir los datos de prototipo por su marca real, necesitamos los siguientes insumos:
+          </p>
+        </div>
+
+        <div class="grid-3" style="gap: 16px">
+          <div class="card" style="padding: 18px">
+            <h3 style="font-size: 0.96rem; margin-bottom: 8px">1. Identidad e Inicio</h3>
+            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
+              Frase principal / eslogan de portada, fotografía principal del Hero, año exacto de fundación y número aproximado de obras construidas.
+            </p>
+          </div>
+          <div class="card" style="padding: 18px">
+            <h3 style="font-size: 0.96rem; margin-bottom: 8px">2. Portafolios y Proyectos</h3>
+            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
+              Confirmar las 3 categorías (Residencial, Corporativo, Espacio público) y enviar en Drive fotos, renders y planos/cortes de ~4–6 obras por portafolio con su ficha técnica.
+            </p>
+          </div>
+          <div class="card" style="padding: 18px">
+            <h3 style="font-size: 0.96rem; margin-bottom: 8px">3. Nosotros / Familia</h3>
+            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
+              Nombre completo, rol, generación, semblanza breve y retrato de cada integrante, además de una fotografía grupal del equipo en taller u obra.
+            </p>
+          </div>
+          <div class="card" style="padding: 18px">
+            <h3 style="font-size: 0.96rem; margin-bottom: 8px">4. Blog y Apuntes</h3>
+            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
+              Primeras 3 a 5 notas reales (título, categoría, fecha, portada y texto) para carga inicial; las siguientes se publican directo desde <code>/admin</code>.
+            </p>
+          </div>
+          <div class="card" style="padding: 18px">
+            <h3 style="font-size: 0.96rem; margin-bottom: 8px">5. Menciones y Prensa</h3>
+            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
+              Listado real de premios, revistas o concursos (título, medio, año y enlace externo si existe).
+            </p>
+          </div>
+          <div class="card" style="padding: 18px">
+            <h3 style="font-size: 0.96rem; margin-bottom: 8px">6. Contacto y Dominio</h3>
+            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
+              WhatsApp oficial, correo receptor, redes sociales, razón social para Aviso de Privacidad y acceso DNS para conectar <strong>www.medelsa.com.mx</strong>.
+            </p>
+          </div>
+        </div>
+      </section>
+
     </main>
 
     <!-- =================================================================== -->
@@ -1506,10 +1560,10 @@
           <h3 class="doc-h3">Ficha por Obra y Modo Presentación</h3>
           <ul class="doc-list">
             <li>
-              <strong>Cuaderno de Obra Impreso:</strong> Desglose técnico-artístico adaptable según el material de cada proyecto (planos, renders, fachadas, cortes, año, estatus, cliente, m² y memoria descriptiva) con acabado impreso y sin expansión suelta de fotos.
+              <strong>Cuaderno de Obra Impreso y Láminas Embebidas:</strong> Desglose técnico-artístico adaptable según el material de cada proyecto (plantas, fachadas y cortes en acuarela y grafito con fondo transparente sobre papel algodón, sin marcos digitales) y recorrido panorámico continuo.
             </li>
             <li>
-              <strong>Modo Presentación Interactivo (Tablet y Laptop):</strong> Herramienta pública en pantalla completa para presentar proyectos frente a clientes, con navegación rápida por láminas, vista limpia y trazos/anotaciones anclados sobre cada lámina con opción de borrado inmediato.
+              <strong>Estante de Libros Parados y Modo Presentación Interactivo:</strong> Portafolios y obras presentados como lomos cerrados de pie que se abren al seleccionarlos; el Modo Presentación funciona a pantalla completa con herramientas en barra lateral izquierda (derecha en móvil), trazos libres sobre toda la lámina y visor de acercamiento.
             </li>
           </ul>
         </div>
@@ -1648,6 +1702,7 @@
             <li><strong>70%</strong> Contra entrega y confirmación formal de funcionamiento <em>($15,400 MXN)</em>.</li>
           </ul>
         </div>
+
       </article>
     </section>
 
@@ -1750,5 +1805,6 @@
               : `Plataforma Base + ${count} módulo(s) opcional(es)`;
       }
     </script>
+
   </body>
 </html>
