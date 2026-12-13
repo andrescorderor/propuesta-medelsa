@@ -12,7 +12,7 @@
     "progressPercent": 20,
     "currentPhase": "Fase 01 · Prototipo Final (Arquitectura Mexicana Moderna)",
     "targetGoLive": "6 semanas tras aprobar diseño final e insumos",
-    "lastUpdated": "12 de diciembre de 2026"
+    "lastUpdated": "13 de diciembre de 2026"
   },
   "finances": {
     "totalMxn": 22000,
@@ -168,8 +168,8 @@
   },
   "agreements": [],
   "aiSync": {
-    "lastRunAt": "2026-12-13T01:54:17.696Z",
-    "lastCommitSha": "",
+    "lastRunAt": "2026-12-13T15:44:40.960Z",
+    "lastCommitSha": "99e35df",
     "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
   }
 }
