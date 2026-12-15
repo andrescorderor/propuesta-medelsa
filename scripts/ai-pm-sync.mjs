@@ -56,10 +56,10 @@ function buildDeterministicPortal(pmState) {
     modules: pmState.modules,
     clientInputs: pmState.clientInputs,
     links: {
-      demoUrl: 'https://medelsa.vercel.app',
-      demoLabel: 'Ver Prototipo Interactivo',
+      demoUrl: 'https://medelsa-alpha.vercel.app',
+      demoLabel: 'Explorar Versión Alpha en Vivo',
       proposalUrl: 'https://andrescorderor.github.io/propuesta-medelsa/',
-      proposalLabel: 'Ver Propuesta Comercial',
+      proposalLabel: 'Ver Presentación de Estatus',
     },
     nextSession: pmState.nextSession,
     agreements: pmState.agreements,

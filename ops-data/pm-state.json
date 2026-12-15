@@ -4,15 +4,15 @@
     "projectName": "Plataforma Digital & Portafolios",
     "scopeLabel": "Opción A · Plataforma Web Base + CMS Exclusivo de Blogs y Categorías",
     "location": "Guanajuato, México · Operación en todo México",
-    "codeRepo": "andrescorderor/arch-studio",
+    "codeRepo": "andrescorderor/medelsa-alpha",
     "portalRepo": "andrescorderor/propuesta-medelsa",
     "portalPath": "ops-data/client-portal.json",
-    "healthStatus": "En Diseño Final de Prototipo",
+    "healthStatus": "Versión Alpha en Vivo (En Revisión rumbo a Beta)",
     "healthTone": "green",
-    "progressPercent": 20,
-    "currentPhase": "Fase 01 · Prototipo Final (Arquitectura Mexicana Moderna)",
-    "targetGoLive": "6 semanas tras aprobar diseño final e insumos",
-    "lastUpdated": "2 de diciembre de 2026"
+    "progressPercent": 82,
+    "currentPhase": "Versión Alpha Desplegada · Revisión de Diseño y Recepción de Insumos para Beta",
+    "targetGoLive": "Versión Beta con contenido real → Productiva en www.medelsa.com.mx",
+    "lastUpdated": "15 de diciembre de 2026"
   },
   "finances": {
     "totalMxn": 22000,
@@ -24,78 +24,78 @@
     "entregaPercent": 70,
     "entregaMxn": 14000,
     "entregaPaid": false,
-    "notes": "Opción A aprobada ($22,000 MXN). Anticipo/abono recibido de $8,000 MXN (02/12/2026); saldo restante contra entrega: $14,000 MXN. Incluye categorías de Blog en /admin y dominio existente de Medelsa."
+    "notes": "Opción A aprobada ($22,000 MXN). Anticipo/abono recibido de $8,000 MXN (02/12/2026); saldo restante contra entrega: $14,000 MXN. Incluye categorías de Blog con color designado en /admin y dominio www.medelsa.com.mx."
   },
   "phases": [
     {
       "id": "f1",
-      "code": "Fase 01",
-      "weeks": "Semana 1",
-      "title": "Dirección Visual (Arquitectura Mexicana Moderna) y Prototipo Final",
-      "status": "En Construcción",
-      "summary": "Diseño UI/UX definitivo con estilo arquitectura mexicana moderna, papel artesanal fibroso impreso, 3 libros full-screen, modo presentación avanzado y CMS interactivo de blogs."
+      "code": "Fase 01 · Alpha",
+      "weeks": "Completada",
+      "title": "Dirección Artesanal Mexicana, Paleta Ocre & Casa Umbral",
+      "status": "Listo",
+      "summary": "Identidad artesanal sobre papel algodón con predominio de ocre mineral, compresión WebP (<1 MB en portada), intro ágil (1.1s) y prototipo completo de Casa Umbral con 9 láminas embebidas."
     },
     {
       "id": "f2",
-      "code": "Fase 02",
-      "weeks": "Semanas 2 – 3",
-      "title": "Desarrollo Horizontal, Estudio Familiar, Libros y Trilingüe",
-      "status": "Pendiente",
-      "summary": "Implementación productiva del recorrido horizontal fluido, 3 portafolios (~6 obras variables c/u), Modo Presentación, Nosotros (familia de 4) y motor ES / EN / JA."
+      "code": "Fase 02 · Alpha",
+      "weeks": "En Revisión",
+      "title": "Portafolios en Hover, Nube de Blog, Menciones & Scroll Inmediato",
+      "status": "En Revisión",
+      "summary": "Acordeón de 3 portafolios en Inicio, libros en /portafolios y /portafolios/[categoria] con apertura desde hover y scroll inmediato, mosaico de blog con color por categoría, menciones sin marco café y contacto sin espacios muertos."
     },
     {
       "id": "f3",
-      "code": "Fase 03",
-      "weeks": "Semanas 4 – 5",
-      "title": "CMS de Blogs con Categorías y Motor de Contacto",
-      "status": "Pendiente",
-      "summary": "Panel privado /admin (acceso discreto desde la primera vista) para gestionar categorías y publicar artículos en lectura vertical con fotografías internas."
+      "code": "Fase 03 · Beta",
+      "weeks": "Siguiente Etapa",
+      "title": "Versión Beta: Integración de Contenido Real, CMS /admin & Idiomas",
+      "status": "En Construcción",
+      "summary": "Integración de obras, planos, historia familiar, menciones y notas reales de Medelsa., aplicando el feedback de dirección sobre la Versión Beta en ES / EN / JA."
     },
     {
       "id": "f4",
-      "code": "Fase 04",
-      "weeks": "Semana 6",
-      "title": "Carga de Obras, Dominio Medelsa y Lanzamiento",
+      "code": "Fase 04 · Prod",
+      "weeks": "Lanzamiento",
+      "title": "Versión Productiva: Aprobación Final & Dominio www.medelsa.com.mx",
       "status": "Pendiente",
-      "summary": "Optimización y carga de proyectos por portafolio, enlace DNS al dominio existente de Medelsa y liberación en vivo ($0 USD / mes)."
+      "summary": "Validación final de Beta, conexión DNS a https://www.medelsa.com.mx/, indexación SEO y liberación productiva llave en mano."
     }
   ],
   "modules": [
     {
       "id": "m1",
-      "name": "Identidad Arquitectura Mexicana Moderna & Wordmark Medelsa.",
-      "status": "En Construcción",
-      "detail": "Lenguaje visual cálido y contemporáneo (estuco, piedra, celosías, acentos cromáticos mexicanos y papel artesanal fibroso) con tipografía animada Medelsa."
+      "name": "Estética Artesanal Mexicana (Ocre + Volumen Multicolor) & Carga WebP",
+      "status": "Listo",
+      "detail": "Paleta cálida con prioridad al ocre mineral, volumen cromático tipo Contacto en todo el sitio, activos WebP 10× más ligeros y scroll sin desfase."
     },
     {
       "id": "m2",
-      "name": "3 Portafolios Full-Screen & Tarjetas Apiladas Simétricas",
-      "status": "En Construcción",
-      "detail": "Cada uno de los 3 cuadernos ocupa toda la pantalla; al abrirlo se recorren ~6 proyectos mediante slides apilados simétricos."
+      "name": "Acordeón en Inicio + Estante de Portafolios y Mesa de Proyectos",
+      "status": "Listo",
+      "detail": "3 títulos limpios en Inicio que despliegan imagen y franjas de color al hover/clic; cuadernos internos que se abren desde hover y responden al instante al scroll."
     },
     {
       "id": "m3",
-      "name": "Cuaderno Sketch (Papel Fibroso) + Modo Presentación Público",
-      "status": "En Construcción",
-      "detail": "Efecto impreso sobre papel fibroso sin fotos expandibles, obras con estructura variable y herramienta de presentación a pantalla completa para juntas con clientes."
+      "name": "Casa Umbral + 9 Láminas Embebidas + Modo Presentación",
+      "status": "Listo",
+      "detail": "3 plantas, 3 fachadas y 3 cortes en acuarela y grafito directo sobre papel, con Modo Presentación a pantalla completa y trazo libre lateral."
     },
     {
       "id": "m4",
-      "name": "Nosotros (Familia de 4) y Menciones con Enlaces",
-      "status": "En Revisión",
-      "detail": "Narrativa del estudio familiar (4 integrantes: 2 padres y 2 hijos jóvenes) y galería horizontal compacta de menciones con enlaces externos configurables."
+      "name": "Mosaico Tipográfico de Blog + CMS /admin con Color por Categoría",
+      "status": "Listo",
+      "detail": "Títulos en gris piedra que adquieren el color de su categoría al hover/selección, sincronizados con el selector de colores por categoría en /admin."
     },
     {
       "id": "m5",
-      "name": "Blog Categorizado, Subida de Fotos y Programación (/admin)",
-      "status": "En Construcción",
-      "detail": "3 módulos claros en /admin (listado, nueva entrada y categorías) con subida directa de portada/fotos internas y publicación inmediata o programada."
+      "name": "Menciones en Vista Dividida, Nosotros Familiar & Contacto Directo",
+      "status": "Listo",
+      "detail": "Menciones sin marco café + lista interactiva; Nosotros con retratos cuadrados despejados; Contacto sin espacios muertos ni referencias a café y botón 06 siempre visible."
     },
     {
       "id": "m6",
-      "name": "Motor Trilingüe (ES / EN / JA), Móvil e Infraestructura $0 USD",
-      "status": "Pendiente",
-      "detail": "Experiencia adaptada a móviles con el mismo carácter artístico, 3 idiomas y despliegue en dominio propio sin rentas mensuales."
+      "name": "Motor Trilingüe (ES / EN / JA) & Ruta hacia Versión Beta / Productiva",
+      "status": "En Revisión",
+      "detail": "Listo para revisión con el socio fundador de Medelsa. y recepción de insumos reales para construir la Versión Beta."
     }
   ],
   "internalTasks": [
@@ -107,25 +107,25 @@
     },
     {
       "id": "t2",
-      "title": "Habilitar Portal del Cliente accesible desde el enlace de la Propuesta (simplificado a Google Drive)",
+      "title": "Desplegar Versión Alpha v1 optimizada (WebP, paleta ocre, acordeón de portafolios, mosaico de blog, menciones sin marco café, scroll inmediato y selector de colores en /admin) en https://medelsa-alpha.vercel.app",
       "priority": "Alta",
       "done": true
     },
     {
       "id": "t3",
-      "title": "Aplicar ronda definitiva en v0 (Arquitectura Mexicana Moderna con más color, sin vacíos ni traslapes, familia de 4, modo presentación UX avanzada, proyectos ricos, drag sin arrastre de imagen, filtros persistentes y botón Inicio)",
+      "title": "Presentar estatus Alpha al socio fundador de Medelsa. y levantar feedback de dirección",
       "priority": "Alta",
       "done": false
     },
     {
       "id": "t4",
-      "title": "Recibir carpeta compartida de Google Drive con portafolios e información base de Medelsa",
+      "title": "Recibir carpeta compartida de Google Drive con obras, planos e información real para armar la Versión Beta",
       "priority": "Alta",
       "done": false
     },
     {
       "id": "t5",
-      "title": "Portar diseño definitivo a arch-studio conectado a Firebase Firestore + Auth y confirmar DNS del dominio",
+      "title": "Aprobar Versión Beta con contenido real y conectar DNS de https://www.medelsa.com.mx/ para Versión Productiva",
       "priority": "Alta",
       "done": false
     }
@@ -133,43 +133,46 @@
   "clientInputs": [
     {
       "id": "in1",
-      "title": "Carpeta 01 · Portafolios y Proyectos",
-      "detail": "Una carpeta en Google Drive con 3 subcarpetas (una por portafolio) y dentro una carpeta por proyecto con el material disponible (todo en español; nosotros realizamos la adaptación a inglés y japonés).",
+      "title": "Carpeta 01 · Portafolios y Proyectos (Para Versión Beta)",
+      "detail": "Carpeta en Google Drive con las 3 categorías y ~4 a 6 proyectos por portafolio con fotografías, planos/cortes y ficha técnica.",
       "owner": "Equipo Medelsa",
       "status": "Pendiente",
       "items": [
-        "Nombre definitivo, subtítulo corto y fotografía de portada para cada uno de los 3 portafolios, indicando cuáles 3 o 4 proyectos desean destacar en Inicio.",
-        "Por cada proyecto (~6 por portafolio): fotografías (vista principal, fachadas e interiores/detalles), renders y planos/cortes disponibles (en PDF, SVG o imagen nítida).",
-        "Ficha breve por obra: nombre, ciudad/ubicación, año, estatus (Construido / En obra / En diseño), cliente (o 'Privado'), m², materiales principales y descripción breve."
+        "Confirmar las 3 categorías y cuáles 3–4 obras destacar en Inicio.",
+        "Fotografías, renders y planos/cortes limpios por proyecto.",
+        "Ficha técnica por obra (nombre, ciudad, año, estatus, m², materiales y descripción)."
       ]
     },
     {
       "id": "in2",
-      "title": "Carpeta 02 · Información Base del Estudio",
-      "detail": "Documentos breves y fotografías esenciales para personalizar las secciones de Nosotros, Menciones, Blog, Contacto, acceso privado y dominio.",
+      "title": "Carpeta 02 · Identidad, Familia, Blog, Prensa y Dominio",
+      "detail": "Información real del estudio para personalizar Inicio, Nosotros, Blog, Menciones, Contacto y Dominio.",
       "owner": "Dirección Medelsa",
       "status": "Pendiente",
       "items": [
-        "Nosotros (Estudio familiar): historia/valores breves, cifras reales del estudio (años, obras, estados), 1 foto principal del Estudio y ficha de los 4 integrantes (2 padres y 2 hijos jóvenes: foto individual, nombre, rol y semblanza breve).",
-        "Menciones y Blog: listado de menciones (título, medio/organización, categoría Premio/Publicación/Concurso, año, imagen y enlace externo si aplica), categorías iniciales del Blog, 1–3 artículos opcionales de arranque y correo/usuario para su acceso privado a /admin.",
-        "Contacto, Legal y Dominio: WhatsApp receptor, correo oficial, enlaces de redes sociales (ej. Instagram), razón social para Aviso de Privacidad y dominio actual con el contacto o acceso DNS para conectarlo."
+        "Eslogan de portada, año de fundación, foto grupal y retratos + semblanzas de integrantes.",
+        "3–5 notas iniciales de blog y listado real de menciones/prensa.",
+        "WhatsApp oficial, correo, redes, razón social y acceso DNS de www.medelsa.com.mx."
       ]
     }
   ],
-  "meetingNotes": "02/12/2026 (ronda 2): Confirmado que el estudio familiar son 4 personas (2 padres y 2 hijos jóvenes, hombre y mujer). Pago recibido: $8,000 MXN (saldo $14,000 MXN). Portal del cliente simplificado (sin copiar checklist, sin Acuerdos ni Próxima Sesión, enfocado en carpeta compartida de Google Drive y referido como estilo arquitectura mexicana moderna). Ajustes clave al prototipo v0: llenar vacíos blancos con arquitectura de color real, intro con mucho más color, corregir texto encimado sobre foto y header recortado, evitar arrastre de imágenes con el mouse, enriquecer contenido real de los proyectos (renders, planos detallados, fachadas, cortes, ficha técnica), Modo Presentación con herramientas UX especiales, Menciones compactas (múltiples por pantalla) con enlace externo configurable, filtros siempre accesibles/estáticos al navegar, botón claro de Inicio, quitar 'Made with intention', actualizar año a 2026 e integrar crédito discreto de Uanify.",
+  "meetingNotes": "15/12/2026: Aplicada ronda completa de ajustes con Emiliano sobre Versión Alpha en https://medelsa-alpha.vercel.app (optimización WebP 10x más rápida, scroll inmediato sin desfase, prioridad al ocre sobre rosa mexicano, volumen multicolor tipo Contacto en todo el sitio, acordeón de 3 títulos en Inicio, apertura desde hover en portafolios/proyectos, mosaico tipográfico en gris->color de categoría en Blog con selector de color en /admin, Menciones en vista dividida sin marco café, eliminación de textos de café y espacios muertos en Contacto, número 06 siempre visible en navbar). Presentación actualizada a estatus Alpha -> Beta -> Productiva para reunión con el papá de Emiliano (dueño/fundador de Medelsa.).",
   "nextSession": {
-    "title": "Validación de Diseño Final y Carpeta Google Drive",
-    "date": "Por confirmar con Medelsa",
-    "format": "Revisión ejecutiva · 30 min",
+    "title": "Revisión Ejecutiva de Versión Alpha con Fundador de Medelsa.",
+    "date": "Sesión en curso",
+    "format": "Presentación de estatus Alpha → Beta → Productiva",
     "agenda": [
-      "Aprobar diseño final estilo arquitectura mexicana moderna en prototipo.",
-      "Confirmar carpeta compartida de Google Drive con portafolios e información base."
+      "Mostrar avances de diseño e ingeniería en la Versión Alpha en vivo.",
+      "Recopilar observaciones del fundador y acordar entrega de insumos reales para pasar a Versión Beta."
     ]
   },
-  "agreements": [],
+  "agreements": [
+    { "date": "Validado", "title": "Alcance Opción A ($22,000 MXN)", "detail": "Plataforma Web Base + CMS de Blogs con color por categoría." },
+    { "date": "Validado", "title": " Flujo Alpha → Beta → Productiva", "detail": "Pulido iterativo con feedback e insumos reales hasta aprobación definitiva en www.medelsa.com.mx." }
+  ],
   "aiSync": {
-    "lastRunAt": "2026-12-03T01:15:26.948Z",
-    "lastCommitSha": "99e35df",
-    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
+    "lastRunAt": "2026-12-15T08:38:00.000Z",
+    "lastCommitSha": "e547026",
+    "lastSummary": "Sincronización completa Versión Alpha (82%) + Presentación ejecutiva para dirección."
   }
 }

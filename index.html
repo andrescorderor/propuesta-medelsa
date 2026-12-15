@@ -36,7 +36,11 @@
         scroll-snap-type: y mandatory;
         background: var(--bg);
         color: var(--fg);
-        font-family: "Inter Tight", system-ui, -apple-system, sans-serif;
+        font-family:
+          "Inter Tight",
+          system-ui,
+          -apple-system,
+          sans-serif;
         letter-spacing: -0.01em;
       }
 
@@ -51,7 +55,9 @@
         overflow-x: hidden;
       }
 
-      a, button, label {
+      a,
+      button,
+      label {
         cursor: pointer;
       }
 
@@ -361,14 +367,18 @@
       .hero-bg {
         position: absolute;
         inset: 0;
-        background-image: url("https://architechts.vercel.app/images/hero.png");
+        background-image: url("https://medelsa-alpha.vercel.app/images/medelsa-casa-courtyard.webp");
         background-size: cover;
         background-position: center;
         animation: slowZoom 22s ease-out forwards;
       }
       @keyframes slowZoom {
-        from { transform: scale(1.09); }
-        to { transform: scale(1); }
+        from {
+          transform: scale(1.09);
+        }
+        to {
+          transform: scale(1);
+        }
       }
       .hero-overlay {
         position: absolute;
@@ -448,13 +458,27 @@
         grid-template-columns: repeat(12, 1fr);
         gap: 18px;
       }
-      .col-3 { grid-column: span 3; }
-      .col-4 { grid-column: span 4; }
-      .col-5 { grid-column: span 5; }
-      .col-6 { grid-column: span 6; }
-      .col-7 { grid-column: span 7; }
-      .col-8 { grid-column: span 8; }
-      .col-12 { grid-column: span 12; }
+      .col-3 {
+        grid-column: span 3;
+      }
+      .col-4 {
+        grid-column: span 4;
+      }
+      .col-5 {
+        grid-column: span 5;
+      }
+      .col-6 {
+        grid-column: span 6;
+      }
+      .col-7 {
+        grid-column: span 7;
+      }
+      .col-8 {
+        grid-column: span 8;
+      }
+      .col-12 {
+        grid-column: span 12;
+      }
 
       .stat-card {
         background: var(--surface);
@@ -465,7 +489,9 @@
         flex-direction: column;
         justify-content: space-between;
         gap: 12px;
-        transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+        transition:
+          transform 0.3s var(--ease),
+          box-shadow 0.3s var(--ease);
       }
       .stat-card:hover {
         transform: translateY(-3px);
@@ -524,7 +550,11 @@
       .img-card-overlay {
         position: absolute;
         inset: 0;
-        background: linear-gradient(to top, rgba(51, 54, 59, 0.88) 0%, rgba(51, 54, 59, 0.1) 65%);
+        background: linear-gradient(
+          to top,
+          rgba(51, 54, 59, 0.88) 0%,
+          rgba(51, 54, 59, 0.1) 65%
+        );
         display: flex;
         flex-direction: column;
         justify-content: flex-end;
@@ -879,25 +909,48 @@
       }
 
       @media (max-width: 980px) {
-        html { scroll-snap-type: none; }
+        html {
+          scroll-snap-type: none;
+        }
         .left-rail {
           position: static;
           width: 100%;
           border-right: none;
           border-bottom: 1px solid var(--border);
         }
-        .progress-bar { left: 0; }
-        .deck-view, .formal-doc-wrapper {
+        .progress-bar {
+          left: 0;
+        }
+        .deck-view,
+        .formal-doc-wrapper {
           margin-left: 0;
           width: 100%;
         }
-        .telemetry-strip, .hero-kpi-bar, .timeline-grid, .doc-meta-grid { grid-template-columns: 1fr; }
-        .col-3, .col-4, .col-5, .col-6, .col-7, .col-8 { grid-column: span 12; }
-        .slide-header { flex-direction: column; align-items: flex-start; }
-        .header-sub { text-align: left; }
-        .formal-sheet { padding: 28px 20px; }
+        .telemetry-strip,
+        .hero-kpi-bar,
+        .timeline-grid,
+        .doc-meta-grid {
+          grid-template-columns: 1fr;
+        }
+        .col-3,
+        .col-4,
+        .col-5,
+        .col-6,
+        .col-7,
+        .col-8 {
+          grid-column: span 12;
+        }
+        .slide-header {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .header-sub {
+          text-align: left;
+        }
+        .formal-sheet {
+          padding: 28px 20px;
+        }
       }
-
     </style>
   </head>
   <body>
@@ -909,50 +962,66 @@
     <aside class="left-rail" aria-label="Índice de la propuesta">
       <div class="rail-top">
         <div class="brand-block">
-          <a href="#s1" onclick="setDocMode(false)" class="brand">Medelsa<span>.</span></a>
-          <div class="brand-sub">Propuesta Comercial</div>
+          <a href="#s1" onclick="setDocMode(false)" class="brand"
+            >Medelsa<span>.</span></a
+          >
+          <div class="brand-sub">Estatus &amp; Versión Alpha</div>
         </div>
 
         <div class="mode-switch" role="tablist" aria-label="Cambiar vista">
-          <button type="button" id="btnDeckMode" onclick="setDocMode(false)" class="mode-btn active">
+          <button
+            type="button"
+            id="btnDeckMode"
+            onclick="setDocMode(false)"
+            class="mode-btn active"
+          >
             Presentación
           </button>
-          <button type="button" id="btnDocMode" onclick="setDocMode(true)" class="mode-btn">
-            Documento
+          <button
+            type="button"
+            id="btnDocMode"
+            onclick="setDocMode(true)"
+            class="mode-btn"
+          >
+            Propuesta
           </button>
         </div>
 
         <!-- Índice vertical para Modo Presentación -->
         <div id="deckIndex">
-          <div class="rail-nav-label">Láminas</div>
+          <div class="rail-nav-label">Presentación de Estatus</div>
           <nav class="rail-nav" aria-label="Láminas de la presentación">
             <a href="#s1" data-nav="0" class="rail-link active">
               <span class="rail-num">01</span>
-              <span>Portada</span>
+              <span>Estatus Alpha</span>
             </a>
             <a href="#s2" data-nav="1" class="rail-link">
               <span class="rail-num">02</span>
-              <span>Valor &amp; Cloud $0</span>
+              <span>Ruta Alpha → Prod</span>
             </a>
             <a href="#s3" data-nav="2" class="rail-link">
               <span class="rail-num">03</span>
-              <span>Portafolios &amp; CTA</span>
+              <span>Diseño Artesanal</span>
             </a>
             <a href="#s4" data-nav="3" class="rail-link">
               <span class="rail-num">04</span>
-              <span>CMS &amp; Blog SEO</span>
+              <span>Portafolios &amp; Planos</span>
             </a>
             <a href="#s5" data-nav="4" class="rail-link">
               <span class="rail-num">05</span>
-              <span>Stack &amp; Idiomas</span>
+              <span>Blog &amp; CMS /admin</span>
             </a>
             <a href="#s6" data-nav="5" class="rail-link">
               <span class="rail-num">06</span>
-              <span>Entrega (6 Sem)</span>
+              <span>Insumos para Beta</span>
             </a>
             <a href="#s7" data-nav="6" class="rail-link">
               <span class="rail-num">07</span>
-              <span>Inversión</span>
+              <span>Cloud $0 &amp; Fases</span>
+            </a>
+            <a href="#s8" data-nav="7" class="rail-link">
+              <span class="rail-num">08</span>
+              <span>Alcance &amp; Inversión</span>
             </a>
           </nav>
         </div>
@@ -961,473 +1030,845 @@
         <div id="docIndex" style="display: none">
           <div class="rail-nav-label">Secciones</div>
           <nav class="rail-nav" aria-label="Secciones del documento">
-            <a href="#d1" class="rail-link"><span class="rail-num">01</span><span>Resumen Ejecutivo</span></a>
-            <a href="#d2" class="rail-link"><span class="rail-num">02</span><span>Portafolios</span></a>
-            <a href="#d3" class="rail-link"><span class="rail-num">03</span><span>Contacto Directo</span></a>
-            <a href="#d4" class="rail-link"><span class="rail-num">04</span><span>CMS Firestore</span></a>
-            <a href="#d5" class="rail-link"><span class="rail-num">05</span><span>Trilingüe ES/EN/JA</span></a>
-            <a href="#d6" class="rail-link"><span class="rail-num">06</span><span>Arquitectura $0</span></a>
-            <a href="#d7" class="rail-link"><span class="rail-num">07</span><span>Cronograma</span></a>
-            <a href="#d8" class="rail-link"><span class="rail-num">08</span><span>Inversión &amp; Pagos</span></a>
+            <a href="#d1" class="rail-link"
+              ><span class="rail-num">01</span><span>Resumen Ejecutivo</span></a
+            >
+            <a href="#d2" class="rail-link"
+              ><span class="rail-num">02</span><span>Portafolios</span></a
+            >
+            <a href="#d3" class="rail-link"
+              ><span class="rail-num">03</span><span>Contacto Directo</span></a
+            >
+            <a href="#d4" class="rail-link"
+              ><span class="rail-num">04</span><span>CMS Firestore</span></a
+            >
+            <a href="#d5" class="rail-link"
+              ><span class="rail-num">05</span
+              ><span>Trilingüe ES/EN/JA</span></a
+            >
+            <a href="#d6" class="rail-link"
+              ><span class="rail-num">06</span><span>Arquitectura $0</span></a
+            >
+            <a href="#d7" class="rail-link"
+              ><span class="rail-num">07</span><span>Cronograma</span></a
+            >
+            <a href="#d8" class="rail-link"
+              ><span class="rail-num">08</span
+              ><span>Inversión &amp; Pagos</span></a
+            >
           </nav>
         </div>
       </div>
 
       <div class="rail-bottom">
         <div class="rail-controls" id="slideControls">
-          <button type="button" class="ctrl-btn" onclick="stepSlide(-1)" title="Anterior (↑ / ←)">←</button>
-          <span class="slide-counter" id="slideCounter">01 / 07</span>
-          <button type="button" class="ctrl-btn" onclick="stepSlide(1)" title="Siguiente (↓ / →)">→</button>
-          <button type="button" class="ctrl-btn" onclick="toggleFull()" title="Pantalla completa">⛶</button>
+          <button
+            type="button"
+            class="ctrl-btn"
+            onclick="stepSlide(-1)"
+            title="Anterior (↑ / ←)"
+          >
+            ←
+          </button>
+          <span class="slide-counter" id="slideCounter">01 / 08</span>
+          <button
+            type="button"
+            class="ctrl-btn"
+            onclick="stepSlide(1)"
+            title="Siguiente (↓ / →)"
+          >
+            →
+          </button>
+          <button
+            type="button"
+            class="ctrl-btn"
+            onclick="toggleFull()"
+            title="Pantalla completa"
+          >
+            ⛶
+          </button>
         </div>
 
-        <a href="./portal.html" class="btn-portal">
-          Portal del Cliente ↗
-        </a>
+        <a href="./portal.html" class="btn-portal"> Portal del Cliente ↗ </a>
 
-        <a href="https://medelsa-alpha.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-demo">
+        <a
+          href="https://medelsa-alpha.vercel.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-demo"
+        >
           Ver Versión Alpha en Vivo ↗
         </a>
       </div>
     </aside>
 
     <!-- =================================================================== -->
-    <!-- VISTA 1: PRESENTACIÓN VISUAL (7 LÁMINAS CONCISAS) -->
+    <!-- VISTA 1: PRESENTACIÓN EJECUTIVA DE ESTATUS ACTUAL (8 LÁMINAS) -->
     <!-- =================================================================== -->
     <main class="deck-view">
-      <!-- LÁMINA 01: PORTADA -->
+      <!-- LÁMINA 01: PORTADA DE ESTATUS ACTUAL (VERSIÓN ALPHA EN VIVO) -->
       <section id="s1" class="slide slide-hero">
         <div class="hero-bg"></div>
         <div class="hero-overlay"></div>
 
         <div class="hero-content">
           <div class="telemetry-strip">
-            <span>Propuesta Técnica &amp; Comercial</span>
-            <span>Cliente · Medelsa.</span>
+            <span>Presentación de Estatus &amp; Diseño</span>
+            <span>Estudio · Medelsa.</span>
             <span>Guanajuato · Todo México</span>
-            <span style="text-align: right"><a href="./portal.html" style="color: #ffffff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.45); padding-bottom: 2px">Abrir Portal del Cliente ↗</a></span>
+            <span style="text-align: right"
+              ><a
+                href="./portal.html"
+                style="
+                  color: #ffffff;
+                  text-decoration: none;
+                  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+                  padding-bottom: 2px;
+                "
+                >Abrir Portal del Cliente ↗</a
+              ></span
+            >
           </div>
 
           <div style="margin: auto 0; padding: 28px 0">
-            <span class="badge dark-badge">Plataforma Web + Portafolios + CMS Autónomo</span>
+            <span class="badge dark-badge"
+              >Estatus Actual · Primera Versión Alpha en Vivo (82% Avance)</span
+            >
             <h1 class="hero-title">
-              Plataforma <em>&amp;</em><br />Presencia Digital.
+              Arquitectura <em>&amp;</em><br />Identidad Digital.
             </h1>
-            <p style="max-width: 560px; font-size: 1.15rem; color: #e6e3de; font-weight: 300">
-              Herramienta comercial en vivo para presentar obra, captar prospectos y operar con <strong>$0 USD / mes</strong> en servidores.
+            <p
+              style="
+                max-width: 620px;
+                font-size: 1.12rem;
+                color: #e6e3de;
+                font-weight: 300;
+                line-height: 1.55;
+              "
+            >
+              Primera versión funcional (<strong>Alpha</strong>) diseñada con
+              carácter <strong>artesanal mexicano</strong> para presentar la
+              obra, la trayectoria familiar y el criterio constructivo de
+              <strong>Medelsa.</strong>, lista para revisión conjunta rumbo a la
+              versión Beta y lanzamiento productivo.
             </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px">
+              <a
+                href="https://medelsa-alpha.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 8px;
+                  background: #d88a16;
+                  color: #ffffff;
+                  text-decoration: none;
+                  padding: 11px 20px;
+                  border-radius: 10px;
+                  font-size: 0.86rem;
+                  font-weight: 600;
+                "
+              >
+                Explorar Versión Alpha en Vivo ↗
+              </a>
+              <a
+                href="./portal.html"
+                style="
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 8px;
+                  background: rgba(255, 255, 255, 0.12);
+                  border: 1px solid rgba(255, 255, 255, 0.28);
+                  color: #ffffff;
+                  text-decoration: none;
+                  padding: 11px 18px;
+                  border-radius: 10px;
+                  font-size: 0.84rem;
+                  font-weight: 500;
+                "
+              >
+                Ver Tablero de Avance (82%) ↗
+              </a>
+            </div>
           </div>
 
           <div class="hero-kpi-bar">
             <div class="hero-kpi">
+              <div class="hero-kpi-val">Alpha v1</div>
+              <div class="hero-kpi-lbl">Desplegada y lista para feedback</div>
+            </div>
+            <div class="hero-kpi">
+              <div class="hero-kpi-val">82% Avance</div>
+              <div class="hero-kpi-lbl">Diseño artesanal + Ingeniería base</div>
+            </div>
+            <div class="hero-kpi">
+              <div class="hero-kpi-val">ES · EN · JA</div>
+              <div class="hero-kpi-lbl">Motor trilingüe activo en vivo</div>
+            </div>
+            <div class="hero-kpi">
               <div class="hero-kpi-val">$0 USD / mes</div>
               <div class="hero-kpi-lbl">Hosting, BD &amp; SSL perpetuo</div>
-            </div>
-            <div class="hero-kpi">
-              <div class="hero-kpi-val">3 Portafolios</div>
-              <div class="hero-kpi-lbl">Categorías + Ficha técnica</div>
-            </div>
-            <div class="hero-kpi">
-              <div class="hero-kpi-val">CMS /admin</div>
-              <div class="hero-kpi-lbl">Blogs, Categorías y Programación</div>
-            </div>
-            <div class="hero-kpi">
-              <div class="hero-kpi-val">6 Semanas</div>
-              <div class="hero-kpi-lbl">Entrega llave en mano</div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- LÁMINA 02: RESUMEN EJECUTIVO & INFRAESTRUCTURA $0 USD -->
+      <!-- LÁMINA 02: RUTA DE EVOLUCIÓN (ALPHA -> BETA -> PRODUCTIVA) -->
       <section id="s2" class="slide">
         <div class="container">
           <div class="slide-header">
             <div>
-              <p class="eyebrow">01 — Enfoque Estratégico &amp; Costo Cero</p>
-              <h2 class="section-title">Herramienta comercial <em>en vivo</em><span class="dot">.</span></h2>
+              <p class="eyebrow">01 — Hoja de Ruta y Maduración del Proyecto</p>
+              <h2 class="section-title">
+                De Versión Alpha a <em>Sitio Productivo</em><span class="dot">.</span>
+              </h2>
             </div>
             <p class="header-sub">
-              Diseñada para reuniones con inversionistas, desarrolladores y clientes privados sin rentas mensuales de servidor.
+              Proceso iterativo por etapas: pulimos el diseño con sus comentarios
+              y adaptamos cada sección al contenido real de Medelsa. antes de salir al público.
             </p>
           </div>
 
           <div class="grid-12">
-            <div class="stat-card dark col-3">
-              <span class="badge dark-badge">Google Firebase Spark</span>
-              <div class="big-stat">$0 USD</div>
-              <div class="stat-title">Costo Mensual Perpetuo</div>
-              <p class="stat-desc">Sin servidores VPS, sin licencias mensuales ni pausas por inactividad.</p>
+            <div class="stat-card dark col-4" style="border: 2px solid #d88a16">
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+                <span class="badge dark-badge" style="background: #d88a16; color: #fff; border-color: #d88a16">Etapa Actual · En Vivo</span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: #f4c373">82%</span>
+              </div>
+              <div class="big-stat" style="font-size: 1.9rem; margin-top: 6px">1. Versión Alpha</div>
+              <div class="stat-title">Propuesta Funcional de Diseño y Experiencia</div>
+              <p class="stat-desc" style="margin-top: 6px">
+                Arquitectura completa navegable en vivo con estética artesanal
+                mexicana, paleta cálida con predominio ocre, libros interactivos,
+                prototipo arquitectónico (<em>Casa Umbral</em>), mosaico de blog
+                y panel <code>/admin</code>. Sirve como base tangible para
+                <strong>recibir retroalimentación directa de dirección</strong>.
+              </p>
             </div>
 
-            <div class="stat-card col-3">
-              <span class="badge">Compresión Automática</span>
-              <div class="big-stat">+2,500</div>
-              <div class="stat-title">Fotografías en la Nube</div>
-              <p class="stat-desc">Optimización en navegador (~200 KB/foto) dentro de 1 GB gratuito en Firestore.</p>
+            <div class="stat-card col-4" style="background: #ffffff">
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+                <span class="badge">Siguiente Etapa</span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted)">Revisión + Contenido</span>
+              </div>
+              <div class="big-stat" style="font-size: 1.9rem; margin-top: 6px">2. Versión Beta</div>
+              <div class="stat-title">Integración de Obra Real y Refinamiento</div>
+              <p class="stat-desc" style="margin-top: 6px">
+                Sustituimos el material demostrativo por las
+                <strong>obras, planos, fotografías, semblanzas familiares y notas reales</strong>
+                que nos proporcione Medelsa. Ajustamos proporciones, textos en 3
+                idiomas y detalles visuales derivados de las sesiones de revisión.
+              </p>
             </div>
 
-            <div class="stat-card col-3">
-              <span class="badge">Alto Rendimiento</span>
-              <div class="big-stat">50,000</div>
-              <div class="stat-title">Lecturas / Día Gratis</div>
-              <p class="stat-desc">+ 20,000 escrituras/día, CDN global y certificado SSL incluido.</p>
+            <div class="stat-card col-4" style="background: #ffffff">
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+                <span class="badge">Lanzamiento Oficial</span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--primary)">www.medelsa.com.mx</span>
+              </div>
+              <div class="big-stat" style="font-size: 1.9rem; margin-top: 6px">3. Productiva</div>
+              <div class="stat-title">Aprobación Final, Dominio y Salida en Vivo</div>
+              <p class="stat-desc" style="margin-top: 6px">
+                Una vez aprobadas todas las revisiones de la versión Beta,
+                conectamos el dominio oficial <strong>medelsa.com.mx</strong>,
+                activamos indexación SEO en Google, entregamos accesos del CMS
+                <code>/admin</code> e iniciamos 3 semanas de garantía.
+              </p>
             </div>
 
-            <div class="stat-card col-3">
-              <span class="badge">Alcance Global</span>
-              <div class="big-stat">ES·EN·JA</div>
-              <div class="stat-title">Trilingüe Instantáneo</div>
-              <p class="stat-desc">Cambio de idioma en vivo para clientes locales y firmas internacionales.</p>
-            </div>
-
-            <div class="stat-card col-12" style="padding: 18px 22px; flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap">
+            <div
+              class="stat-card col-12"
+              style="
+                padding: 16px 22px;
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+                flex-wrap: wrap;
+              "
+            >
               <div style="display: flex; align-items: center; gap: 14px">
-                <span class="badge">KPIs de Negocio</span>
-                <strong style="font-size: 0.92rem">Presentación fluida en Sala de Juntas, iPad y Móvil</strong>
+                <span class="badge">Compromiso de Calidad</span>
+                <strong style="font-size: 0.9rem"
+                  >Ninguna versión pasa a producción sin validación completa de diseño y contenido por parte de Medelsa.</strong
+                >
               </div>
               <div class="chip-list">
-                <span class="chip">✓ Contacto directo inmediato</span>
-                <span class="chip">✓ Carga ultrarrápida de galerías</span>
-                <span class="chip">✓ Posicionamiento orgánico en Google</span>
+                <span class="chip">✓ Revisiones iterativas con dirección</span>
+                <span class="chip">✓ Adaptación exacta a sus planos y fotos</span>
+                <span class="chip">✓ Optimización multi-dispositivo</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- LÁMINA 03: PORTAFOLIOS POR CATEGORÍA & CONTACTO PERSISTENTE -->
+      <!-- LÁMINA 03: DIRECCIÓN VISUAL ARTESANAL MEXICANA & RENDIMIENTO -->
       <section id="s3" class="slide" style="background: var(--card)">
         <div class="container">
           <div class="slide-header">
             <div>
-              <p class="eyebrow">02 &amp; 03 — Portafolios &amp; Captación</p>
-              <h2 class="section-title">Obras por mercado <em>&amp;</em> contacto directo<span class="dot">.</span></h2>
+              <p class="eyebrow">02 — Identidad Visual &amp; Optimización Técnica</p>
+              <h2 class="section-title">
+                Estética artesanal mexicana <em>&amp;</em> fluidez<span class="dot">.</span>
+              </h2>
             </div>
             <p class="header-sub">
-              3 categorías iniciales con identidad propia* y formulario de cierre presente en cada página.
+              Un lenguaje cálido, orgánico y arquitectónico —alejado de plantillas
+              frías o genéricas— optimizado para cargar al instante.
             </p>
           </div>
 
           <div class="grid-12">
-            <div class="col-7" style="display: flex; flex-direction: column; gap: 16px">
-              <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px">
-                <div class="img-card" style="aspect-ratio: 4/5">
-                  <img src="https://architechts.vercel.app/images/res-1.png" alt="Categoría 01" />
+            <div class="col-7" style="display: flex; flex-direction: column; gap: 14px">
+              <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px">
+                <div class="img-card" style="aspect-ratio: 4/4">
+                  <img
+                    src="https://medelsa-alpha.vercel.app/images/medelsa-casa-courtyard.webp"
+                    alt="Obra Residencial Medelsa"
+                  />
                   <div class="img-card-overlay">
-                    <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--primary-on-dark)">01 / 03</span>
-                    <strong style="font-size: 1rem; margin-top: 2px">Categoría 01*</strong>
+                    <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: #f6c97b">01 · OCRE &amp; CAL</span>
+                    <strong style="font-size: 0.94rem; margin-top: 2px">Inicio &amp; Obra</strong>
                   </div>
                 </div>
-                <div class="img-card" style="aspect-ratio: 4/5">
-                  <img src="https://architechts.vercel.app/images/corp-1.png" alt="Categoría 02" />
+                <div class="img-card" style="aspect-ratio: 4/4">
+                  <img
+                    src="https://medelsa-alpha.vercel.app/images/medelsa-familia-estudio.webp"
+                    alt="Estudio Familiar Medelsa"
+                  />
                   <div class="img-card-overlay">
-                    <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--primary-on-dark)">02 / 03</span>
-                    <strong style="font-size: 1rem; margin-top: 2px">Categoría 02*</strong>
+                    <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: #f6c97b">02 · LEGADO</span>
+                    <strong style="font-size: 0.94rem; margin-top: 2px">Estudio Familiar</strong>
                   </div>
                 </div>
-                <div class="img-card" style="aspect-ratio: 4/5">
-                  <img src="https://architechts.vercel.app/images/civic-1.png" alt="Categoría 03" />
+                <div class="img-card" style="aspect-ratio: 4/4">
+                  <img
+                    src="https://medelsa-alpha.vercel.app/images/medelsa-pabellon-publico.webp"
+                    alt="Espacio Público Medelsa"
+                  />
                   <div class="img-card-overlay">
-                    <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--primary-on-dark)">03 / 03</span>
-                    <strong style="font-size: 1rem; margin-top: 2px">Categoría 03*</strong>
+                    <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: #f6c97b">03 · TERRITORIO</span>
+                    <strong style="font-size: 0.94rem; margin-top: 2px">Guanajuato · México</strong>
                   </div>
                 </div>
               </div>
 
-              <div class="stat-card" style="padding: 16px 20px">
-                <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap">
-                  <div>
-                    <span class="badge">Ficha por Obra Adaptable</span>
-                    <p style="font-size: 0.84rem; color: var(--body); margin-top: 6px">
-                      Memoria descriptiva · Ficha técnica (<strong>m², año, ubicación, materiales</strong>) · Galería fotográfica.
-                    </p>
-                  </div>
-                  <span style="font-size: 0.74rem; color: var(--muted); font-style: italic">
-                    *Categorías pendientes de definir con el cliente.
-                  </span>
+              <div class="stat-card" style="padding: 16px 20px; background: #ffffff">
+                <span class="badge">Paleta Tradicional Mexicana Ajustada</span>
+                <p style="font-size: 0.83rem; color: var(--body); margin-top: 6px; line-height: 1.5">
+                  Papel algodón cálido con mayor protagonismo del <strong>Ocre mineral</strong> y
+                  <strong>Barro terracota</strong>, acompañados por <strong>Azul añil</strong>,
+                  <strong>Verde agave</strong> y acentos equilibrados de <strong>Rosa mexicano</strong>,
+                  replicando el volumen cromático artesanal en todo el recorrido.
+                </p>
+                <div style="display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap">
+                  <span class="chip" style="border-left: 4px solid #d88a16">Ocre Mineral</span>
+                  <span class="chip" style="border-left: 4px solid #b84426">Barro Terracota</span>
+                  <span class="chip" style="border-left: 4px solid #1e4d7b">Azul Añil</span>
+                  <span class="chip" style="border-left: 4px solid #2f6b4e">Verde Agave</span>
+                  <span class="chip" style="border-left: 4px solid #c81d5a">Rosa Mexicano (Acento)</span>
                 </div>
               </div>
             </div>
 
             <div class="stat-card dark col-5" style="justify-content: space-between">
               <div>
-                <span class="badge dark-badge">03 · Motor de Contacto Persistente</span>
-                <h3 style="font-size: 1.45rem; font-weight: 500; margin-top: 10px; line-height: 1.15">
-                  Botón flotante + Formulario al final de cada página.
+                <span class="badge dark-badge">Refinamientos Aplicados en Alpha</span>
+                <h3 style="font-size: 1.35rem; font-weight: 500; margin-top: 10px; line-height: 1.2">
+                  Velocidad, claridad visual y respuesta inmediata al scroll.
                 </h3>
-                <p class="stat-desc" style="margin-top: 6px">
-                  El prospecto cotiza en cualquier momento sin perder la obra que está viendo.
+                <p class="stat-desc" style="margin-top: 8px">
+                  Optimizamos a fondo el motor gráfico y los activos para garantizar
+                  fluidez en cualquier pantalla:
                 </p>
               </div>
 
-              <div style="background: #faf9f7; color: #33363b; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 8px">
-                <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--primary)">
-                  3 Campos Directos de Conversión
+              <div style="display: flex; flex-direction: column; gap: 9px; margin-top: 10px">
+                <div style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 10px; padding: 10px 13px; font-size: 0.8rem; color: #ece9e2">
+                  <strong>Carga 10× más ligera:</strong> Compresión WebP de alta nitidez (&lt;1 MB en portada) e intro con croquis animado de apertura ágil (1.1s).
                 </div>
-                <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 9px; padding: 8px 12px; font-size: 0.78rem; color: var(--muted)">
-                  1. Teléfono o correo de contacto
+                <div style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 10px; padding: 10px 13px; font-size: 0.8rem; color: #ece9e2">
+                  <strong>Scroll sin desfase:</strong> Respuesta inmediata a la rueda del mouse tanto en el recorrido horizontal como en los cuadernos de obra.
                 </div>
-                <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 9px; padding: 8px 12px; font-size: 0.78rem; color: var(--muted)">
-                  2. Asunto (ej. Proyecto Residencial)
-                </div>
-                <div style="background: #ffffff; border: 1px solid var(--border); border-radius: 9px; padding: 8px 12px; font-size: 0.78rem; color: var(--muted)">
-                  3. Descripción / Mensaje
-                </div>
-                <div style="display: flex; gap: 8px; margin-top: 2px">
-                  <span style="flex: 1; text-align: center; background: var(--primary); color: #fff; padding: 7px; border-radius: 8px; font-size: 0.7rem; font-weight: 500">
-                    WhatsApp Directo ↗
-                  </span>
-                  <span style="flex: 1; text-align: center; border: 1px solid var(--border); background: #fff; padding: 7px; border-radius: 8px; font-size: 0.7rem; font-weight: 500">
-                    Correo ↗
-                  </span>
+                <div style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 10px; padding: 10px 13px; font-size: 0.8rem; color: #ece9e2">
+                  <strong>Nosotros &amp; Contacto:</strong> Retratos cuadrados despejados sobre línea familiar y postal de contacto sin espacios muertos ni textos informales.
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-              <p style="font-size: 0.72rem; color: #b8bdc4; font-style: italic">
-                *Canal de recepción (WhatsApp, correo o ambos) por confirmar con el cliente.
+      <!-- LÁMINA 04: PORTAFOLIOS INTERACTIVOS, PLANOS EMBEBIDOS & MODO PRESENTACIÓN -->
+      <section id="s4" class="slide">
+        <div class="container">
+          <div class="slide-header">
+            <div>
+              <p class="eyebrow">03 — Experiencia Arquitectónica de Obra</p>
+              <h2 class="section-title">
+                Portafolios vivos <em>&amp;</em> láminas en papel<span class="dot">.</span>
+              </h2>
+            </div>
+            <p class="header-sub">
+              Pensado para que cualquier cliente comprenda espacialmente la obra y
+              para que los arquitectos presenten planos en pantalla completa.
+            </p>
+          </div>
+
+          <div class="grid-12">
+            <div class="stat-card col-4" style="background: #ffffff">
+              <span class="badge">En Inicio (#obra)</span>
+              <h3 style="font-size: 1.2rem; margin-top: 8px">Acordeón de 3 Portafolios</h3>
+              <p class="stat-desc" style="margin-top: 6px">
+                Inicialmente presenta los <strong>3 títulos limpios</strong>
+                (Residencial, Corporativo, Espacio público). Al pasar el cursor o
+                tocar uno, despliega ampliamente una imagen representativa y
+                desplaza las otras dos categorías como <strong>franjas sólidas de color con su título</strong>.
+              </p>
+            </div>
+
+            <div class="stat-card col-4" style="background: #ffffff">
+              <span class="badge">Estante vs. Mesa de Obra</span>
+              <h3 style="font-size: 1.2rem; margin-top: 8px">Apertura Directa en Hover</h3>
+              <p class="stat-desc" style="margin-top: 6px">
+                Diferenciación clara entre <code>/portafolios</code> (estante de 3
+                tomos) y <code>/portafolios/[categoria]</code> (mesa de obra con
+                retícula). Cada libro conserva su lugar fijo, <strong>se abre al instante desde que pasas el mouse</strong>
+                y al hacer clic entra directo a los proyectos.
+              </p>
+            </div>
+
+            <div class="stat-card dark col-4">
+              <span class="badge dark-badge">Prototipo Casa Umbral</span>
+              <h3 style="font-size: 1.2rem; margin-top: 8px">Planos Embebidos + Trazo</h3>
+              <p class="stat-desc" style="margin-top: 6px">
+                Plantas, alzados y cortes en acuarela/grafito
+                <strong>embebidos directamente sobre el papel</strong> sin marcos
+                ajenos, acompañados de un <strong>Modo Presentación en pantalla completa</strong>
+                con lápiz de trazo libre lateral para reuniones.
+              </p>
+            </div>
+
+            <div class="stat-card col-12" style="padding: 16px 20px; flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; background: var(--card)">
+              <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+                <img
+                  src="https://medelsa-alpha.vercel.app/images/umbral-alzado-patio.webp"
+                  alt="Alzado en acuarela Casa Umbral"
+                  style="height: 58px; width: auto; object-fit: contain; background: #efe2cc; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--border)"
+                />
+                <div>
+                  <strong style="font-size: 0.92rem">Expediente Modelo Construido: Casa Umbral (3 Plantas · 3 Fachadas · 3 Cortes)</strong>
+                  <p style="font-size: 0.78rem; color: var(--body); margin-top: 2px">
+                    Preparado como referencia visual del nivel editorial con el que integraremos los planos y fotografías reales de Medelsa.
+                  </p>
+                </div>
+              </div>
+              <a
+                href="https://medelsa-alpha.vercel.app/portafolios/residencial/casa-umbral"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="chip"
+                style="text-decoration: none; font-weight: 600; color: var(--primary)"
+              >
+                Ver Casa Umbral en Vivo ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LÁMINA 05: BLOG CON MOSAICO TIPOGRÁFICO, MENCIONES & CMS /admin -->
+      <section id="s5" class="slide" style="background: var(--card)">
+        <div class="container">
+          <div class="slide-header">
+            <div>
+              <p class="eyebrow">04 — Cuaderno Editorial, Prensa &amp; Autonomía</p>
+              <h2 class="section-title">
+                Mosaico de blog, menciones <em>&amp;</em> CMS<span class="dot">.</span>
+              </h2>
+            </div>
+            <p class="header-sub">
+              Diseño editorial distintivo en Inicio conectado directamente con el
+              panel privado <code>/admin</code> para publicar notas y colores por categoría.
+            </p>
+          </div>
+
+          <div class="grid-12">
+            <div class="stat-card col-4" style="background: #ffffff">
+              <span class="badge">Nuevo Diseño en Inicio (#notas)</span>
+              <h3 style="font-size: 1.18rem; margin-top: 8px">Nube Tipográfica por Color</h3>
+              <p class="stat-desc" style="margin-top: 6px">
+                Composición tipográfica vertical y horizontal donde
+                <strong>todos los títulos inician en gris piedra</strong>. Al pasar
+                el cursor o seleccionar un título, <strong>se ilumina con el color asignado a su categoría</strong>
+                y despliega su resumen de lectura.
+              </p>
+            </div>
+
+            <div class="stat-card dark col-4">
+              <span class="badge dark-badge">Panel Privado /admin</span>
+              <h3 style="font-size: 1.18rem; margin-top: 8px">Color Designado por Categoría</h3>
+              <p class="stat-desc" style="margin-top: 6px">
+                Además de redactar notas, subir fotografías comprimidas y programar
+                fechas de salida, el administrador permite <strong>crear categorías y designar el color exacto de cada una</strong>,
+                reflejándose automáticamente en el blog.
+              </p>
+            </div>
+
+            <div class="stat-card col-4" style="background: #ffffff">
+              <span class="badge">Menciones en Inicio (#menciones)</span>
+              <h3 style="font-size: 1.18rem; margin-top: 8px">Vista Dividida Limpia</h3>
+              <p class="stat-desc" style="margin-top: 6px">
+                Presenta premios, publicaciones y concursos en una vista dividida
+                de lectura ágil: <strong>fotografía limpia sin marco pesado a la izquierda</strong>
+                e índice numerado interactivo a la derecha con enlace directo a cada medio.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- LÁMINA 04: CMS /admin & IMPACTO DEL BLOG -->
-      <section id="s4" class="slide">
-        <div class="container">
-          <div class="slide-header">
-            <div>
-              <p class="eyebrow">04 — Panel Privado /admin en Firestore</p>
-              <h2 class="section-title">Autonomía <em>&amp;</em> posicionamiento SEO<span class="dot">.</span></h2>
-            </div>
-            <p class="header-sub">
-              Panel privado dividido en 3 módulos claros: publicaciones, editor con subida de fotos/programación y categorías.
-            </p>
-          </div>
-
-          <div class="grid-12">
-            <div class="stat-card col-12" style="border-color: var(--primary); background: #ffffff">
-              <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap">
-                <span class="badge">Incluido en Plataforma Contratada ($22,000 MXN)</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--primary)">/admin → Publicaciones · Nueva Entrada · Categorías</span>
-              </div>
-
-              <div>
-                <h3 style="font-size: 1.5rem; font-weight: 500; letter-spacing: -0.03em">
-                  Blog Categorizado con Subida de Fotos y Publicación Programada
-                </h3>
-                <p class="stat-desc" style="margin-top: 6px">
-                  Panel intuitivo para crear y gestionar categorías, <strong>subir directamente la foto de portada y fotografías intercaladas desde su dispositivo</strong>, y publicar al instante o <strong>programar fecha y hora de salida</strong>.
-                </p>
-              </div>
-
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; background: var(--card); padding: 14px; border-radius: 12px; border: 1px solid var(--border)">
-                <div>
-                  <strong style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary)">1. Autoridad Comercial</strong>
-                  <p style="font-size: 0.78rem; color: var(--body); margin-top: 4px">
-                    Explica criterio, materiales y procesos constructivos de <strong>Medelsa</strong> ante inversionistas.
-                  </p>
-                </div>
-                <div>
-                  <strong style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary)">2. Tráfico en Google (SEO)</strong>
-                  <p style="font-size: 0.78rem; color: var(--body); margin-top: 4px">
-                    Mantiene el sitio indexado y activo para atraer prospectos orgánicos continuamente.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- LÁMINA 05: INTERNACIONALIZACIÓN & STACK TECNOLÓGICO -->
-      <section id="s5" class="slide" style="background: var(--card)">
-        <div class="container">
-          <div class="slide-header">
-            <div>
-              <p class="eyebrow">05 &amp; 06 — Ingeniería &amp; Alcance Internacional</p>
-              <h2 class="section-title">Stack moderno <em>&amp;</em> motor trilingüe<span class="dot">.</span></h2>
-            </div>
-            <p class="header-sub">
-              Arquitectura de nivel empresarial sobre Google Cloud con conmutación instantánea en 3 idiomas.
-            </p>
-          </div>
-
-          <div class="grid-12">
-            <div class="stat-card col-4" style="background: #ffffff">
-              <span class="badge">01 · Experiencia &amp; UI</span>
-              <div class="big-stat">React + TS</div>
-              <div class="stat-title">Frontend Editorial Ultrarrápido</div>
-              <div class="chip-list" style="margin-top: 6px">
-                <span class="chip">React 19 + Vite</span>
-                <span class="chip">TypeScript</span>
-                <span class="chip">Tailwind CSS</span>
-                <span class="chip">SEO Schema.org</span>
-              </div>
-            </div>
-
-            <div class="stat-card dark col-4">
-              <span class="badge dark-badge">02 · Cloud &amp; Seguridad</span>
-              <div class="big-stat">Firebase</div>
-              <div class="stat-title">Firestore + Auth + Hosting SSL</div>
-              <div class="chip-list" style="margin-top: 6px">
-                <span class="chip" style="background: rgba(255,255,255,0.08); border-color: #4b4f56; color: #fff">Plan Spark $0 USD</span>
-                <span class="chip" style="background: rgba(255,255,255,0.08); border-color: #4b4f56; color: #fff">Compresión en Navegador</span>
-                <span class="chip" style="background: rgba(255,255,255,0.08); border-color: #4b4f56; color: #fff">CDN Global + SSL</span>
-              </div>
-            </div>
-
-            <div class="stat-card col-4" style="background: #ffffff">
-              <span class="badge">03 · Internacionalización</span>
-              <div class="big-stat">ES · EN · JA</div>
-              <div class="stat-title">3 Idiomas Nativos en Tiempo Real</div>
-              <div class="chip-list" style="margin-top: 6px">
-                <span class="chip">Español</span>
-                <span class="chip">English</span>
-                <span class="chip">日本語 (Noto JP)</span>
-                <span class="chip">Campos Multilingües</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- LÁMINA 06: CRONOGRAMA VISUAL (6 SEMANAS) -->
+      <!-- LÁMINA 06: INSUMOS REQUERIDOS PARA PASAR DE ALPHA A VERSIÓN BETA -->
       <section id="s6" class="slide">
         <div class="container">
           <div class="slide-header">
             <div>
-              <p class="eyebrow">07 — Metodología &amp; Entrega</p>
-              <h2 class="section-title">Puesta en marcha en <em>6 semanas</em><span class="dot">.</span></h2>
+              <p class="eyebrow">05 — Siguiente Paso Conjunto (Alpha → Beta)</p>
+              <h2 class="section-title">
+                Información requerida de <em>Medelsa</em><span class="dot">.</span>
+              </h2>
             </div>
             <p class="header-sub">
-              Ejecución estructurada en 4 fases semanales hasta la liberación en dominio definitivo.
+              Con estos 6 bloques de contenido adaptaremos toda la plataforma a la
+              identidad, catálogo y voz real del estudio para generar la Versión Beta.
             </p>
           </div>
 
-          <div class="timeline-grid">
-            <div class="phase-card">
-              <div class="phase-num">
-                <span>Fase 01</span>
-                <span class="phase-week">1 Semana</span>
-              </div>
-              <div>
-                <h3>Identidad Digital y Estructura</h3>
-                <p style="margin-top: 8px">Arquitectura de información, diseño editorial y plantillas maestras.</p>
-              </div>
-              <span class="badge">Semana 1</span>
+          <div class="grid-12">
+            <div class="stat-card col-4" style="padding: 16px 18px">
+              <span class="badge">01 · Identidad e Inicio</span>
+              <p class="stat-desc" style="margin-top: 6px">
+                Frase o eslogan principal de portada, fotografía estelar para el
+                Hero, año exacto de fundación y número aproximado de obras construidas.
+              </p>
             </div>
-
-            <div class="phase-card">
-              <div class="phase-num">
-                <span>Fase 02</span>
-                <span class="phase-week">2 Semanas</span>
-              </div>
-              <div>
-                <h3>Frontend &amp; Motor Trilingüe</h3>
-                <p style="margin-top: 8px">Maquetación responsiva, portafolios por categoría e i18n (ES / EN / JA).</p>
-              </div>
-              <span class="badge">Semanas 2 – 3</span>
+            <div class="stat-card col-4" style="padding: 16px 18px">
+              <span class="badge">02 · Portafolios y Obras</span>
+              <p class="stat-desc" style="margin-top: 6px">
+                Confirmar las 3 categorías y compartir en Drive ~4–6 obras por
+                portafolio (fotos, renders, planos/cortes limpios y ficha técnica:
+                ciudad, año, m², materiales).
+              </p>
             </div>
-
-            <div class="phase-card">
-              <div class="phase-num">
-                <span>Fase 03</span>
-                <span class="phase-week">2 Semanas</span>
-              </div>
-              <div>
-                <h3>CMS de Blogs &amp; Contacto</h3>
-                <p style="margin-top: 8px">Panel <code>/admin</code> exclusivo de Blogs (categorías, subida de fotos y programación) y canales de contacto.</p>
-              </div>
-              <span class="badge">Semanas 4 – 5</span>
+            <div class="stat-card col-4" style="padding: 16px 18px">
+              <span class="badge">03 · Nosotros / Familia</span>
+              <p class="stat-desc" style="margin-top: 6px">
+                Nombre completo, rol, generación, semblanza breve (2 líneas) y
+                retrato de cada integrante, más una fotografía grupal del estudio.
+              </p>
             </div>
-
-            <div class="phase-card" style="border-color: var(--primary); background: #ffffff">
-              <div class="phase-num">
-                <span>Fase 04</span>
-                <span class="phase-week" style="background: var(--primary)">1 Semana</span>
-              </div>
-              <div>
-                <h3>Carga, Pruebas y Go-Live</h3>
-                <p style="margin-top: 8px">Carga de hasta 18 obras (~6 por portafolio), optimización de velocidad, dominio y lanzamiento.</p>
-              </div>
-              <span class="badge">Semana 6 · Entrega</span>
+            <div class="stat-card col-4" style="padding: 16px 18px">
+              <span class="badge">04 · Primeras Notas de Blog</span>
+              <p class="stat-desc" style="margin-top: 6px">
+                De 3 a 5 textos o apuntes iniciales con su categoría y fotografía;
+                las publicaciones posteriores las podrán subir directo desde <code>/admin</code>.
+              </p>
             </div>
-          </div>
-
-          <div class="stat-card" style="margin-top: 18px; padding: 16px 22px; flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap">
-            <div style="display: flex; align-items: center; gap: 12px">
-              <span class="badge">Garantía Post-Lanzamiento</span>
-              <strong style="font-size: 0.9rem">3 semanas de soporte técnico y ajustes menores incluidos.</strong>
+            <div class="stat-card col-4" style="padding: 16px 18px">
+              <span class="badge">05 · Menciones y Prensa</span>
+              <p class="stat-desc" style="margin-top: 6px">
+                Listado real de premios, revistas o concursos donde haya participado
+                el estudio (título, medio/institución, año, foto y enlace si existe).
+              </p>
             </div>
-            <span style="font-size: 0.78rem; color: var(--muted)">
-              *Cambios robustos o fuera de alcance se evalúan por horas.
-            </span>
+            <div class="stat-card col-4" style="padding: 16px 18px">
+              <span class="badge">06 · Contacto y Dominio</span>
+              <p class="stat-desc" style="margin-top: 6px">
+                WhatsApp oficial, correo receptor, redes sociales, razón social
+                para Aviso de Privacidad y contacto/acceso DNS de <strong>www.medelsa.com.mx</strong>.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- LÁMINA 07: INVERSIÓN INTERACTIVA & CONDICIONES -->
-      <section id="s7" class="slide slide-dark">
+      <!-- LÁMINA 07: INFRAESTRUCTURA $0 USD / MES, IDIOMAS & FASES -->
+      <section id="s7" class="slide" style="background: var(--card)">
         <div class="container">
           <div class="slide-header">
             <div>
-              <p class="eyebrow">08 — Propuesta Económica &amp; Condiciones</p>
-              <h2 class="section-title">Inversión modular <em>transparente</em><span class="dot">.</span></h2>
+              <p class="eyebrow">06 — Ingeniería, Idiomas &amp; Cronograma</p>
+              <h2 class="section-title">
+                Operación <em>$0 USD / mes</em> &amp; avance<span class="dot">.</span>
+              </h2>
             </div>
             <p class="header-sub">
-              Alcance aprobado bajo la Opción A contratada, con infraestructura cloud a $0 USD / mes.
+              Infraestructura moderna sin rentas mensuales de servidor, soporte
+              trilingüe instantáneo y avance sólido dentro del plan de 6 semanas.
+            </p>
+          </div>
+
+          <div class="timeline-grid">
+            <div class="phase-card" style="border-color: #2f6b4e; background: #ffffff">
+              <div class="phase-num">
+                <span>Fase 01</span>
+                <span class="phase-week" style="background: #2f6b4e; color: #fff">Completada</span>
+              </div>
+              <div>
+                <h3>Dirección Artesanal &amp; Casa Umbral</h3>
+                <p style="margin-top: 8px">
+                  Identidad visual mexicana en papel algodón, paleta ocre/multicolor
+                  y prototipo completo con 9 láminas embebidas.
+                </p>
+              </div>
+              <span class="badge">Listo en Alpha</span>
+            </div>
+
+            <div class="phase-card" style="border-color: #2f6b4e; background: #ffffff">
+              <div class="phase-num">
+                <span>Fase 02</span>
+                <span class="phase-week" style="background: #2f6b4e; color: #fff">En Revisión</span>
+              </div>
+              <div>
+                <h3>UX Completo, Scroll &amp; Trilingüe</h3>
+                <p style="margin-top: 8px">
+                  Acordeón y estante de libros en hover, mosaico de blog, menciones,
+                  optimización WebP y motor ES / EN / JA.
+                </p>
+              </div>
+              <span class="badge">Revisión Actual</span>
+            </div>
+
+            <div class="phase-card" style="background: #ffffff">
+              <div class="phase-num">
+                <span>Fase 03</span>
+                <span class="phase-week">Lista en Alpha</span>
+              </div>
+              <div>
+                <h3>CMS /admin &amp; Color por Categoría</h3>
+                <p style="margin-top: 8px">
+                  Editor de blog con selector de color por categoría, subida de
+                  fotos comprimidas, programación y canales de contacto.
+                </p>
+              </div>
+              <span class="badge">Conexión Final Cloud</span>
+            </div>
+
+            <div class="phase-card" style="border-color: #d88a16; background: #ffffff">
+              <div class="phase-num">
+                <span>Fase 04</span>
+                <span class="phase-week" style="background: #d88a16; color: #fff">Siguiente</span>
+              </div>
+              <div>
+                <h3>Versión Beta → Go-Live Productivo</h3>
+                <p style="margin-top: 8px">
+                  Carga de obras reales de Medelsa., ajustes de revisión Beta,
+                  conexión DNS a <strong>medelsa.com.mx</strong> y lanzamiento.
+                </p>
+              </div>
+              <span class="badge">Al recibir insumos</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LÁMINA 08: ALCANCE CONTRATADO, INVERSIÓN & CONDICIONES -->
+      <section id="s8" class="slide slide-dark">
+        <div class="container">
+          <div class="slide-header">
+            <div>
+              <p class="eyebrow">07 — Resumen Comercial &amp; Garantía</p>
+              <h2 class="section-title">
+                Alcance contratado <em>transparente</em><span class="dot">.</span>
+              </h2>
+            </div>
+            <p class="header-sub">
+              Plataforma integral bajo la Opción A aprobada, con infraestructura
+              cloud a $0 USD / mes y garantía post-lanzamiento.
             </p>
           </div>
 
           <div class="grid-12" style="align-items: start">
             <div class="col-7">
-              <p style="font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--primary-on-dark); margin-bottom: 8px">
+              <p
+                style="
+                  font-family: &quot;JetBrains Mono&quot;, monospace;
+                  font-size: 0.68rem;
+                  text-transform: uppercase;
+                  letter-spacing: 0.14em;
+                  color: var(--primary-on-dark);
+                  margin-bottom: 8px;
+                "
+              >
                 Alcance Contratado (Opción A · Plataforma Base + CMS de Blogs)
               </p>
-              <div class="module-toggle active" style="cursor: default; margin-bottom: 16px">
+              <div
+                class="module-toggle active"
+                style="cursor: default; margin-bottom: 16px"
+              >
                 <div>
-                  <strong style="font-size: 1.05rem; color: #ffffff">Plataforma Web Base + CMS Exclusivo de Blogs y Categorías</strong>
-                  <p style="font-size: 0.82rem; color: #d6d3cd; margin-top: 6px; line-height: 1.5">
-                    3 Portafolios full-screen por categoría, Ficha estilo cuaderno impreso + Modo Presentación interactivo (con anotaciones para tablet/laptop), Nosotros (estudio familiar), Menciones con enlaces, Contacto directo, Motor Trilingüe (ES / EN / JA), Infraestructura Cloud $0 USD y panel privado <code>/admin</code> exclusivo para Blogs (categorías, subida directa de fotos y publicación programada).
+                  <strong style="font-size: 1.05rem; color: #ffffff"
+                    >Plataforma Web Medelsa. (Alpha → Beta → Productiva) + CMS de Blogs</strong
+                  >
+                  <p
+                    style="
+                      font-size: 0.82rem;
+                      color: #d6d3cd;
+                      margin-top: 6px;
+                      line-height: 1.5;
+                    "
+                  >
+                    Diseño artesanal mexicano a medida, 3 Portafolios interactivos,
+                    expedientes de obra con planos embebidos + Modo Presentación
+                    con anotaciones, Nosotros familiar, Menciones, Contacto directo,
+                    Motor Trilingüe (ES / EN / JA), Infraestructura Cloud $0 USD y
+                    panel privado <code>/admin</code> para Blogs con categorías
+                    personalizables por color, subida de fotos y programación.
                   </p>
                 </div>
-                <span class="mono-price" style="color: #ffffff; font-size: 1.1rem">$22,000 MXN</span>
+                <span
+                  class="mono-price"
+                  style="color: #ffffff; font-size: 1.1rem"
+                  >$22,000 MXN</span
+                >
               </div>
             </div>
 
             <div class="quote-box col-5">
-              <div style="display: flex; align-items: center; justify-content: space-between">
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                "
+              >
                 <span class="badge">Inversión Total</span>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--muted)">+ IVA si aplica</span>
+                <span
+                  style="
+                    font-family: &quot;JetBrains Mono&quot;, monospace;
+                    font-size: 0.68rem;
+                    color: var(--muted);
+                  "
+                  >+ IVA si aplica</span
+                >
               </div>
               <div class="quote-total" id="totalAmount">$22,000 MXN</div>
-              <p style="font-size: 0.78rem; color: var(--muted); font-weight: 500" id="packageLabel">
-                Versión Esencial (Plataforma Base + CMS de Blogs)
+              <p
+                style="
+                  font-size: 0.78rem;
+                  color: var(--muted);
+                  font-weight: 500;
+                "
+                id="packageLabel"
+              >
+                Plataforma Base + CMS de Blogs + 3 semanas de garantía
               </p>
 
-              <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; gap: 10px">
-                <div style="background: #ffffff; border: 1px solid var(--border); padding: 11px; border-radius: 12px">
-                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; text-transform: uppercase; color: var(--muted)">30% Anticipo</span>
-                  <div style="font-size: 1.15rem; font-weight: 600; color: var(--fg); margin-top: 2px" id="anticipoAmount">$6,600 MXN</div>
+              <div
+                style="
+                  margin-top: 16px;
+                  padding-top: 14px;
+                  border-top: 1px solid var(--border);
+                  display: grid;
+                  grid-template-columns: 1fr 1fr;
+                  gap: 10px;
+                "
+              >
+                <div
+                  style="
+                    background: #ffffff;
+                    border: 1px solid var(--border);
+                    padding: 11px;
+                    border-radius: 12px;
+                  "
+                >
+                  <span
+                    style="
+                      font-family: &quot;JetBrains Mono&quot;, monospace;
+                      font-size: 0.64rem;
+                      text-transform: uppercase;
+                      color: var(--muted);
+                    "
+                    >30% Anticipo</span
+                  >
+                  <div
+                    style="
+                      font-size: 1.15rem;
+                      font-weight: 600;
+                      color: var(--fg);
+                      margin-top: 2px;
+                    "
+                    id="anticipoAmount"
+                  >
+                    $6,600 MXN
+                  </div>
                 </div>
-                <div style="background: #ffffff; border: 1px solid var(--border); padding: 11px; border-radius: 12px">
-                  <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; text-transform: uppercase; color: var(--muted)">70% Contra Entrega</span>
-                  <div style="font-size: 1.15rem; font-weight: 600; color: var(--fg); margin-top: 2px" id="entregaAmount">$15,400 MXN</div>
+                <div
+                  style="
+                    background: #ffffff;
+                    border: 1px solid var(--border);
+                    padding: 11px;
+                    border-radius: 12px;
+                  "
+                >
+                  <span
+                    style="
+                      font-family: &quot;JetBrains Mono&quot;, monospace;
+                      font-size: 0.64rem;
+                      text-transform: uppercase;
+                      color: var(--muted);
+                    "
+                    >70% Contra Entrega</span
+                  >
+                  <div
+                    style="
+                      font-size: 1.15rem;
+                      font-weight: 600;
+                      color: var(--fg);
+                      margin-top: 2px;
+                    "
+                    id="entregaAmount"
+                  >
+                    $15,400 MXN
+                  </div>
                 </div>
               </div>
 
-              <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 7px; font-size: 0.76rem; color: var(--body)">
-                <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 5px">
+              <div
+                style="
+                  margin-top: 14px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 7px;
+                  font-size: 0.76rem;
+                  color: var(--body);
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    border-bottom: 1px solid var(--border);
+                    padding-bottom: 5px;
+                  "
+                >
                   <span>Carga inicial incluida</span>
                   <strong>Hasta 18 obras (~6 / portafolio)</strong>
                 </div>
-                <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 5px">
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    border-bottom: 1px solid var(--border);
+                    padding-bottom: 5px;
+                  "
+                >
                   <span>Servidores / Hosting / BD</span>
                   <strong style="color: var(--primary)">$0 USD / mes</strong>
                 </div>
                 <div style="display: flex; justify-content: space-between">
-                  <span>Dominio existente Medelsa</span>
+                  <span>Dominio oficial www.medelsa.com.mx</span>
                   <strong>Configuración DNS incluida</strong>
                 </div>
               </div>
@@ -1435,65 +1876,15 @@
           </div>
         </div>
       </section>
-
-      <!-- Avance Actual & Información Requerida de Medelsa -->
-      <section class="section" id="avance-e-insumos" style="padding-top: 24px">
-        <div class="section-head">
-          <p class="eyebrow">Estado actual · Versión Alpha en vivo (78%)</p>
-          <h2>Avance construido &amp; <em>información requerida de Medelsa.</em></h2>
-          <p class="lead">
-            La plataforma base ya opera en vivo en
-            <a href="https://medelsa-alpha.vercel.app" target="_blank" rel="noopener noreferrer">medelsa-alpha.vercel.app</a>
-            con estética artesanal mexicana, intro animada, transiciones de scroll, Casa Umbral embebida en acuarela y CMS de blog. Para sustituir los datos de prototipo por su marca real, necesitamos los siguientes insumos:
-          </p>
-        </div>
-
-        <div class="grid-3" style="gap: 16px">
-          <div class="card" style="padding: 18px">
-            <h3 style="font-size: 0.96rem; margin-bottom: 8px">1. Identidad e Inicio</h3>
-            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
-              Frase principal / eslogan de portada, fotografía principal del Hero, año exacto de fundación y número aproximado de obras construidas.
-            </p>
-          </div>
-          <div class="card" style="padding: 18px">
-            <h3 style="font-size: 0.96rem; margin-bottom: 8px">2. Portafolios y Proyectos</h3>
-            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
-              Confirmar las 3 categorías (Residencial, Corporativo, Espacio público) y enviar en Drive fotos, renders y planos/cortes de ~4–6 obras por portafolio con su ficha técnica.
-            </p>
-          </div>
-          <div class="card" style="padding: 18px">
-            <h3 style="font-size: 0.96rem; margin-bottom: 8px">3. Nosotros / Familia</h3>
-            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
-              Nombre completo, rol, generación, semblanza breve y retrato de cada integrante, además de una fotografía grupal del equipo en taller u obra.
-            </p>
-          </div>
-          <div class="card" style="padding: 18px">
-            <h3 style="font-size: 0.96rem; margin-bottom: 8px">4. Blog y Apuntes</h3>
-            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
-              Primeras 3 a 5 notas reales (título, categoría, fecha, portada y texto) para carga inicial; las siguientes se publican directo desde <code>/admin</code>.
-            </p>
-          </div>
-          <div class="card" style="padding: 18px">
-            <h3 style="font-size: 0.96rem; margin-bottom: 8px">5. Menciones y Prensa</h3>
-            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
-              Listado real de premios, revistas o concursos (título, medio, año y enlace externo si existe).
-            </p>
-          </div>
-          <div class="card" style="padding: 18px">
-            <h3 style="font-size: 0.96rem; margin-bottom: 8px">6. Contacto y Dominio</h3>
-            <p style="font-size: 0.82rem; color: var(--body); line-height: 1.55">
-              WhatsApp oficial, correo receptor, redes sociales, razón social para Aviso de Privacidad y acceso DNS para conectar <strong>www.medelsa.com.mx</strong>.
-            </p>
-          </div>
-        </div>
-      </section>
-
     </main>
 
     <!-- =================================================================== -->
     <!-- VISTA 2: PROPUESTA ÍNTEGRA CON FORMATO (04_propuesta_comercial.md) -->
     <!-- =================================================================== -->
-    <section class="formal-doc-wrapper" aria-label="Propuesta Técnica y Comercial con Formato">
+    <section
+      class="formal-doc-wrapper"
+      aria-label="Propuesta Técnica y Comercial con Formato"
+    >
       <article class="formal-sheet">
         <header class="doc-letterhead">
           <div>
@@ -1508,7 +1899,9 @@
           </div>
         </header>
 
-        <h1 class="doc-h1">Propuesta Técnica y Comercial: Plataforma Digital — Medelsa</h1>
+        <h1 class="doc-h1">
+          Propuesta Técnica y Comercial: Plataforma Digital — Medelsa
+        </h1>
 
         <div class="doc-meta-grid">
           <div class="doc-meta-item">
@@ -1517,11 +1910,15 @@
           </div>
           <div class="doc-meta-item">
             <small>Enfoque</small>
-            <strong>Plataforma web comercial, portafolios y gestión autónoma</strong>
+            <strong
+              >Plataforma web comercial, portafolios y gestión autónoma</strong
+            >
           </div>
           <div class="doc-meta-item">
             <small>Infraestructura Recurrente</small>
-            <strong class="accent">$0 USD / mes (Google Cloud &amp; Firebase Spark Tier)</strong>
+            <strong class="accent"
+              >$0 USD / mes (Google Cloud &amp; Firebase Spark Tier)</strong
+            >
           </div>
         </div>
 
@@ -1530,23 +1927,51 @@
           <h2 class="doc-h2">1. Resumen Ejecutivo y Enfoque Estratégico</h2>
           <ul class="doc-list">
             <li>
-              <strong>Objetivo de Negocio:</strong> Crear desde cero la presencia digital de <strong>Medelsa</strong>, diseñada no solo como catálogo sino como una <strong>herramienta comercial en vivo</strong> para reuniones con inversionistas, desarrolladores y clientes privados.
+              <strong>Objetivo de Negocio:</strong> Crear desde cero la
+              presencia digital de <strong>Medelsa</strong>, diseñada no solo
+              como catálogo sino como una
+              <strong>herramienta comercial en vivo</strong> para reuniones con
+              inversionistas, desarrolladores y clientes privados.
             </li>
             <li>
-              <strong>Premisa de Costo Cero ($0 USD / mes):</strong> Arquitectura montada sobre la capa gratuita perpetua de <strong>Google Firebase (Firestore + Authentication + Hosting)</strong> sin pagos mensuales de servidores VPS, licencias ni pausas por inactividad.
+              <strong>Premisa de Costo Cero ($0 USD / mes):</strong>
+              Arquitectura montada sobre la capa gratuita perpetua de
+              <strong
+                >Google Firebase (Firestore + Authentication + Hosting)</strong
+              >
+              sin pagos mensuales de servidores VPS, licencias ni pausas por
+              inactividad.
               <ul>
                 <li>
-                  <em>Capacidad gratuita garantizada:</em> 50,000 lecturas/día, 20,000 escrituras/día y <strong>1 GB de almacenamiento en Firestore</strong>. Gracias a la compresión automática de imágenes en navegador (~150–350 KB por foto), el sistema puede almacenar <strong>más de 2,500 fotografías</strong> sin costo alguno de almacenamiento en la nube.
+                  <em>Capacidad gratuita garantizada:</em> 50,000 lecturas/día,
+                  20,000 escrituras/día y
+                  <strong>1 GB de almacenamiento en Firestore</strong>. Gracias
+                  a la compresión automática de imágenes en navegador (~150–350
+                  KB por foto), el sistema puede almacenar
+                  <strong>más de 2,500 fotografías</strong> sin costo alguno de
+                  almacenamiento en la nube.
                 </li>
               </ul>
             </li>
             <li>
               <strong>KPIs Comerciales:</strong>
               <ul>
-                <li><strong>Contacto Directo:</strong> Envío inmediato de consultas por los canales definidos por el cliente.</li>
-                <li><strong>Retención en Reuniones:</strong> Visualización ágil y elegante en computadoras, tablets y teléfonos.</li>
-                <li><strong>Performance:</strong> Carga rápida de fotografías optimizadas.</li>
-                <li><strong>Alcance Internacional:</strong> Navegación trilingüe (Español, Inglés y Japonés).</li>
+                <li>
+                  <strong>Contacto Directo:</strong> Envío inmediato de
+                  consultas por los canales definidos por el cliente.
+                </li>
+                <li>
+                  <strong>Retención en Reuniones:</strong> Visualización ágil y
+                  elegante en computadoras, tablets y teléfonos.
+                </li>
+                <li>
+                  <strong>Performance:</strong> Carga rápida de fotografías
+                  optimizadas.
+                </li>
+                <li>
+                  <strong>Alcance Internacional:</strong> Navegación trilingüe
+                  (Español, Inglés y Japonés).
+                </li>
               </ul>
             </li>
           </ul>
@@ -1554,16 +1979,32 @@
 
         <!-- 2. Portafolios por Categoría -->
         <div class="doc-section" id="d2">
-          <h2 class="doc-h2">2. Portafolios por Categoría &amp; Modo Presentación</h2>
+          <h2 class="doc-h2">
+            2. Portafolios por Categoría &amp; Modo Presentación
+          </h2>
           <h3 class="doc-h3">3 Categorías Iniciales*</h3>
-          <div class="doc-quote">Nota: Las categorías están pendientes de definir con el cliente.</div>
+          <div class="doc-quote">
+            Nota: Las categorías están pendientes de definir con el cliente.
+          </div>
           <h3 class="doc-h3">Ficha por Obra y Modo Presentación</h3>
           <ul class="doc-list">
             <li>
-              <strong>Cuaderno de Obra Impreso y Láminas Embebidas:</strong> Desglose técnico-artístico adaptable según el material de cada proyecto (plantas, fachadas y cortes en acuarela y grafito con fondo transparente sobre papel algodón, sin marcos digitales) y recorrido panorámico continuo.
+              <strong>Cuaderno de Obra Impreso y Láminas Embebidas:</strong>
+              Desglose técnico-artístico adaptable según el material de cada
+              proyecto (plantas, fachadas y cortes en acuarela y grafito con
+              fondo transparente sobre papel algodón, sin marcos digitales) y
+              recorrido panorámico continuo.
             </li>
             <li>
-              <strong>Estante de Libros Parados y Modo Presentación Interactivo:</strong> Portafolios y obras presentados como lomos cerrados de pie que se abren al seleccionarlos; el Modo Presentación funciona a pantalla completa con herramientas en barra lateral izquierda (derecha en móvil), trazos libres sobre toda la lámina y visor de acercamiento.
+              <strong
+                >Estante de Libros Parados y Modo Presentación
+                Interactivo:</strong
+              >
+              Portafolios y obras presentados como lomos cerrados de pie que se
+              abren al seleccionarlos; el Modo Presentación funciona a pantalla
+              completa con herramientas en barra lateral izquierda (derecha en
+              móvil), trazos libres sobre toda la lámina y visor de
+              acercamiento.
             </li>
           </ul>
         </div>
@@ -1572,27 +2013,66 @@
         <div class="doc-section" id="d3">
           <h2 class="doc-h2">3. Motor de Contacto Directo: CTA Persistente</h2>
           <ul class="doc-list">
-            <li><strong>Botón Flotante Omnipresente:</strong> Visible en todas las secciones del sitio.</li>
             <li>
-              <strong>Formulario Base en Todas las Páginas:</strong> Visible y ejecutable al final de cada página (además del acceso flotante), con campos editables de <strong>Teléfono o correo de contacto</strong>, <strong>Asunto</strong> y <strong>Descripción / Mensaje</strong>, enviando la información directamente al canal o canales que el cliente defina.
+              <strong>Botón Flotante Omnipresente:</strong> Visible en todas las
+              secciones del sitio.
+            </li>
+            <li>
+              <strong>Formulario Base en Todas las Páginas:</strong> Visible y
+              ejecutable al final de cada página (además del acceso flotante),
+              con campos editables de
+              <strong>Teléfono o correo de contacto</strong>,
+              <strong>Asunto</strong> y <strong>Descripción / Mensaje</strong>,
+              enviando la información directamente al canal o canales que el
+              cliente defina.
             </li>
           </ul>
-          <div class="doc-quote">Nota: WhatsApp, correo electrónico o ambos; por confirmar con el cliente.</div>
+          <div class="doc-quote">
+            Nota: WhatsApp, correo electrónico o ambos; por confirmar con el
+            cliente.
+          </div>
         </div>
 
         <!-- 4. Sistema de Administración (CMS) -->
         <div class="doc-section" id="d4">
-          <h2 class="doc-h2">4. Sistema de Administración de Blogs (CMS) en Google Firestore</h2>
+          <h2 class="doc-h2">
+            4. Sistema de Administración de Blogs (CMS) en Google Firestore
+          </h2>
           <ul class="doc-list">
-            <li><strong>Acceso Privado Discreto (<code>/admin</code>):</strong> Inicio de sesión con usuario y contraseña desde un punto discreto integrado en la primera vista del sitio.</li>
+            <li>
+              <strong>Acceso Privado Discreto (<code>/admin</code>):</strong>
+              Inicio de sesión con usuario y contraseña desde un punto discreto
+              integrado en la primera vista del sitio.
+            </li>
             <li>
               <strong>3 Módulos Separados e Intuitivos:</strong>
               <ul>
-                <li><strong>1. Listado de Publicaciones:</strong> Consulta rápida, filtro por categoría, acceso a edición y eliminación segura.</li>
-                <li><strong>2. Nueva Entrada (Editor):</strong> Subida directa desde el dispositivo de <strong>imagen de portada y fotografías internas intercaladas</strong>, con <strong>publicación inmediata o programada por fecha y hora</strong>.</li>
-                <li><strong>3. Gestión de Categorías:</strong> Creación, renombrado y baja de categorías de Blog reflejadas al instante en los filtros públicos.</li>
                 <li>
-                  <em>Propósito e impacto comercial:</em> Muestra el criterio, procesos constructivos y autoridad arquitectónica de <strong>Medelsa.</strong> frente a clientes e inversionistas, fortaleciendo continuamente su <strong>posicionamiento en Google (SEO)</strong>.
+                  <strong>1. Listado de Publicaciones:</strong> Consulta rápida,
+                  filtro por categoría, acceso a edición y eliminación segura.
+                </li>
+                <li>
+                  <strong>2. Nueva Entrada (Editor):</strong> Subida directa
+                  desde el dispositivo de
+                  <strong
+                    >imagen de portada y fotografías internas
+                    intercaladas</strong
+                  >, con
+                  <strong
+                    >publicación inmediata o programada por fecha y hora</strong
+                  >.
+                </li>
+                <li>
+                  <strong>3. Gestión de Categorías:</strong> Creación,
+                  renombrado y baja de categorías de Blog reflejadas al instante
+                  en los filtros públicos.
+                </li>
+                <li>
+                  <em>Propósito e impacto comercial:</em> Muestra el criterio,
+                  procesos constructivos y autoridad arquitectónica de
+                  <strong>Medelsa.</strong> frente a clientes e inversionistas,
+                  fortaleciendo continuamente su
+                  <strong>posicionamiento en Google (SEO)</strong>.
                 </li>
               </ul>
             </li>
@@ -1601,22 +2081,49 @@
 
         <!-- 5. Internacionalización Trilingüe -->
         <div class="doc-section" id="d5">
-          <h2 class="doc-h2">5. Internacionalización Trilingüe Nativa (ES / EN / JA)</h2>
+          <h2 class="doc-h2">
+            5. Internacionalización Trilingüe Nativa (ES / EN / JA)
+          </h2>
           <ul class="doc-list">
-            <li><strong>Conmutación Instantánea:</strong> Cambio de idioma en tiempo real (Español, Inglés y Japonés).</li>
-            <li><strong>Tipografía Japonesa Balanceada:</strong> Fuentes optimizadas (<em>Noto Sans JP</em> / <em>Noto Serif JP</em>) para lectura armónica.</li>
-            <li><strong>Base de Datos Multilingüe:</strong> Campos independientes por idioma en Firestore.</li>
+            <li>
+              <strong>Conmutación Instantánea:</strong> Cambio de idioma en
+              tiempo real (Español, Inglés y Japonés).
+            </li>
+            <li>
+              <strong>Tipografía Japonesa Balanceada:</strong> Fuentes
+              optimizadas (<em>Noto Sans JP</em> / <em>Noto Serif JP</em>) para
+              lectura armónica.
+            </li>
+            <li>
+              <strong>Base de Datos Multilingüe:</strong> Campos independientes
+              por idioma en Firestore.
+            </li>
           </ul>
         </div>
 
         <!-- 6. Arquitectura Tecnológica -->
         <div class="doc-section" id="d6">
-          <h2 class="doc-h2">6. Arquitectura Tecnológica &amp; Cero Costos Cloud ($0 USD)</h2>
+          <h2 class="doc-h2">
+            6. Arquitectura Tecnológica &amp; Cero Costos Cloud ($0 USD)
+          </h2>
           <ul class="doc-list">
-            <li><strong>Frontend:</strong> React + Vite + TypeScript + Tailwind CSS.</li>
-            <li><strong>Base de Datos &amp; Autenticación:</strong> Google Cloud Firestore y Firebase Auth (Plan Spark $0 USD perpetuo).</li>
-            <li><strong>Almacenamiento Multimedia ($0 USD):</strong> Compresión automática en el navegador guardada directo en Firestore, evitando el costo de Cloud Storage de pago.</li>
-            <li><strong>Hosting &amp; SSL:</strong> Firebase Hosting con CDN global y certificado SSL incluido ($0 USD).</li>
+            <li>
+              <strong>Frontend:</strong> React + Vite + TypeScript + Tailwind
+              CSS.
+            </li>
+            <li>
+              <strong>Base de Datos &amp; Autenticación:</strong> Google Cloud
+              Firestore y Firebase Auth (Plan Spark $0 USD perpetuo).
+            </li>
+            <li>
+              <strong>Almacenamiento Multimedia ($0 USD):</strong> Compresión
+              automática en el navegador guardada directo en Firestore, evitando
+              el costo de Cloud Storage de pago.
+            </li>
+            <li>
+              <strong>Hosting &amp; SSL:</strong> Firebase Hosting con CDN
+              global y certificado SSL incluido ($0 USD).
+            </li>
           </ul>
         </div>
 
@@ -1635,33 +2142,58 @@
               <tr>
                 <td><strong>Fase 1: Identidad Digital y Estructura</strong></td>
                 <td class="num-col">1 semana</td>
-                <td>Arquitectura de información, diseño editorial y plantillas maestras.</td>
+                <td>
+                  Arquitectura de información, diseño editorial y plantillas
+                  maestras.
+                </td>
               </tr>
               <tr>
                 <td><strong>Fase 2: Frontend &amp; Motor Trilingüe</strong></td>
                 <td class="num-col">2 semanas</td>
-                <td>Maquetación responsiva, portafolios por categoría e i18n (ES/EN/JA).</td>
+                <td>
+                  Maquetación responsiva, portafolios por categoría e i18n
+                  (ES/EN/JA).
+                </td>
               </tr>
               <tr>
-                <td><strong>Fase 3: CMS de Blogs en Firebase &amp; Contacto</strong></td>
+                <td>
+                  <strong
+                    >Fase 3: CMS de Blogs en Firebase &amp; Contacto</strong
+                  >
+                </td>
                 <td class="num-col">2 semanas</td>
-                <td>Panel <code>/admin</code> exclusivo para blogs (categorías, subida directa de fotos y programación) y canales de contacto.</td>
+                <td>
+                  Panel <code>/admin</code> exclusivo para blogs (categorías,
+                  subida directa de fotos y programación) y canales de contacto.
+                </td>
               </tr>
               <tr>
                 <td><strong>Fase 4: Carga, Pruebas y Go-Live</strong></td>
                 <td class="num-col">1 semana</td>
-                <td>Carga de obras base, optimización de velocidad, dominio y entrega.</td>
+                <td>
+                  Carga de obras base, optimización de velocidad, dominio y
+                  entrega.
+                </td>
               </tr>
               <tr class="total-row">
                 <td><strong>TOTAL</strong></td>
-                <td class="num-col" style="color: var(--primary)"><strong>6 semanas</strong></td>
-                <td><strong>Puesta en marcha productiva llave en mano.</strong></td>
+                <td class="num-col" style="color: var(--primary)">
+                  <strong>6 semanas</strong>
+                </td>
+                <td>
+                  <strong>Puesta en marcha productiva llave en mano.</strong>
+                </td>
               </tr>
             </tbody>
           </table>
           <ul class="doc-list">
             <li>
-              <strong>Garantía Post-Lanzamiento:</strong> 3 semanas de soporte y ajustes menores incluidos. <em>Nota: Cambios robustos o fuera de alcance se evalúan por horas para definir si entran en soporte o se cotizan aparte.</em>
+              <strong>Garantía Post-Lanzamiento:</strong> 3 semanas de soporte y
+              ajustes menores incluidos.
+              <em
+                >Nota: Cambios robustos o fuera de alcance se evalúan por horas
+                para definir si entran en soporte o se cotizan aparte.</em
+              >
             </li>
           </ul>
         </div>
@@ -1670,7 +2202,9 @@
         <div class="doc-section" id="d8">
           <h2 class="doc-h2">8. Modelo Comercial, Inversión y Condiciones</h2>
 
-          <h3 class="doc-h3">Alcance Contratado: Plataforma Base + CMS de Blogs</h3>
+          <h3 class="doc-h3">
+            Alcance Contratado: Plataforma Base + CMS de Blogs
+          </h3>
           <table class="doc-table">
             <thead>
               <tr>
@@ -1682,7 +2216,14 @@
             <tbody>
               <tr>
                 <td><strong>Plataforma Web Base + CMS de Blogs</strong></td>
-                <td>Portafolios (3 cuadernos full-screen), ficha de obra impresa + Modo Presentación interactivo, Nosotros (estudio familiar), Menciones con enlaces, CTA de contacto translúcido, Motor Trilingüe (ES/EN/JA), SEO, Despliegue Cloud ($0 USD) y panel <code>/admin</code> exclusivo para Blogs (categorías, subida directa de portada/fotos internas y publicación programada)</td>
+                <td>
+                  Portafolios (3 cuadernos full-screen), ficha de obra impresa +
+                  Modo Presentación interactivo, Nosotros (estudio familiar),
+                  Menciones con enlaces, CTA de contacto translúcido, Motor
+                  Trilingüe (ES/EN/JA), SEO, Despliegue Cloud ($0 USD) y panel
+                  <code>/admin</code> exclusivo para Blogs (categorías, subida
+                  directa de portada/fotos internas y publicación programada)
+                </td>
                 <td class="num-col"><strong>$22,000 MXN</strong></td>
               </tr>
             </tbody>
@@ -1690,25 +2231,48 @@
 
           <h3 class="doc-h3">Inversión Total y Condiciones</h3>
           <ul class="doc-list">
-            <li><strong>Inversión Total (Opción A):</strong> <strong>$22,000 MXN</strong> <em>(+ IVA si aplica)</em></li>
-            <li><strong>Carga Inicial de Obras:</strong> Incluye sin costo adicional la optimización y carga inicial de <strong>hasta 5 proyectos por categoría</strong> <em>(15 proyectos totales sobre 3 categorías)</em>.</li>
-            <li><strong>Costo de Mantenimiento de Servidores:</strong> <strong>$0 USD / mes</strong> <em>(Plan gratuito Spark de Google Firebase)</em>.</li>
-            <li><strong>Dominio Web existente de Medelsa:</strong> Se realizará la configuración DNS sobre el dominio actual de la firma una vez confirmado el acceso con el administrador.</li>
+            <li>
+              <strong>Inversión Total (Opción A):</strong>
+              <strong>$22,000 MXN</strong> <em>(+ IVA si aplica)</em>
+            </li>
+            <li>
+              <strong>Carga Inicial de Obras:</strong> Incluye sin costo
+              adicional la optimización y carga inicial de
+              <strong>hasta 5 proyectos por categoría</strong>
+              <em>(15 proyectos totales sobre 3 categorías)</em>.
+            </li>
+            <li>
+              <strong>Costo de Mantenimiento de Servidores:</strong>
+              <strong>$0 USD / mes</strong>
+              <em>(Plan gratuito Spark de Google Firebase)</em>.
+            </li>
+            <li>
+              <strong>Dominio Web existente de Medelsa:</strong> Se realizará la
+              configuración DNS sobre el dominio actual de la firma una vez
+              confirmado el acceso con el administrador.
+            </li>
           </ul>
 
           <h3 class="doc-h3">Esquema de Pagos</h3>
           <ul class="doc-list">
-            <li><strong>30%</strong> Anticipo al inicio del proyecto <em>($6,600 MXN)</em>.</li>
-            <li><strong>70%</strong> Contra entrega y confirmación formal de funcionamiento <em>($15,400 MXN)</em>.</li>
+            <li>
+              <strong>30%</strong> Anticipo al inicio del proyecto
+              <em>($6,600 MXN)</em>.
+            </li>
+            <li>
+              <strong>70%</strong> Contra entrega y confirmación formal de
+              funcionamiento <em>($15,400 MXN)</em>.
+            </li>
           </ul>
         </div>
-
       </article>
     </section>
 
     <script>
       const slides = Array.from(document.querySelectorAll(".slide"));
-      const deckLinks = Array.from(document.querySelectorAll("#deckIndex .rail-link"));
+      const deckLinks = Array.from(
+        document.querySelectorAll("#deckIndex .rail-link"),
+      );
       const counterEl = document.getElementById("slideCounter");
       const progressEl = document.getElementById("progressBar");
       const btnDeckMode = document.getElementById("btnDeckMode");
@@ -1766,7 +2330,8 @@
 
       window.addEventListener("keydown", (e) => {
         if (isDocMode) return;
-        if (["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName)) return;
+        if (["INPUT", "TEXTAREA"].includes(document.activeElement?.tagName))
+          return;
         if (["ArrowDown", "ArrowRight", "PageDown", " "].includes(e.key)) {
           e.preventDefault();
           stepSlide(1);
@@ -1795,8 +2360,12 @@
           }
         });
         document.getElementById("totalAmount").textContent = fmt(total);
-        document.getElementById("anticipoAmount").textContent = fmt(Math.round(total * 0.3));
-        document.getElementById("entregaAmount").textContent = fmt(Math.round(total * 0.7));
+        document.getElementById("anticipoAmount").textContent = fmt(
+          Math.round(total * 0.3),
+        );
+        document.getElementById("entregaAmount").textContent = fmt(
+          Math.round(total * 0.7),
+        );
         document.getElementById("packageLabel").textContent =
           count === 3
             ? "Proyecto Completo (Autonomía Total)"
@@ -1805,6 +2374,5 @@
               : `Plataforma Base + ${count} módulo(s) opcional(es)`;
       }
     </script>
-
   </body>
 </html>
