@@ -167,12 +167,20 @@
     ]
   },
   "agreements": [
-    { "date": "Validado", "title": "Alcance Opción A ($22,000 MXN)", "detail": "Plataforma Web Base + CMS de Blogs con color por categoría." },
-    { "date": "Validado", "title": " Flujo Alpha → Beta → Productiva", "detail": "Pulido iterativo con feedback e insumos reales hasta aprobación definitiva en www.medelsa.com.mx." }
+    {
+      "date": "Validado",
+      "title": "Alcance Opción A ($22,000 MXN)",
+      "detail": "Plataforma Web Base + CMS de Blogs con color por categoría."
+    },
+    {
+      "date": "Validado",
+      "title": " Flujo Alpha → Beta → Productiva",
+      "detail": "Pulido iterativo con feedback e insumos reales hasta aprobación definitiva en www.medelsa.com.mx."
+    }
   ],
   "aiSync": {
-    "lastRunAt": "2026-12-15T08:38:00.000Z",
-    "lastCommitSha": "e547026",
-    "lastSummary": "Sincronización completa Versión Alpha (82%) + Presentación ejecutiva para dirección."
+    "lastRunAt": "2026-12-15T08:46:20.933Z",
+    "lastCommitSha": "",
+    "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
   }
 }
