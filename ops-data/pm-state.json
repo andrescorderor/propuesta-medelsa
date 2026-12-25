@@ -12,7 +12,7 @@
     "progressPercent": 82,
     "currentPhase": "Versión Alpha Desplegada · Revisión de Diseño y Recepción de Insumos para Beta",
     "targetGoLive": "Versión Beta con contenido real → Productiva en www.medelsa.com.mx",
-    "lastUpdated": "24 de diciembre de 2026"
+    "lastUpdated": "25 de diciembre de 2026"
   },
   "finances": {
     "totalMxn": 22000,
@@ -179,7 +179,7 @@
     }
   ],
   "aiSync": {
-    "lastRunAt": "2026-12-25T05:45:46.044Z",
+    "lastRunAt": "2026-12-25T13:22:01.167Z",
     "lastCommitSha": "",
     "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
   }
