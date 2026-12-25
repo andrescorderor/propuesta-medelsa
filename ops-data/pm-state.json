@@ -179,7 +179,7 @@
     }
   ],
   "aiSync": {
-    "lastRunAt": "2026-12-24T23:59:15.930Z",
+    "lastRunAt": "2026-12-25T05:45:46.044Z",
     "lastCommitSha": "",
     "lastSummary": "Respaldo determinístico (Gemini HTTP 404)."
   }
